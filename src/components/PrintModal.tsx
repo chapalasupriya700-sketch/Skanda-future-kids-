@@ -3,6 +3,7 @@ import { Printer, X, FileDown, Check, Bluetooth, BluetoothOff, Share2, Copy, Dow
 import type { Academy, LanguageMode, SubjectOrCourse, Topic } from '../data/types.ts';
 import { ACADEMIES } from '../data/academies.ts';
 import { EducationalVisual } from './EducationalVisual.tsx';
+import { printNativeReceipt, type NativePrintMode } from '../utils/nativeThermalPrinter.ts';
 import {
   connectBluetoothPrinter,
   disconnectBluetoothPrinter,
@@ -87,6 +88,33 @@ export function PrintModal({
     }
     return buildAcademySyllabusText(academy, lang !== 'english');
   })();
+
+  const handleUniversalPrint = async () => {
+    const selected = window.prompt(
+      'Choose printer type:\n1 - Bluetooth Classic (paired)\n2 - Bluetooth BLE\n3 - USB OTG\n4 - Wi-Fi / LAN\n5 - Android Print / Save PDF',
+      '1',
+    );
+    if (!selected) return;
+    if (selected === '5') { window.print(); return; }
+    const modes: Record<string, NativePrintMode> = { '1': 'bluetooth', '2': 'ble', '3': 'usb', '4': 'wifi' };
+    const mode = modes[selected];
+    if (!mode) { setBtStatus('Invalid printer option.'); return; }
+    let host: string | undefined;
+    if (mode === 'wifi') {
+      host = window.prompt('Enter Wi-Fi printer IP address (example: 192.168.1.50):')?.trim();
+      if (!host) return;
+    }
+    setBtBusy(true);
+    setBtStatus('Connecting to printer...');
+    try {
+      const result = await printNativeReceipt(mode, shareText, paper === 'POS58' ? '58mm' : '80mm', host);
+      setBtStatus(result);
+    } catch (err: unknown) {
+      setBtStatus(err instanceof Error ? err.message : 'Printer connection failed.');
+    } finally {
+      setBtBusy(false);
+    }
+  };
 
   const handleBtConnect = async () => {
     setBtBusy(true);
@@ -240,6 +268,15 @@ export function PrintModal({
         {/* Bluetooth POS Printer Strip */}
         <div className="no-print px-4 sm:px-5 py-2.5 border-b border-slate-200 bg-slate-50/70 flex flex-wrap items-center justify-between gap-2 text-xs">
           <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              disabled={btBusy}
+              onClick={handleUniversalPrint}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-700 text-white font-semibold hover:bg-indigo-800 disabled:opacity-50 whitespace-nowrap shrink-0"
+            >
+              {btBusy ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Printer className="w-3.5 h-3.5" />}
+              Universal Print
+            </button>
             {!btPrinter ? (
               <button
                 type="button"

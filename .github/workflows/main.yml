@@ -47,6 +47,20 @@ jobs:
           npx cap add android
           npx cap sync android
 
+      - name: Add JitPack repository for USB printer library
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("android/build.gradle")
+          s = p.read_text()
+          if "https://jitpack.io" not in s:
+              if "mavenCentral()" not in s:
+                  raise SystemExit("Could not find Maven Central repository declaration")
+              s = s.replace("mavenCentral()", "mavenCentral()\n        maven { url 'https://jitpack.io' }", 1)
+              p.write_text(s)
+          print("JitPack repository configured.")
+          PY
+
       - name: Apply Skanda Future Kids launcher icon
         run: |
           python -m pip install --quiet pillow

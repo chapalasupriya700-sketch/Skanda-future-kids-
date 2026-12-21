@@ -42,8 +42,8 @@ jobs:
             }
           }
           EOF
-          npx cap add android --config capacitor.config.json
-          npx cap sync android --config capacitor.config.json
+          npx cap add android
+npx cap sync android
 
       - name: Build APK
         run: |

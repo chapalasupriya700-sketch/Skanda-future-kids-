@@ -1,0 +1,577 @@
+import type { Topic } from './types.ts';
+
+export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: string; unitTitleTe: string; topic: Topic }[]> = {
+  c6: [
+    {
+      subjectId: 'c6-bio',
+      unitTitle: 'Components of Food & Balanced Diet',
+      unitTitleTe: 'ఆహార పదార్థాలు & సమతుల్య ఆహారం',
+      topic: {
+        id: 'c6-bio-food',
+        title: 'Balanced Diet, Millets & Essential Nutrients',
+        titleTe: 'సమతుల్య ఆహారం, చిరుధాన్యాలు & పోషకాలు',
+        durationMinutes: 25,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Intermediate',
+        printableType: 'lesson',
+        lesson: {
+          objectives: [
+            { en: 'Identify the five main nutrient groups: carbohydrates, proteins, fats, vitamins, and minerals.', te: 'కార్బోహైడ్రేట్లు, ప్రోటీన్లు, కొవ్వులు, విటమిన్లు, ఖనిజాల గురించి తెలుసుకోవడం.' },
+            { en: 'Understand why a colorful balanced Indian plate with millets keeps us strong.', te: 'చిరుధాన్యాలు, పప్పు, ఆకుకూరలతో సమతుల్య ఆహారం ఎందుకు ముఖ్యమో అర్థం చేసుకోవడం.' },
+          ],
+          introduction: {
+            en: 'Food is fuel for our brain and muscles. Just like a robot needs the right battery, children need a balanced plate combining energy foods, body-building proteins, and protective vitamins every day.',
+            te: 'మన మెదడుకు, కండరాలకు ఆహారమే ఇంధనం. ప్రతి రోజు శక్తి, ఎదుగుదల మరియు రక్షణనిచ్చే పోషకాలు అన్నీ కలిసిన సమతుల్య భోజనం తినాలి.',
+          },
+          visual: {
+            kind: 'image-nutrition',
+            caption: {
+              en: 'A balanced Indian plate combining millets/rice, dal lentils, leafy greens, mixed vegetables, fresh salad, curd, and seasonal fruit.',
+              te: 'చిరుధాన్యాలు, అన్నం, పప్పు, ఆకుకూరలు, కూరగాయలు, సలాడ్, పెరుగు మరియు పండ్లతో కూడిన సమతుల్య ఆహార పళ్లెం.',
+            },
+            labels: ['Millets & Rice (Energy)', 'Dal Lentils (Protein)', 'Leafy Greens (Iron)', 'Mixed Veggies (Fiber)', 'Curd (Calcium)', 'Fresh Fruits (Vitamins)'],
+          },
+          steps: [
+            {
+              heading: { en: '1. Energy-Giving Foods (Carbohydrates & Fats)', te: '1. శక్తినిచ్చే ఆహారం (కార్బోహైడ్రేట్లు)' },
+              body: { en: 'Rice, jowar, ragi, foxtail millets, wheat, and potatoes give steady energy for studying and playing sports.', te: 'అన్నం, రాగులు, జొన్నలు, కొర్రలు, గోధుమలు చదువుకోవడానికి మరియు ఆడుకోవడానికి శక్తినిస్తాయి.' },
+            },
+            {
+              heading: { en: '2. Body-Building Foods (Proteins)', te: '2. శరీర నిర్మాణ ఆహారం (ప్రోటీన్లు)' },
+              body: { en: 'Dal (lentils), chickpeas, peanuts, milk, curd, and sprouts help build muscles, skin, and repair injuries.', te: 'పప్పులు, శనగలు, వేరుశనగ, పాలు, పెరుగు మరియు మొలకలు కండరాల ఎదుగుదలకు సహాయపడతాయి.' },
+            },
+            {
+              heading: { en: '3. Protective Foods (Vitamins, Minerals & Water)', te: '3. రక్షణనిచ్చే ఆహారం (విటమిన్లు & ఖనిజాలు)' },
+              body: { en: 'Spinach, carrots, oranges, apples, and clean drinking water protect us from infections and keep eyes and bones healthy.', te: 'పాలకూర, క్యారెట్, నారింజ, ఆపిల్ మరియు శుభ్రమైన నీరు రోగాల నుండి రక్షిస్తాయి.' },
+            },
+          ],
+          realLifeExamples: [
+            { en: 'Ragi malt or millet idli gives longer-lasting energy than sugary packaged snacks.', te: 'రాగి జావ లేదా చిరుధాన్యాల ఇడ్లీ స్కూల్‌కు ఎక్కువ సేపు శక్తిని ఇస్తుంది.' },
+            { en: 'Vitamin C from lemon and orange helps our body absorb iron from spinach dal.', te: 'నిమ్మకాయ, నారింజలోని విటమిన్-C ఆకుకూరల్లోని ఐరన్ శరీరానికి చేరేలా చేస్తుంది.' },
+          ],
+          activity: {
+            title: { en: 'My 1-Day Balanced Plate Log', te: 'నా రోజువారీ సమతుల్య ఆహార పట్టిక' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Notebook activity only',
+            materials: ['Notebook', 'Color pencils'],
+            howToIntroduce: { en: 'Draw a circle divided into 4 sections and label what you ate for lunch today.', te: 'ఒక వృత్తాన్ని 4 భాగాలుగా గీసి ఈరోజు భోజనంలో తిన్నవి రాయండి.' },
+            childParticipation: { en: 'Check whether your plate had grains, protein, vegetables, and fruit.', te: 'పళ్లెంలో ధాన్యాలు, ప్రోటీన్, కూరగాయలు, పండ్లు ఉన్నాయో లేదో చూడండి.' },
+            whatChildLearns: { en: 'Spotting missing nutrients and choosing healthier food combinations.', te: 'ఆహారంలో తక్కువైన పోషకాలను గుర్తించి ఆరోగ్యంగా తినడం.' },
+            parentGuidance: { en: 'Encourage drinking 6–8 glasses of clean water daily alongside meals.', te: 'రోజుకు 6–8 గ్లాసుల శుభ్రమైన నీరు తాగించండి.' },
+          },
+          thinkPrompt: { en: 'Why do growing school children need more protein than adults sitting at a desk?', te: 'పెరుగుతున్న పిల్లలకు ప్రోటీన్లు ఎందుకు ఎక్కువగా అవసరం?' },
+          fillBlanks: [
+            { id: 'c6bf-1', sentence: { en: 'Dal and sprouts are rich sources of ___.', te: 'పప్పులు మరియు మొలకలలో ___ ఎక్కువగా ఉంటుంది.' }, answer: 'protein' },
+            { id: 'c6bf-2', sentence: { en: 'Millets and rice mainly supply ___ for energy.', te: 'చిరుధాన్యాలు మరియు అన్నం శక్తి కోసం ___ అందిస్తాయి.' }, answer: 'carbohydrates' },
+          ],
+          matchPairs: [
+            { id: 'c6bm1', left: 'Ragi & Rice', right: 'Energy (Carbohydrates)' },
+            { id: 'c6bm2', left: 'Yellow Dal', right: 'Growth (Protein)' },
+            { id: 'c6bm3', left: 'Orange & Lemon', right: 'Immunity (Vitamin C)' },
+            { id: 'c6bm4', left: 'Spinach', right: 'Healthy Blood (Iron)' },
+          ],
+          writtenQuestions: [
+            { id: 'c6bw1', type: 'short', question: { en: 'What is a balanced diet? Give two examples of protective foods.', te: 'సమతుల్య ఆహారం అంటే ఏమిటి? రక్షణనిచ్చే ఆహారానికి రెండు ఉదాహరణలు ఇవ్వండి.' }, sampleAnswer: { en: 'A diet with all nutrients in the right amounts is a balanced diet. Examples: spinach and oranges.', te: 'అన్ని పోషకాలు సరైన మోతాదులో ఉండే భోజనాన్ని సమతుల్య ఆహారం అంటారు. ఉదా: పాలకూర, నారింజ.' } },
+          ],
+          quiz: [
+            { id: 'c6bq1', question: { en: 'Which food group mainly helps build and repair muscles?', te: 'కండరాల ఎదుగుదలకు ఏ ఆహార సమూహం సహాయపడుతుంది?' }, options: [{ en: 'Proteins (Dal, sprouts, curd)', te: 'ప్రోటీన్లు (పప్పు, మొలకలు)' }, { en: 'Only sugar', te: 'చక్కెర మాత్రమే' }, { en: 'Soft drinks', te: 'కూల్ డ్రింక్స్' }, { en: 'Chips', te: 'చిప్స్' }], correctIndex: 0, explanation: { en: 'Proteins are body-building nutrients that grow and repair tissues.', te: 'ప్రోటీన్లు శరీర నిర్మాణానికి ఉపయోగపడతాయి.' } },
+            { id: 'c6bq2', question: { en: 'Why are millets like ragi and jowar great for school lunches?', te: 'రాగులు, జొన్నలు ఆరోగ్యానికి ఎందుకు మంచివి?' }, options: [{ en: 'Steady energy, fiber & minerals', te: 'స్థిరమైన శక్తి, ఫైబర్ & ఖనిజాలు' }, { en: 'No nutrients at all', te: 'పోషకాలు ఉండవు' }, { en: 'Zero energy', te: 'శక్తి ఇవ్వవు' }, { en: 'They are plastics', te: 'ప్లాస్టిక్ పదార్థాలు' }], correctIndex: 0, explanation: { en: 'Millets provide slow-release energy plus fiber, calcium, and iron.', te: 'చిరుధాన్యాలు ఫైబర్, కాల్షియం, ఐరన్ మరియు స్థిరమైన శక్తిని ఇస్తాయి.' } },
+          ],
+          revisionNotes: [
+            { en: 'Energy = Carbohydrates; Growth = Proteins; Protection = Vitamins & Minerals.', te: 'శక్తి = కార్బోహైడ్రేట్లు; ఎదుగుదల = ప్రోటీన్లు; రక్షణ = విటమిన్లు.' },
+            { en: 'Always include water, colorful vegetables, and seasonal fruit.', te: 'ప్రతిరోజూ నీరు, రంగురంగుల కూరగాయలు మరియు పండ్లు తీసుకోండి.' },
+          ],
+        },
+      },
+    },
+    {
+      subjectId: 'c6-phy',
+      unitTitle: 'Water Cycle & Conservation',
+      unitTitleTe: 'నీటి చక్రం & నీటి సంరక్షణ',
+      topic: {
+        id: 'c6-phy-water',
+        title: 'Evaporation, Condensation, Rain & River Runoff',
+        titleTe: 'బాష్పీభవనం, ద్రవీభవనం, వర్షం & నదుల ప్రవాహం',
+        durationMinutes: 25,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Intermediate',
+        printableType: 'diagram',
+        lesson: {
+          objectives: [
+            { en: 'Explain evaporation, condensation, precipitation, and collection.', te: 'బాష్పీభవనం, ద్రవీభవనం, వర్షపాతం మరియు నీటి సేకరణను వివరించడం.' },
+            { en: 'Identify how rainwater harvesting recharges groundwater.', te: 'వర్షపు నీటి సంరక్షణ భూగర్భ జలాన్ని ఎలా పెంచుతుందో తెలుసుకోవడం.' },
+          ],
+          introduction: {
+            en: 'The water you drink today has traveled around the Earth for millions of years! Powered by sunlight, the Water Cycle recycles water endlessly between oceans, skies, mountains, and rivers.',
+            te: 'మనం ఈరోజు తాగే నీరు భూమిపై కోట్లాది సంవత్సరాలుగా చక్రంలా తిరుగుతోంది. సూర్యరశ్మి శక్తితో సముద్రం నుండి ఆకాశం, వర్షం, నదుల ద్వారా నీరు మళ్లీ సముద్రానికి చేరుతుంది.',
+          },
+          visual: {
+            kind: 'image-water-cycle',
+            caption: {
+              en: 'Sunlight warms oceans causing evaporation (arrows up), clouds cool into condensation, rain falls over mountains, and rivers carry water back.',
+              te: 'సూర్యవేడికి నీరు ఆవిరై మేఘాలుగా మారి వర్షం కురిసి నదుల ద్వారా తిరిగి సముద్రంలో కలుస్తుంది.',
+            },
+            labels: ['Sunlight Heating', 'Evaporation (Vapor Up)', 'Condensation (Clouds)', 'Precipitation (Rain)', 'Mountain Runoff', 'River to Ocean'],
+          },
+          steps: [
+            { heading: { en: '1. Evaporation (Liquid → Gas)', te: '1. బాష్పీభవనం' }, body: { en: 'Heat from the Sun turns surface water in lakes, ponds, and oceans into invisible water vapor that rises into the air.', te: 'సూర్యరశ్మి వల్ల నదులు, సముద్రాలలోని నీరు ఆవిరిగా మారి పైకి ఎగుస్తుంది.' } },
+            { heading: { en: '2. Condensation (Gas → Liquid)', te: '2. ద్రవీభవనం' }, body: { en: 'High in the cool sky, water vapor cools around tiny dust specks and forms millions of cloud droplets.', te: 'ఆకాశంలో చల్లబడిన నీటి ఆవిరి చిన్న నీటి బిందువులుగా మారి మేఘాలను ఏర్పరుస్తుంది.' } },
+            { heading: { en: '3. Precipitation & Collection', te: '3. వర్షపాతం & సేకరణ' }, body: { en: 'When cloud droplets grow heavy, they fall as rain or snow, feeding rivers, farms, and underground water tables.', te: 'మేఘాలు బరువెక్కి వర్షం లేదా మంచుగా కురిసి నదులు, భూగర్భ జలాన్ని నింపుతాయి.' } },
+          ],
+          realLifeExamples: [
+            { en: 'Wet school uniforms dry in the sun because water evaporates into vapor.', te: 'తడి బట్టలు ఎండలో ఆరడానికి బాష్పీభవనమే కారణం.' },
+            { en: 'Water drops appear outside a cold steel glass due to condensation of air moisture.', te: 'చల్లని గ్లాసు బయట నీటి బిందువులు కనిపించడం ద్రవీభవనానికి ఉదాహరణ.' },
+          ],
+          activity: {
+            title: { en: 'Observe Condensation with a Cold Glass', te: 'చల్లని గ్లాసుతో ద్రవీభవన ప్రయోగం' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Safe kitchen observation',
+            materials: ['Steel tumbler', 'Cool water from fridge', 'Dry cloth'],
+            howToIntroduce: { en: 'Wipe the outside dry, pour cool water, and watch for 3 minutes.', te: 'గ్లాసు బయట పొడిగా తుడిచి చల్లని నీరు పోసి 3 నిమిషాలు గమనించండి.' },
+            childParticipation: { en: 'Touch the tiny mist droplets forming outside and explain where they came from.', te: 'బయట ఏర్పడిన నీటి బిందువులు ఎక్కడి నుండి వచ్చాయో చెప్పండి.' },
+            whatChildLearns: { en: 'Invisible air holds water vapor that turns back into liquid when cooled.', te: 'గాలిలో ఉండే నీటి ఆవిరి చల్లబడితే నీరుగా మారుతుందని తెలుసుకుంటారు.' },
+            parentGuidance: { en: 'Ask your child why the outside is wet even though the glass has no leaks.', te: 'గ్లాసుకు రంధ్రం లేకపోయినా బయట ఎందుకు తడిసిందో చర్చించండి.' },
+          },
+          thinkPrompt: { en: 'What happens to groundwater if every inch of city land is covered by concrete?', te: 'నగరాలలో నేల అంతా సిమెంట్ అయితే భూగర్భ జలానికి ఏమవుతుంది?' },
+          fillBlanks: [
+            { id: 'c6pf-1', sentence: { en: 'Water turning into vapor due to sunlight is called ___.', te: 'సూర్యవేడికి నీరు ఆవిరిగా మారడాన్ని ___ అంటారు.' }, answer: 'evaporation' },
+          ],
+          matchPairs: [
+            { id: 'c6pm1', left: 'Evaporation', right: 'Liquid water rises as vapor' },
+            { id: 'c6pm2', left: 'Condensation', right: 'Vapor cools into clouds' },
+            { id: 'c6pm3', left: 'Precipitation', right: 'Rain or snow falls down' },
+          ],
+          writtenQuestions: [
+            { id: 'c6pw1', type: 'short', question: { en: 'State two simple ways your family can save water every day.', te: 'మీ ఇంట్లో నీటిని పొదుపు చేసే రెండు సులభమైన మార్గాలు రాయండి.' }, sampleAnswer: { en: 'Turn off the tap while brushing teeth, and reuse vegetable-washing water for plants.', te: 'పళ్లు తోముకునేటప్పుడు కుళాయి కట్టేయడం, కూరగాయలు కడిగిన నీటిని మొక్కలకు పోయడం.' } },
+          ],
+          quiz: [
+            { id: 'c6pq1', question: { en: 'Which process forms clouds high in the cool sky?', te: 'ఆకాశంలో మేఘాలు ఏ ప్రక్రియ వల్ల ఏర్పడతాయి?' }, options: [{ en: 'Condensation', te: 'ద్రవీభవనం' }, { en: 'Melting', te: 'ద్రవీకరణ' }, { en: 'Freezing', te: 'ఘనీభవనం' }, { en: 'Burning', te: 'దహనం' }], correctIndex: 0, explanation: { en: 'Rising water vapor cools and condenses into cloud droplets.', te: 'నీటి ఆవిరి చల్లబడి మేఘాలుగా మారుతుంది.' } },
+          ],
+          revisionNotes: [
+            { en: 'Cycle order: Evaporation → Condensation → Precipitation → Collection.', te: 'క్రమం: బాష్పీభవనం → ద్రవీభవనం → వర్షపాతం → సేకరణ.' },
+          ],
+        },
+      },
+    },
+  ],
+  c8: [
+    {
+      subjectId: 'c8-bio',
+      unitTitle: 'Human Internal Organs & Body Systems',
+      unitTitleTe: 'మానవ శరీర అంతర్గత అవయవాలు',
+      topic: {
+        id: 'c8-bio-organs',
+        title: 'Major Internal Organs: Brain, Heart, Lungs, Liver & Kidneys',
+        titleTe: 'ప్రధాన అవయవాలు: మెదడు, గుండె, ఊపిరితిత్తులు, కాలేయం, మూత్రపిండాలు',
+        durationMinutes: 30,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Intermediate',
+        printableType: 'diagram',
+        lesson: {
+          objectives: [
+            { en: 'Locate the major internal organs and state each organ’s core job.', te: 'మెదడు, గుండె, ఊపిరితిత్తులు, జీర్ణాశయం, మూత్రపిండాల స్థానం మరియు పనిని గుర్తించడం.' },
+            { en: 'Connect organs into systems: Nervous, Respiratory, Circulatory, Digestive & Excretory.', te: 'అవయవ వ్యవస్థల సమన్వయాన్ని అర్థం చేసుకోవడం.' },
+          ],
+          introduction: {
+            en: 'Inside our body works a coordinated team of organs 24 hours a day. Even while you sleep, your brain directs dreams, your lungs exchange oxygen, your heart pumps blood, and your kidneys filter wastes.',
+            te: 'మన శరీరంలోపల అనేక అవయవాలు 24 గంటలూ కలిసి పనిచేస్తాయి. మనం నిద్రపోతున్నా గుండె కొట్టుకుంటుంది, ఊపిరితిత్తులు ఆక్సిజన్ తీసుకుంటాయి.',
+          },
+          visual: {
+            kind: 'image-human-body',
+            caption: {
+              en: 'Labelled anatomical reference showing major human internal organs from brain to bladder.',
+              te: 'మెదడు నుండి మూత్రాశయం వరకు మానవ శరీరంలోని ప్రధాన అంతర్గత అవయవాల చిత్రం.',
+            },
+            labels: ['Brain', 'Lungs', 'Heart', 'Liver', 'Stomach', 'Kidneys', 'Small Intestine', 'Large Intestine'],
+          },
+          steps: [
+            { heading: { en: '1. Control & Breathing (Brain & Lungs)', te: '1. మెదడు & ఊపిరితిత్తులు' }, body: { en: 'The brain sends electrical signals for thinking and movement. Lungs bring fresh oxygen (O₂) into the blood and release carbon dioxide (CO₂).', te: 'మెదడు ఆలోచనలను, కదలికలను నియంత్రిస్తుంది. ఊపిరితిత్తులు ఆక్సిజన్ తీసుకుని CO₂ విడుదల చేస్తాయి.' } },
+            { heading: { en: '2. Circulation (Heart)', te: '2. గుండె (రక్త ప్రసరణ)' }, body: { en: 'The muscular heart pumps oxygen-rich blood through arteries to every cell and receives returning blood through veins.', te: 'గుండె రక్తాన్ని శరీరంలోని ప్రతి భాగానికి పంపిస్తుంది.' } },
+            { heading: { en: '3. Digestion & Filtering (Stomach, Liver, Intestines & Kidneys)', te: '3. జీర్ణక్రియ & వ్యర్థాల తొలగింపు' }, body: { en: 'Stomach and small intestine digest food and absorb nutrients. The liver aids digestion and cleans toxins, while kidneys filter blood into urine.', te: 'జీర్ణాశయం, చిన్న ప్రేగులు పోషకాలను శోషిస్తాయి. మూత్రపిండాలు రక్తాన్ని శుభ్రపరుస్తాయి.' } },
+          ],
+          realLifeExamples: [
+            { en: 'Your pulse speeds up while running because muscles need more oxygen-rich blood.', te: 'పరిగెత్తేటప్పుడు కండరాలకు ఎక్కువ ఆక్సిజన్ అవసరం కావడంతో గుండె వేగం పెరుగుతుంది.' },
+          ],
+          activity: {
+            title: { en: 'Resting vs Post-Jump Pulse Check', te: 'నాడి వేగం (Pulse) గమనించండి' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Safe self-observation',
+            materials: ['Stopwatch / clock'],
+            howToIntroduce: { en: 'Count heartbeat pulses on your wrist gently for 15 seconds while sitting, then multiply by 4.', te: 'కూర్చున్నప్పుడు 15 సెకన్ల పాటు నాడిని లెక్కించి 4తో గుణించండి.' },
+            childParticipation: { en: 'Do 15 gentle jumping jacks and count again to compare beats per minute.', te: '15 జంపింగ్ జాక్స్ చేసి మళ్లీ నాడిని కొలిచి తేడాను చూడండి.' },
+            whatChildLearns: { en: 'How heart and lungs respond together to increased activity.', te: 'వ్యాయామం చేసినప్పుడు గుండె, ఊపిరితిత్తులు ఎలా కలిసి పనిచేస్తాయో తెలుస్తారు.' },
+            parentGuidance: { en: 'Keep exercises gentle and rest if feeling tired.', te: 'తేలికపాటి వ్యాయామమే చేయించండి.' },
+          },
+          thinkPrompt: { en: 'Why does the rib cage protect both the heart and lungs together?', te: 'పక్కటెముకల గూడు గుండె మరియు ఊపిరితిత్తులను ఎందుకు రక్షిస్తుంది?' },
+          fillBlanks: [
+            { id: 'c8bf-1', sentence: { en: 'The ___ filter wastes from our blood to produce urine.', te: 'రక్తం నుండి వ్యర్థాలను వడపోసే అవయవాలు ___.' }, answer: 'kidneys' },
+          ],
+          matchPairs: [
+            { id: 'c8bm1', left: 'Heart', right: 'Pumps blood' },
+            { id: 'c8bm2', left: 'Lungs', right: 'Exchange O₂ & CO₂' },
+            { id: 'c8bm3', left: 'Stomach', right: 'Breaks down food' },
+            { id: 'c8bm4', left: 'Brain', right: 'Controls thoughts & signals' },
+          ],
+          writtenQuestions: [
+            { id: 'c8bw1', type: 'short', question: { en: 'Explain how the small intestine and kidneys serve different jobs.', te: 'చిన్న ప్రేగు మరియు మూత్రపిండాల పనుల మధ్య తేడాను రాయండి.' }, sampleAnswer: { en: 'The small intestine absorbs digested nutrients into blood, while kidneys filter excess water and waste from blood.', te: 'చిన్న ప్రేగు పోషకాలను గ్రహిస్తుంది; మూత్రపిండాలు రక్తం నుండి వ్యర్థాలను వేరు చేస్తాయి.' } },
+          ],
+          quiz: [
+            { id: 'c8bq1', question: { en: 'Which organ absorbs most nutrients from digested food?', te: 'జీర్ణమైన ఆహారం నుండి పోషకాలను ఎక్కువగా గ్రహించే అవయవం?' }, options: [{ en: 'Small Intestine', te: 'చిన్న ప్రేగు' }, { en: 'Heart', te: 'గుండె' }, { en: 'Lungs', te: 'ఊపిరితిత్తులు' }, { en: 'Brain', te: 'మెదడు' }], correctIndex: 0, explanation: { en: 'Tiny villi inside the small intestine absorb digested nutrients into the bloodstream.', te: 'చిన్న ప్రేగులోని విల్లీలు పోషకాలను రక్తంలోకి గ్రహిస్తాయి.' } },
+          ],
+          revisionNotes: [
+            { en: 'Brain = Control · Lungs = Breathing · Heart = Pumping · Liver = Detox/Bile · Kidneys = Filtering.', te: 'మెదడు=నియంత్రణ · ఊపిరితిత్తులు=శ్వాస · గుండె=రక్త సరఫరా · మూత్రపిండాలు=శుద్ధి.' },
+          ],
+        },
+      },
+    },
+    {
+      subjectId: 'c8-cmp',
+      unitTitle: 'Algorithms, Flowcharts & Python Basics',
+      unitTitleTe: 'అల్గారిథమ్స్, ఫ్లోచార్ట్‌లు & పైథాన్',
+      topic: {
+        id: 'c8-cmp-algo',
+        title: 'Computational Thinking, Flowcharts & Visual Code Logic',
+        titleTe: 'కంప్యూటేషనల్ థింకింగ్, ఫ్లోచార్ట్ & కోడింగ్ తర్కం',
+        durationMinutes: 25,
+        contentStatus: 'complete',
+        syllabusSource: 'Supplementary Enrichment',
+        difficulty: 'Intermediate',
+        printableType: 'lesson',
+        lesson: {
+          objectives: [
+            { en: 'Write step-by-step algorithms before coding.', te: 'కోడింగ్ ముందు దశలవారీగా అల్గారిథమ్ రాయడం.' },
+            { en: 'Recognize Oval (Start/Stop), Rectangle (Process), and Diamond (Decision) flowchart shapes.', te: 'ఫ్లోచార్ట్ ఆకారాల అర్థాలను గుర్తించడం.' },
+          ],
+          introduction: {
+            en: 'A computer cannot guess — it follows exact logical steps! Writing an algorithm and drawing a flowchart lets programmers design error-free solutions in Python, Scratch, or JavaScript.',
+            te: 'కంప్యూటర్ ఊహించలేదు — మనం ఇచ్చిన స్పష్టమైన దశలనే అనుసరిస్తుంది. అల్గారిథమ్ మరియు ఫ్లోచార్ట్ కోడింగ్‌ను సులభం చేస్తాయి.',
+          },
+          visual: {
+            kind: 'image-coding',
+            caption: {
+              en: 'Visual puzzle blocks linked by logic arrows alongside algorithm tiles and a drawn flowchart notebook.',
+              te: 'దృశ్య కోడింగ్ బ్లాక్‌లు, అల్గారిథమ్ టైల్స్ మరియు ఫ్లోచార్ట్ నోట్‌బుక్.',
+            },
+            labels: ['Oval: Start/End', 'Rectangle: Action Step', 'Diamond: Yes/No Decision', 'Arrows: Logic Flow'],
+          },
+          steps: [
+            { heading: { en: '1. Decompose Big Problems', te: '1. పెద్ద సమస్యను చిన్న భాగాలుగా చేయడం' }, body: { en: 'Break a big task (like building a quiz app) into small steps: Input → Check → Score → Display.', te: 'పెద్ద పనిని ఇన్‌పుట్ → పరిశీలన → స్కోర్ → ఫలితం అనే చిన్న దశలుగా విడగొట్టండి.' } },
+            { heading: { en: '2. Decisions (IF / ELSE)', te: '2. నిర్ణయాలు (IF / ELSE)' }, body: { en: 'Example Python rule: if score >= 70: print("Mastered!") else: print("Try Again!").', te: 'ఉదా: మార్కులు >= 70 అయితే "పాస్!", లేకపోతే "మళ్లీ ప్రయత్నించండి!"' } },
+          ],
+          realLifeExamples: [
+            { en: 'Automatic traffic lights follow a timed loop + sensor decision algorithm.', te: 'ట్రాఫిక్ సిగ్నల్ లైట్లు లూప్ & టైమర్ అల్గారిథమ్‌పై పనిచేస్తాయి.' },
+          ],
+          activity: {
+            title: { en: 'Flowchart for Crossing a Road Safely', te: 'రోడ్డు దాటే ఫ్లోచార్ట్ గీయండి' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Paper & pencil activity',
+            materials: ['Notebook', 'Pencil'],
+            howToIntroduce: { en: 'Draw boxes showing: Stop → Look Left & Right → Road Clear? (Diamond) → Cross / Wait.', te: 'ఆగు → ఇరువైపులా చూడు → ఖాళీగా ఉందా? (డైమండ్) → దాటు / ఆగు గీయండి.' },
+            childParticipation: { en: 'Trace both Yes and No paths on your flowchart.', te: 'అవును మరియు కాదు అనే రెండు దారులను పరీక్షించండి.' },
+            whatChildLearns: { en: 'How real safety decisions map directly to computer IF/ELSE logic.', te: 'రోజువారీ నిర్ణయాలు కంప్యూటర్ కోడ్ లాజిక్‌గా ఎలా మారుతాయో తెలుస్తారు.' },
+            parentGuidance: { en: 'Praise clear arrows and neat start/stop ovals.', te: 'స్పష్టమైన బాణపు గుర్తులను ప్రశంసించండి.' },
+          },
+          thinkPrompt: { en: 'Why does a diamond shape always have at least two arrows leaving it?', te: 'ఫ్లోచార్ట్‌లో డైమండ్ ఆకారం నుండి కనీసం రెండు బాణాలు ఎందుకు బయటికి వస్తాయి?' },
+          fillBlanks: [
+            { id: 'c8cf-1', sentence: { en: 'A step-by-step recipe to solve a problem is called an ___.', te: 'సమస్యను పరిష్కరించే దశలవారీ పద్ధతిని ___ అంటారు.' }, answer: 'algorithm' },
+          ],
+          matchPairs: [
+            { id: 'c8cm1', left: 'Oval', right: 'Start or Stop' },
+            { id: 'c8cm2', left: 'Rectangle', right: 'Process / Calculation' },
+            { id: 'c8cm3', left: 'Diamond', right: 'Decision (Yes/No)' },
+          ],
+          writtenQuestions: [
+            { id: 'c8cw1', type: 'short', question: { en: 'Write a 4-step algorithm to find whether a number is even or odd.', te: 'ఒక సంఖ్య సరి సంఖ్యా లేదా బేసి సంఖ్యా కనుగొనే 4 దశల అల్గారిథమ్ రాయండి.' }, sampleAnswer: { en: '1. Start. 2. Read number N. 3. If N % 2 == 0 print Even, else print Odd. 4. Stop.', te: '1. ప్రారంభం. 2. N తీసుకోండి. 3. N % 2 == 0 అయితే సరి, లేకుంటే బేసి. 4. ముగింపు.' } },
+          ],
+          quiz: [
+            { id: 'c8cq1', question: { en: 'Which flowchart symbol asks a Yes/No question?', te: 'అవును/కాదు ప్రశ్నను ఏ ఫ్లోచార్ట్ గుర్తు సూచిస్తుంది?' }, options: [{ en: 'Diamond', te: 'డైమండ్' }, { en: 'Oval', te: 'అండాకారం' }, { en: 'Rectangle', te: 'దీర్ఘచతురస్రం' }, { en: 'Circle', te: 'వృత్తం' }], correctIndex: 0, explanation: { en: 'Decision branches (if/else) use the diamond shape.', te: 'నిర్ణయ శాఖల కోసం డైమండ్ ఆకారం వాడతాము.' } },
+          ],
+          revisionNotes: [
+            { en: 'Algorithm = Text steps; Flowchart = Diagram; Code = Computer language.', te: 'అల్గారిథమ్ = దశలు; ఫ్లోచార్ట్ = చిత్రం; కోడ్ = కంప్యూటర్ భాష.' },
+          ],
+        },
+      },
+    },
+  ],
+  c10: [
+    {
+      subjectId: 'c10-phy',
+      unitTitle: 'Light, Dispersion & Lenses (Board Core)',
+      unitTitleTe: 'కాంతి విక్షేపణం, ప్రిజం & కటకాలు',
+      topic: {
+        id: 'c10-phy-light',
+        title: 'Refraction Through a Prism & Dispersion (VIBGYOR)',
+        titleTe: 'ప్రిజం ద్వారా కాంతి వక్రీభవనం & విక్షేపణం (VIBGYOR)',
+        durationMinutes: 30,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Advanced',
+        printableType: 'diagram',
+        lesson: {
+          objectives: [
+            { en: 'Explain why white light splits into seven colors through a glass prism.', te: 'తెల్లని కాంతి ప్రిజం ద్వారా ఏడు రంగులుగా ఎందుకు విడిపోతుందో వివరించడం.' },
+            { en: 'Recall the VIBGYOR order and understand least vs most deviated colors.', te: 'VIBGYOR క్రమాన్ని మరియు అత్యధిక/అత్యల్ప విచలన రంగులను గుర్తుంచుకోవడం.' },
+          ],
+          introduction: {
+            en: 'Sunlight looks white, yet it hides a rainbow! When white light enters a triangular glass prism, each color bends at a slightly different angle — a phenomenon called dispersion.',
+            te: 'సూర్యరశ్మి తెల్లగా కనిపించినా అందులో 7 రంగులు దాగి ఉంటాయి. త్రిభుజాకార గాజు ప్రిజం గుండా వెళ్ళినప్పుడు ప్రతి రంగు వేర్వేరు కోణాలలో వంగుతుంది.',
+          },
+          visual: {
+            kind: 'image-light-prism',
+            caption: {
+              en: 'White light beam entering a glass prism splits cleanly into Violet, Indigo, Blue, Green, Yellow, Orange, and Red.',
+              te: 'గాజు ప్రిజం ద్వారా తెల్లని కాంతి ఏడు రంగుల వర్ణపటంగా విడిపోతున్న దృశ్యం.',
+            },
+            labels: ['Incident White Beam', 'Triangular Glass Prism', 'Refraction Inside Glass', 'VIBGYOR Spectrum', 'Convex Lens'],
+          },
+          steps: [
+            { heading: { en: '1. Refraction (Bending of Light)', te: '1. కాంతి వక్రీభవనం' }, body: { en: 'Light slows down and bends when moving from air into denser glass, then bends again when exiting back into air.', te: 'గాలి నుండి గాజులోకి వెళ్ళేటప్పుడు కాంతి వేగం తగ్గి వంగుతుంది.' } },
+            { heading: { en: '2. Red vs Violet Deviation', te: '2. ఎరుపు vs ఊదా రంగు' }, body: { en: 'Red has the longest wavelength, so it bends the LEAST. Violet has the shortest wavelength, so it bends the MOST.', te: 'ఎరుపు తరంగదైర్ఘ్యం ఎక్కువ కాబట్టి తక్కువ వంగుతుంది. ఊదా ఎక్కువ వంగుతుంది.' } },
+          ],
+          realLifeExamples: [
+            { en: 'Rainbows form when millions of rain droplets act like tiny prisms after rainfall.', te: 'వర్షపు చినుకులు చిన్న ప్రిజంల వలె పనిచేసి ఇంద్రధనుస్సును ఏర్పరుస్తాయి.' },
+          ],
+          activity: {
+            title: { en: 'Spectrum Sketch & Wavelength Ranking', te: 'వర్ణపట చిత్రం & రంగుల క్రమం' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Drawing activity only',
+            materials: ['Drawing sheet', '7 color pencils'],
+            howToIntroduce: { en: 'Draw a triangle prism and color the emerging rays from top Red to bottom Violet.', te: 'ప్రిజం గీసి పై నుండి ఎరుపు, కిందకు ఊదా వరకు 7 రంగులు వేయండి.' },
+            childParticipation: { en: 'Label wavelength trend (longest → shortest) along the colors.', te: 'ఎక్కువ నుండి తక్కువ తరంగదైర్ఘ్యం దిశను గుర్తించండి.' },
+            whatChildLearns: { en: 'Visual mastery of SSC dispersion exam diagrams.', te: '10వ తరగతి పరీక్షా డయాగ్రామ్‌ను సులభంగా గుర్తుంచుకోవడం.' },
+            parentGuidance: { en: 'Never stare directly into bright laser pointers or sunlight through a magnifying lens.', te: 'లెన్స్ ద్వారా ఎప్పుడూ సూర్యుని వైపు చూడకూడదు.' },
+          },
+          thinkPrompt: { en: 'If you place a second inverted glass prism in front of the rainbow band, what exits?', te: 'ఏడు రంగుల ముందు మరొక తలక్రిందుల ప్రిజం ఉంచితే ఏమి వస్తుంది?' },
+          fillBlanks: [
+            { id: 'c10lf-1', sentence: { en: 'The color that bends the MOST in a glass prism is ___.', te: 'ప్రిజంలో అత్యధికంగా వంగే రంగు ___.' }, answer: 'violet' },
+          ],
+          matchPairs: [
+            { id: 'c10lm1', left: 'Red light', right: 'Least deviation' },
+            { id: 'c10lm2', left: 'Violet light', right: 'Most deviation' },
+            { id: 'c10lm3', left: 'Raindrops', right: 'Natural tiny prisms' },
+          ],
+          writtenQuestions: [
+            { id: 'c10lw1', type: 'short', question: { en: 'Define dispersion of light and name one natural example.', te: 'కాంతి విక్షేపణం అంటే ఏమిటి? ఒక సహజ ఉదాహరణ ఇవ్వండి.' }, sampleAnswer: { en: 'Splitting of white light into seven constituent colors is dispersion. Example: rainbow formation.', te: 'తెల్లని కాంతి ఏడు రంగులుగా విడిపోవడాన్ని కాంతి విక్షేపణం అంటారు. ఉదా: ఇంద్రధనుస్సు.' } },
+          ],
+          quiz: [
+            { id: 'c10lq1', question: { en: 'Which color has the longest wavelength in the visible spectrum?', te: 'ఏ రంగుకు అత్యధిక తరంగదైర్ఘ్యం ఉంటుంది?' }, options: [{ en: 'Red', te: 'ఎరుపు' }, { en: 'Violet', te: 'ఊదా' }, { en: 'Blue', te: 'నీలం' }, { en: 'Indigo', te: 'ఇండిగో' }], correctIndex: 0, explanation: { en: 'Red has the longest wavelength (~700 nm) and bends the least.', te: 'ఎరుపు రంగుకు అత్యధిక తరంగదైర్ఘ్యం ఉండి తక్కువగా వంగుతుంది.' } },
+          ],
+          revisionNotes: [
+            { en: 'VIBGYOR order: Violet, Indigo, Blue, Green, Yellow, Orange, Red.', te: 'క్రమం: ఊదా, ఇండిగో, నీలం, ఆకుపచ్చ, పసుపు, నారింజ, ఎరుపు.' },
+          ],
+          safetyNote: {
+            en: 'Never look at the Sun directly or point magnifying lenses at eyes or skin.',
+            te: 'భూతద్దం ద్వారా సూర్యుడిని చూడకూడదు.',
+          },
+        },
+      },
+    },
+    {
+      subjectId: 'c10-mat',
+      unitTitle: 'Geometry, Pythagoras & 3D Mensuration',
+      unitTitleTe: 'జ్యామితి, పైథాగరస్ & 3D క్షేత్రమితి',
+      topic: {
+        id: 'c10-mat-geo',
+        title: 'Right Triangles, Pythagoras Theorem & 3D Solids',
+        titleTe: 'లంబకోణ త్రిభుజాలు, పైథాగరస్ & ఘన ఆకారాలు',
+        durationMinutes: 30,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Advanced',
+        printableType: 'lesson',
+        lesson: {
+          objectives: [
+            { en: 'Apply Pythagoras theorem (a² + b² = c²) to solve right-triangle lengths.', te: 'లంబకోణ త్రిభుజంలో పైథాగరస్ సిద్ధాంతం (a² + b² = c²) ఉపయోగించడం.' },
+            { en: 'Compare volumes of Cube, Cylinder, Cone, and Sphere.', te: 'ఘనం, స్తూపం, శంఖువు, గోళం ఘనపరిమాణాలను పోల్చడం.' },
+          ],
+          introduction: {
+            en: 'From building sturdy bridges to measuring ladder heights, geometry connects algebra directly to real 3D objects around us.',
+            te: 'వంతెనలు, భవనాల ఎత్తులు, భూమి కొలతల నుండి 3D వస్తువుల వరకు ప్రతిచోటా జ్యామితి ఉపయోగపడుతుంది.',
+          },
+          visual: {
+            kind: 'image-geometry',
+            caption: {
+              en: '3D geometric solids (cube, cone, cylinder, sphere, pyramid), fraction disc, protractor, set-square, and compass.',
+              te: '3D ఘన ఆకారాలు, భిన్నాల చక్రం, కోణమానిని, సెట్-స్క్వేర్ మరియు వృత్తలేఖిని.',
+            },
+            labels: ['Cube (a³)', 'Cone (⅓πr²h)', 'Cylinder (πr²h)', 'Sphere (4/3πr³)', 'Pyramid', 'Protractor & Compass'],
+          },
+          steps: [
+            { heading: { en: '1. Pythagoras Theorem', te: '1. పైథాగరస్ సిద్ధాంతం' }, body: { en: 'In any right-angled triangle, Hypotenuse² = Base² + Height². Example: 3² + 4² = 9 + 16 = 25 = 5²!', te: 'కర్ణం² = భూమి² + ఎత్తు². ఉదా: 3² + 4² = 25 = 5².' } },
+            { heading: { en: '2. Key 3D Volume Formulas', te: '2. ముఖ్య ఘనపరిమాణ సూత్రాలు' }, body: { en: 'Cylinder = πr²h · Cone = ⅓πr²h (exactly one-third of a cylinder!) · Sphere = (4/3)πr³.', te: 'స్తూపం = πr²h · శంఖువు = ⅓πr²h · గోళం = (4/3)πr³.' } },
+          ],
+          realLifeExamples: [
+            { en: 'A 10m ladder placed 6m away from a wall reaches √(10² − 6²) = √64 = 8m high.', te: '10 మీటర్ల నిచ్చెన గోడ నుండి 6 మీటర్ల దూరంలో ఉంచితే 8 మీటర్ల ఎత్తుకు చేరుతుంది.' },
+          ],
+          activity: {
+            title: { en: 'Find 3 Right-Triangle Triplets', te: 'పైథాగరస్ త్రికాలను కనుగొనండి' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Notebook & ruler',
+            materials: ['Grid notebook', 'Ruler', 'Compass'],
+            howToIntroduce: { en: 'Draw a 3cm × 4cm right angle and measure the hypotenuse — verify it equals 5cm.', te: '3 సెం.మీ × 4 సెం.మీ లంబకోణం గీసి కర్ణాన్ని కొలవండి (5 సెం.మీ).' },
+            childParticipation: { en: 'Check (6, 8, 10) and (5, 12, 13) using a² + b² = c².', te: '(6, 8, 10) మరియు (5, 12, 13) లెక్కలను పరీక్షించండి.' },
+            whatChildLearns: { en: 'Visual verification of theorem proofs.', te: 'సిద్ధాంతాన్ని స్వయంగా నిరూపించడం.' },
+            parentGuidance: { en: 'Encourage neat ruler alignment on graph squares.', te: 'గ్రాఫ్ పేపర్‌పై చక్కగా గీయమని ప్రోత్సహించండి.' },
+          },
+          thinkPrompt: { en: 'If a cone and cylinder share the same radius and height, how many cones of sand fill the cylinder?', te: 'ఒకే వ్యాసార్థం, ఎత్తు ఉన్న శంఖువు ఇసుకతో స్తూపాన్ని ఎన్ని సార్లలో నింపవచ్చు?' },
+          fillBlanks: [
+            { id: 'c10mf-1', sentence: { en: 'A cone holds exactly ___ of the volume of a cylinder with the same base and height.', te: 'శంఖువు ఘనపరిమాణం అదే స్తూపంలో ___ వంతు ఉంటుంది.' }, answer: 'one-third' },
+          ],
+          matchPairs: [
+            { id: 'c10mm1', left: 'Cube Volume', right: 'a³' },
+            { id: 'c10mm2', left: 'Cylinder Volume', right: 'πr²h' },
+            { id: 'c10mm3', left: 'Pythagorean Triplet', right: '3, 4, 5' },
+          ],
+          writtenQuestions: [
+            { id: 'c10mw1', type: 'short', question: { en: 'Find the hypotenuse of a right triangle with sides 5 cm and 12 cm.', te: '5 సెం.మీ మరియు 12 సెం.మీ భుజాలు గల లంబకోణ త్రిభుజం కర్ణం ఎంత?' }, sampleAnswer: { en: 'c = √(5² + 12²) = √(25 + 144) = √169 = 13 cm.', te: 'c = √(25 + 144) = √169 = 13 సెం.మీ.' } },
+          ],
+          quiz: [
+            { id: 'c10mq1', question: { en: 'In a right triangle with legs 6 cm and 8 cm, what is the hypotenuse?', te: '6 సెం.మీ, 8 సెం.మీ భుజాల లంబకోణ త్రిభుజ కర్ణం?' }, options: [{ en: '10 cm', te: '10 సెం.మీ' }, { en: '12 cm', te: '12 సెం.మీ' }, { en: '14 cm', te: '14 సెం.మీ' }, { en: '9 cm', te: '9 సెం.మీ' }], correctIndex: 0, explanation: { en: '6² + 8² = 36 + 64 = 100 = 10².', te: '36 + 64 = 100 = 10².' } },
+          ],
+          revisionNotes: [
+            { en: 'Remember triplets: (3,4,5), (5,12,13), (6,8,10), (8,15,17).', te: 'ముఖ్య త్రికాలు: (3,4,5), (5,12,13), (6,8,10).' },
+          ],
+        },
+      },
+    },
+    {
+      subjectId: 'c10-soc',
+      unitTitle: 'India: Physical Geography & Globe Reading',
+      unitTitleTe: 'భారతదేశం: భూస్వరూపాలు & గ్లోబ్ అధ్యయనం',
+      topic: {
+        id: 'c10-soc-geo',
+        title: 'Himalayas, River Plains, Deccan Plateau & Coastal Lines',
+        titleTe: 'హిమాలయాలు, నదీ మైదానాలు, దక్కన్ పీఠభూమి & తీర ప్రాంతాలు',
+        durationMinutes: 30,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Advanced',
+        printableType: 'diagram',
+        lesson: {
+          objectives: [
+            { en: 'Identify the six major physiographic divisions of India on a globe/map.', te: 'భారతదేశ ప్రధాన భూస్వరూపాలను గుర్తించడం.' },
+            { en: 'Explain how latitudes, longitudes, and compass directions locate any city.', te: 'అక్షాంశాలు, రేఖాంశాలు మరియు దిక్కులతో ప్రదేశాలను గుర్తించడం.' },
+          ],
+          introduction: {
+            en: 'India’s geography spans towering snow-capped Himalayas, fertile northern plains, ancient Deccan plateaus, deserts, coastal plains, and lush islands — shaping climate, rivers, and agriculture.',
+            te: 'భారతదేశంలో ఎత్తైన హిమాలయాలు, సారవంతమైన మైదానాలు, దక్కన్ పీఠభూమి, ఎడారులు మరియు సుదీర్ఘ తీర ప్రాంతం ఉన్నాయి.',
+          },
+          visual: {
+            kind: 'image-geography',
+            caption: {
+              en: 'Physical globe showing Asia and the Indian peninsula surrounded by turquoise oceans beside a brass compass and atlas.',
+              te: 'భారత ఉపఖండం, సముద్రాలు, దిక్సూచి మరియు అట్లాస్‌తో కూడిన గ్లోబ్ చిత్రం.',
+            },
+            labels: ['Himalayas (North)', 'Northern Plains', 'Deccan Plateau', 'Arabian Sea (West)', 'Bay of Bengal (East)', 'Compass Directions'],
+          },
+          steps: [
+            { heading: { en: '1. Major Relief Divisions', te: '1. ప్రధాన భూస్వరూపాలు' }, body: { en: 'Himalayas shield India from cold northern winds and feed perennial rivers (Ganga, Brahmaputra). South of them lie fertile alluvial plains and the triangular Deccan Plateau.', te: 'హిమాలయాలు చల్లని గాలులను ఆపి నదులకు నీటిని ఇస్తాయి. దక్షిణాన దక్కన్ పీఠభూమి ఉంది.' } },
+            { heading: { en: '2. Surrounding Seas & Rivers', te: '2. సముద్రాలు & నదులు' }, body: { en: 'Arabian Sea to the West, Bay of Bengal to the East, and Indian Ocean to the South. Major peninsular rivers like Godavari and Krishna flow east into the Bay of Bengal.', te: 'పశ్చిమాన అరేబియా సముద్రం, తూర్పున బంగాళాఖాతం, దక్షిణాన హిందూ మహాసముద్రం ఉన్నాయి.' } },
+          ],
+          realLifeExamples: [
+            { en: 'Hyderabad and much of Telangana sit on the mineral-rich Deccan Plateau.', te: 'తెలంగాణ ప్రధానంగా దక్కన్ పీఠభూమి ప్రాంతంలో ఉంది.' },
+          ],
+          activity: {
+            title: { en: 'Compass & Water-Body Locator', te: 'దిక్కులు & సముద్రాల గుర్తింపు' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Atlas/globe observation',
+            materials: ['Notebook', 'Color pencils'],
+            howToIntroduce: { en: 'Sketch a simple triangle for peninsular India and label N, S, E, W and the 3 oceans/seas.', te: 'భారత దక్షిణ భాగాన్ని గీసి 4 దిక్కులు మరియు 3 సముద్రాలను గుర్తించండి.' },
+            childParticipation: { en: 'Trace Godavari and Krishna flowing eastward toward the Bay of Bengal.', te: 'గోదావరి, కృష్ణా నదులు తూర్పున బంగాళాఖాతంలో కలిసే మార్గాన్ని చూపండి.' },
+            whatChildLearns: { en: 'Spatial orientation for board map-pointing questions.', te: 'మ్యాప్ పాయింటింగ్ ప్రశ్నలకు పూర్తి అవగాహన.' },
+            parentGuidance: { en: 'Use sunrise (East) at home to connect real compass directions.', te: 'సూర్యోదయం (తూర్పు) ద్వారా దిక్కులను చూపించండి.' },
+          },
+          thinkPrompt: { en: 'Why are the Indo-Gangetic Plains densely populated compared to high mountains?', te: 'పర్వత ప్రాంతాల కంటే నదీ మైదానాలలో జనాభా ఎందుకు ఎక్కువగా ఉంటుంది?' },
+          fillBlanks: [
+            { id: 'c10sf-1', sentence: { en: 'The ___ lies to the east of peninsular India.', te: 'భారతదేశానికి తూర్పున ఉన్న సముద్రం ___.' }, answer: 'Bay of Bengal' },
+          ],
+          matchPairs: [
+            { id: 'c10sm1', left: 'West of India', right: 'Arabian Sea' },
+            { id: 'c10sm2', left: 'East of India', right: 'Bay of Bengal' },
+            { id: 'c10sm3', left: 'South of India', right: 'Indian Ocean' },
+          ],
+          writtenQuestions: [
+            { id: 'c10sw1', type: 'short', question: { en: 'Mention two benefits of the Himalayas for India.', te: 'భారతదేశానికి హిమాలయాల వల్ల కలిగే రెండు ప్రయోజనాలు రాయండి.' }, sampleAnswer: { en: 'They block freezing Central Asian winds and act as the source of perennial rivers.', te: 'అవి చల్లని గాలులను ఆపుతాయి మరియు జీవనదులకు జన్మస్థానం.' } },
+          ],
+          quiz: [
+            { id: 'c10sq1', question: { en: 'Into which water body do the Godavari and Krishna rivers drain?', te: 'గోదావరి, కృష్ణా నదులు ఏ సముద్రంలో కలుస్తాయి?' }, options: [{ en: 'Bay of Bengal', te: 'బంగాళాఖాతం' }, { en: 'Arabian Sea', te: 'అరేబియా సముద్రం' }, { en: 'Red Sea', te: 'ఎర్ర సముద్రం' }, { en: 'Dead Sea', te: 'మృత సముద్రం' }], correctIndex: 0, explanation: { en: 'Most Deccan peninsular rivers flow eastward into the Bay of Bengal.', te: 'ఇవి తూర్పుగా ప్రవహించి బంగాళాఖాతంలో కలుస్తాయి.' } },
+          ],
+          revisionNotes: [
+            { en: 'North = Himalayas · Center = Deccan Plateau · East = Bay of Bengal · West = Arabian Sea.', te: 'ఉత్తరం=హిమాలయాలు · మధ్య=దక్కన్ పీఠభూమి · తూర్పు=బంగాళాఖాతం · పశ్చిమం=అరేబియా.' },
+          ],
+        },
+      },
+    },
+    {
+      subjectId: 'c10-eng',
+      unitTitle: 'Reading Comprehension & Essay Writing',
+      unitTitleTe: 'అవగాహన పఠనం & వ్యాస రచన',
+      topic: {
+        id: 'c10-eng-comp',
+        title: 'PEEL Paragraphs, Active Reading & Formal Letters',
+        titleTe: 'పేరా రచన, అవగాహన పఠనం & అధికారిక లేఖలు',
+        durationMinutes: 25,
+        contentStatus: 'complete',
+        syllabusSource: 'Core Curriculum',
+        difficulty: 'Advanced',
+        printableType: 'worksheet',
+        lesson: {
+          objectives: [
+            { en: 'Organize clear essays using Introduction, Body Paragraphs (PEEL), and Conclusion.', te: 'ఉపోద్ఘాతం, ప్రధాన భాగం, ముగింపుతో చక్కని వ్యాసం రాయడం.' },
+            { en: 'Answer unseen reading passages accurately using evidence from the text.', te: 'పఠన పేరాలోని ఆధారాలతో సరైన సమాధానాలు రాయడం.' },
+          ],
+          introduction: {
+            en: 'Great writing feels effortless to read! Whether writing an SSC board essay, speech, or formal letter, organizing ideas clearly earns full marks and builds lifelong confidence.',
+            te: 'స్పష్టమైన నిర్మాణంతో రాసిన వ్యాసాలు, లేఖలు చదవడానికి సులభంగా ఉండి పరీక్షలలో పూర్తి మార్కులు తెస్తాయి.',
+          },
+          visual: {
+            kind: 'image-languages',
+            caption: {
+              en: 'Storybooks, lined writing notebook, and fountain pen representing reading, grammar, and structured writing.',
+              te: 'కథల పుస్తకాలు, నోట్‌బుక్ మరియు పెన్ — పఠనం, వ్యాకరణం & రచనా నైపుణ్యాలకు ప్రతీక.',
+            },
+            labels: ['Read for Main Idea', 'Find Keywords', 'Plan PEEL Paragraph', 'Revise Grammar & Punctuation'],
+          },
+          steps: [
+            { heading: { en: '1. The PEEL Paragraph Formula', te: '1. PEEL పేరా సూత్రం' }, body: { en: 'P = Point (main idea) · E = Evidence (fact/example) · E = Explain (why it matters) · L = Link (connect back).', te: 'P=ముఖ్య అంశం · E=ఉదాహరణ · E=వివరణ · L=ముగింపు అనుసంధానం.' } },
+            { heading: { en: '2. Formal Letter Checklist', te: '2. అధికారిక లేఖా క్రమం' }, body: { en: 'Sender Address → Date → Receiver Address → Subject → Salutation → Clear Body → Yours sincerely/faithfully.', te: 'చిరునామా → తేదీ → విషయం → సంబోధన → ప్రధాన విషయం → ముగింపు.' } },
+          ],
+          realLifeExamples: [
+            { en: 'Writing a polite request letter to your school headmaster for a science club or library book.', te: 'పాఠశాల ప్రధానోపాధ్యాయునికి లైబ్రరీ పుస్తకాల కోసం లేఖ రాయడం.' },
+          ],
+          activity: {
+            title: { en: 'Write a 4-Sentence PEEL Paragraph', te: '4 వాక్యాల PEEL పేరా రాయండి' },
+            adultSupervisionRequired: false,
+            supervisionLabel: 'Writing notebook',
+            materials: ['Lined notebook', 'Pen'],
+            howToIntroduce: { en: 'Topic: "Why reading 20 minutes a day helps every student." Write one sentence each for P, E, E, L.', te: '"రోజుకు 20 నిమిషాలు పుస్తకం చదవడం ఎందుకు మంచిది?" అనే అంశంపై 4 వాక్యాలు రాయండి.' },
+            childParticipation: { en: 'Underline your Point sentence and circle your example.', te: 'ముఖ్య అంశానికి గీత గీసి ఉదాహరణను గుర్తించండి.' },
+            whatChildLearns: { en: 'Writing focused, persuasive English paragraphs with clear logic.', te: 'స్పష్టమైన ఇంగ్లీష్ పేరాలు రాయడం.' },
+            parentGuidance: { en: 'Check capitalization, full stops, and tense consistency.', te: 'పెద్ద అక్షరాలు, ఫుల్‌స్టాప్ మరియు కాలాలను సరిచూడండి.' },
+          },
+          thinkPrompt: { en: 'Why is reading the questions BEFORE reading an unseen passage helpful during exams?', te: 'పరీక్షలో పేరా చదివే ముందే ప్రశ్నలు చదవడం ఎందుకు ఉపయోగకరం?' },
+          fillBlanks: [
+            { id: 'c10ef-1', sentence: { en: 'In the PEEL method, the letter P stands for ___.', te: 'PEEL పద్ధతిలో P అంటే ___.' }, answer: 'Point' },
+          ],
+          matchPairs: [
+            { id: 'c10em1', left: 'P — Point', right: 'Main idea of paragraph' },
+            { id: 'c10em2', left: 'E — Evidence', right: 'Fact or real example' },
+            { id: 'c10em3', left: 'L — Link', right: 'Connect to next idea' },
+          ],
+          writtenQuestions: [
+            { id: 'c10ew1', type: 'short', question: { en: 'List the three main sections of a standard school essay.', te: 'వ్యాస రచనలోని మూడు ప్రధాన భాగాలను రాయండి.' }, sampleAnswer: { en: '1. Introduction, 2. Body Paragraphs, and 3. Conclusion.', te: '1. ఉపోద్ఘాతం, 2. ప్రధాన భాగం, 3. ముగింపు.' } },
+          ],
+          quiz: [
+            { id: 'c10eq1', question: { en: 'Which part of a formal letter quickly tells the reader what the letter is about?', te: 'అధికారిక లేఖ దేని గురించో త్వరగా తెలిపే భాగం?' }, options: [{ en: 'Subject line', te: 'విషయం (Subject)' }, { en: 'Pin code', te: 'పిన్‌కోడ్' }, { en: 'Margin', te: 'మార్జిన్' }, { en: 'Date', te: 'తేదీ' }], correctIndex: 0, explanation: { en: 'The Subject line summarizes the letter’s purpose in one short phrase.', te: 'విషయం అనే లైన్ లేఖ ఉద్దేశ్యాన్ని ఒక్క వాక్యంలో చెబుతుంది.' } },
+          ],
+          revisionNotes: [
+            { en: 'Always check Subject-Verb agreement, tense consistency, and punctuation.', te: 'వాక్య నిర్మాణం, కాలాలు మరియు విరామ చిహ్నాలను తప్పకుండా సరిచూడండి.' },
+          ],
+        },
+      },
+    },
+  ],
+};

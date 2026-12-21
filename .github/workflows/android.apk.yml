@@ -34,6 +34,14 @@ jobs:
       - name: Setup Android
         run: |
           npm install --legacy-peer-deps @capacitor/core@^7 @capacitor/cli@^7 @capacitor/android@^7
+          cat > capacitor.config.json <<'EOF'
+          {
+            "appId": "in.skandafuturekids.app",
+            "appName": "Skanda Future Kids",
+            "webDir": "dist",
+            "server": { "androidScheme": "https" }
+          }
+          EOF
           npx cap add android
           npx cap sync android
 
@@ -41,14 +49,12 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import re
           p = Path("android/settings.gradle")
           s = p.read_text()
           if "https://jitpack.io" not in s:
-              pattern = r"(dependencyResolutionManagement\\s*\\{[\\s\\S]*?repositories\\s*\\{[\\s\\S]*?mavenCentral\\(\\))"
-              s, count = re.subn(pattern, r"\\1\\n        maven { url 'https://jitpack.io' }", s, count=1)
-              if count != 1:
-                  raise SystemExit("Could not add JitPack to settings.gradle dependency repositories")
+              if "mavenCentral()" not in s:
+                  raise SystemExit("Could not find mavenCentral() in settings.gradle")
+              s = s.replace("mavenCentral()", "mavenCentral()\\n        maven { url 'https://jitpack.io' }", 1)
               p.write_text(s)
           print("JitPack added to Android dependency repositories.")
           PY

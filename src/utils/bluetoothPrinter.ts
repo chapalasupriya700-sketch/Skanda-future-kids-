@@ -1,4 +1,5 @@
 // Real Web Bluetooth ESC/POS thermal printer utility (zero simulated connections).
+import { makeEscPosRasterBytes } from './escPosRaster.ts';
 
 const PRINTER_SERVICE_UUIDS = [
   '000018f0-0000-1000-8000-00805f9b34fb',
@@ -65,31 +66,8 @@ export async function connectBluetoothPrinter(): Promise<ConnectedPrinter> {
 export function disconnectBluetoothPrinter(printer: ConnectedPrinter | null): void {
   try { if (printer?.device.gatt?.connected) printer.device.gatt.disconnect(); } catch { /* Ignore disconnect errors. */ }
 }
-function encodeEscPosText(text: string, widthChars: 32 | 48): Uint8Array {
-  if (/[^\x20-\x7E\n\r\t]/.test(text)) {
-    throw new Error('ఈ POS text mode Telugu అక్షరాలను print చేయదు. Telugu content తొలగిపోకుండా printing ఆపబడింది. Telugu కోసం image/raster printing support అవసరం; A4/A5 Print / Save PDF వాడండి.');
-  }
-  const lines = wrapText(text, widthChars);
-  return new Uint8Array([0x1b, 0x40, ...new TextEncoder().encode(lines + '\n\n\n'), 0x1d, 0x56, 0x42, 0x00]);
-}
-function wrapText(text: string, maxCols: number): string {
-  const out: string[] = [];
-  for (const rawLine of text.split('\n')) {
-    const trimmed = rawLine.trimEnd();
-    if (trimmed.length <= maxCols) { out.push(trimmed); continue; }
-    const words = trimmed.split(/\s+/);
-    let current = '';
-    for (const word of words) {
-      if (!current) current = word.slice(0, maxCols);
-      else if (current.length + 1 + word.length <= maxCols) current += ' ' + word;
-      else { out.push(current); current = word.slice(0, maxCols); }
-    }
-    if (current) out.push(current);
-  }
-  return out.join('\n');
-}
 export async function sendEscPosReceipt(printer: ConnectedPrinter, receiptText: string, paperWidth: '58mm' | '80mm'): Promise<void> {
-  const bytes = encodeEscPosText(receiptText, paperWidth === '58mm' ? 32 : 48);
+  const bytes = makeEscPosRasterBytes(receiptText, paperWidth === '58mm' ? 384 : 576);
   for (let offset = 0; offset < bytes.length; offset += 100) {
     const chunk = bytes.slice(offset, offset + 100);
     if (printer.characteristic.properties.writeWithoutResponse && printer.characteristic.writeValueWithoutResponse) await printer.characteristic.writeValueWithoutResponse(chunk);

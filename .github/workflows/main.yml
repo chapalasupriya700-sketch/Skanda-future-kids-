@@ -56,7 +56,7 @@ jobs:
           if "https://jitpack.io" not in s:
               if "mavenCentral()" not in s:
                   raise SystemExit("Could not find mavenCentral() in android/build.gradle")
-              s = s.replace("mavenCentral()", "mavenCentral()\\n        maven { url 'https://jitpack.io' }", 1)
+              s = s.replace("mavenCentral()", "mavenCentral()" + chr(10) + "        maven { url 'https://jitpack.io' }", 1)
               p.write_text(s)
           print("JitPack added to Android build repositories.")
           PY

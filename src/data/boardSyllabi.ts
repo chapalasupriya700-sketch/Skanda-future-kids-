@@ -17,8 +17,8 @@ export const EDUCATION_BOARDS: BoardMeta[] = [
     name: 'Andhra Pradesh State Syllabus — Classes 1–10',
     nameTe: 'ఆంధ్రప్రదేశ్ రాష్ట్ర సిలబస్ — 1 నుండి 10వ తరగతి',
     badgeColor: 'bg-indigo-700 text-white',
-    sourceNote: 'Full AP State Syllabus (Classes 1–10) including AP Class 6–10 Telugu (తెలుగు బాట, అక్షరార్చన + రామాయణం), Maths, Science, Social, Hindi & English — all studied right inside this app with interactive diagrams, examples, Q&A & quizzes.',
-    sourceNoteTe: 'ఆంధ్రప్రదేశ్ 1–10 తరగతుల పూర్తి సిలబస్ (తెలుగు బాట, అక్షరార్చన + రామాయణం సహా) — ఏ ఇతర యాప్ అవసరం లేకుండా ఇక్కడే పటాలు, వివరణలు, ప్రశ్నలు & క్విజ్‌తో చదువుకోండి.',
+    sourceNote: 'AP SCERT learning support for Classes 1–10. Chapter lists and practice material are supplementary; confirm the current textbook edition and official chapter order with the school before use.',
+    sourceNoteTe: 'AP SCERT 1–10 తరగతుల అభ్యాస సహాయక సమాచారం. ఇక్కడి పాఠాలు, అభ్యాస పత్రాలు అనుబంధ మెటీరియల్ మాత్రమే; ప్రస్తుత పాఠ్యపుస్తక ఎడిషన్ మరియు పాఠాల క్రమాన్ని పాఠశాలతో నిర్ధారించండి.',
   },
   {
     id: 'TS_SCERT',
@@ -26,8 +26,8 @@ export const EDUCATION_BOARDS: BoardMeta[] = [
     name: 'Telangana State Syllabus — Classes 1–10',
     nameTe: 'తెలంగాణ రాష్ట్ర సిలబస్ — 1 నుండి 10వ తరగతి',
     badgeColor: 'bg-emerald-700 text-white',
-    sourceNote: 'Full Telangana State Syllabus (Classes 1–10) including TS Class 6–10 Telugu (తెలుగు వాచకం, సింగిడి–1 + రామాయణం), Telangana heritage, Maths, Science, Social, Hindi & English — all studied right inside this app.',
-    sourceNoteTe: 'తెలంగాణ 1–10 తరగతుల పూర్తి సిలబస్ (తెలుగు వాచకం, సింగిడి–1, రామాయణం & తెలంగాణ వారసత్వం సహా) — ఏ ఇతర యాప్ అవసరం లేకుండా ఇక్కడే పూర్తిగా నేర్చుకోండి.',
+    sourceNote: 'Telangana SCERT learning support for Classes 1–10. Chapter lists and practice material are supplementary; confirm the current textbook edition and official chapter order with the school before use.',
+    sourceNoteTe: 'తెలంగాణ SCERT 1–10 తరగతుల అభ్యాస సహాయక సమాచారం. ఇక్కడి పాఠాలు, అభ్యాస పత్రాలు అనుబంధ మెటీరియల్ మాత్రమే; ప్రస్తుత పాఠ్యపుస్తక ఎడిషన్ మరియు పాఠాల క్రమాన్ని పాఠశాలతో నిర్ధారించండి.',
   },
 ];
 

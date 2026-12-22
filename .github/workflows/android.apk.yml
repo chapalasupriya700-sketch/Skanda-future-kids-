@@ -49,14 +49,20 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          p = Path("android/build.gradle")
+          p = Path("android/settings.gradle")
           s = p.read_text()
+          marker = "dependencyResolutionManagement {"
+          base = s.find(marker)
+          if base < 0:
+              raise SystemExit("Could not find dependencyResolutionManagement in settings.gradle")
+          repo = s.find("repositories {", base)
+          if repo < 0:
+              raise SystemExit("Could not find dependency repositories in settings.gradle")
+          insert_at = repo + len("repositories {")
           if "https://jitpack.io" not in s:
-              if "mavenCentral()" not in s:
-                  raise SystemExit("Could not find mavenCentral() in android/build.gradle")
-              s = s.replace("mavenCentral()", "mavenCentral()" + chr(10) + "        maven { url 'https://jitpack.io' }", 1)
+              s = s[:insert_at] + chr(10) + "        maven { url 'https://jitpack.io' }" + s[insert_at:]
               p.write_text(s)
-          print("JitPack added to Android build repositories.")
+          print("JitPack added to dependencyResolutionManagement repositories.")
           PY
       - name: Build APK
         run: |

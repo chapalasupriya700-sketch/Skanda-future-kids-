@@ -89,26 +89,30 @@ export function PrintModal({
     return buildAcademySyllabusText(academy, lang !== 'english');
   })();
 
-  const handleUniversalPrint = async () => {
-    const selected = window.prompt(
-      'Choose printer type:\n1 - Bluetooth Classic (paired)\n2 - Bluetooth BLE\n3 - USB OTG\n4 - Wi-Fi / LAN\n5 - Android Print / Save PDF',
-      '1',
-    );
-    if (!selected) return;
-    if (selected === '5') { window.print(); return; }
-    const modes: Record<string, NativePrintMode> = { '1': 'bluetooth', '2': 'ble', '3': 'usb', '4': 'wifi' };
-    const mode = modes[selected];
-    if (!mode) { setBtStatus('Invalid printer option.'); return; }
-    let host: string | undefined;
-    if (mode === 'wifi') {
-      host = window.prompt('Enter Wi-Fi printer IP address (example: 192.168.1.50):')?.trim();
-      if (!host) return;
+  const [showPrinterOptions, setShowPrinterOptions] = useState(false);
+  const [wifiHost, setWifiHost] = useState('');
+
+  const handleUniversalPrint = () => {
+    setShowPrinterOptions((visible) => !visible);
+  };
+
+  const handleNativePrint = async (mode: NativePrintMode | 'android') => {
+    if (mode === 'android') {
+      setShowPrinterOptions(false);
+      window.print();
+      return;
+    }
+    const host = mode === 'wifi' ? wifiHost.trim() : undefined;
+    if (mode === 'wifi' && !host) {
+      setBtStatus('Enter the Wi-Fi printer IP address first.');
+      return;
     }
     setBtBusy(true);
-    setBtStatus('Connecting to printer...');
+    setBtStatus(mode === 'bluetooth' ? 'Finding paired Bluetooth printers...' : 'Connecting to printer...');
     try {
       const result = await printNativeReceipt(mode, shareText, paper === 'POS58' ? '58mm' : '80mm', host);
       setBtStatus(result);
+      setShowPrinterOptions(false);
     } catch (err: unknown) {
       setBtStatus(err instanceof Error ? err.message : 'Printer connection failed.');
     } finally {
@@ -333,6 +337,42 @@ export function PrintModal({
             </button>
           </div>
         </div>
+
+        {showPrinterOptions && (
+          <div className="no-print mx-4 sm:mx-5 my-3 rounded-xl border border-indigo-200 bg-indigo-50 p-3">
+            <div className="flex items-center justify-between gap-2 mb-3">
+              <div>
+                <h3 className="text-sm font-bold text-slate-900">Choose printer</h3>
+                <p className="text-xs text-slate-600">Tap one option below. Bluetooth Classic uses printers already paired in Android Settings.</p>
+              </div>
+              <button type="button" onClick={() => setShowPrinterOptions(false)} className="rounded-lg border bg-white px-2 py-1 text-xs">Close</button>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+              <button type="button" disabled={btBusy} onClick={() => void handleNativePrint('bluetooth')} className="rounded-lg border border-sky-300 bg-white p-3 text-left text-sm font-semibold text-slate-900 disabled:opacity-50">
+                <Bluetooth className="inline w-4 h-4 mr-2" />Bluetooth Classic (Paired)
+                <span className="block pl-6 text-xs font-normal text-slate-600">Niyama / other paired thermal printer</span>
+              </button>
+              <button type="button" disabled={btBusy} onClick={() => void handleNativePrint('ble')} className="rounded-lg border bg-white p-3 text-left text-sm font-semibold text-slate-900 disabled:opacity-50">
+                Bluetooth BLE
+                <span className="block text-xs font-normal text-slate-600">Scan for BLE printers</span>
+              </button>
+              <button type="button" disabled={btBusy} onClick={() => void handleNativePrint('usb')} className="rounded-lg border bg-white p-3 text-left text-sm font-semibold text-slate-900 disabled:opacity-50">
+                USB OTG
+                <span className="block text-xs font-normal text-slate-600">USB thermal printer with OTG adapter</span>
+              </button>
+              <div className="rounded-lg border bg-white p-3">
+                <label className="block text-sm font-semibold text-slate-900" htmlFor="wifi-printer-host">Wi-Fi / LAN printer</label>
+                <input id="wifi-printer-host" value={wifiHost} onChange={(event) => setWifiHost(event.target.value)} placeholder="192.168.1.50" className="mt-2 w-full rounded-md border px-2 py-1.5 text-sm" />
+                <button type="button" disabled={btBusy} onClick={() => void handleNativePrint('wifi')} className="mt-2 rounded-md bg-indigo-700 px-3 py-2 text-xs font-semibold text-white disabled:opacity-50">Connect & Print</button>
+              </div>
+              <button type="button" onClick={() => void handleNativePrint('android')} className="rounded-lg border bg-white p-3 text-left text-sm font-semibold text-slate-900">
+                <Printer className="inline w-4 h-4 mr-2" />Android Print / Save PDF
+                <span className="block pl-6 text-xs font-normal text-slate-600">For A4 / A5 printers and PDF</span>
+              </button>
+            </div>
+            {btBusy && <p className="mt-3 text-xs text-indigo-800">Please wait…</p>}
+          </div>
+        )}
 
         {/* Printable Document Preview */}
         <div className="flex-1 overflow-y-auto bg-slate-100 p-4 sm:p-6">

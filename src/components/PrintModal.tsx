@@ -279,7 +279,7 @@ export function PrintModal({
               className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-700 text-white font-semibold hover:bg-indigo-800 disabled:opacity-50 whitespace-nowrap shrink-0"
             >
               {btBusy ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Printer className="w-3.5 h-3.5" />}
-              Universal Print
+              Choose Printer
             </button>
             {!btPrinter ? (
               <button
@@ -343,7 +343,7 @@ export function PrintModal({
             <div className="flex items-center justify-between gap-2 mb-3">
               <div>
                 <h3 className="text-sm font-bold text-slate-900">Choose printer</h3>
-                <p className="text-xs text-slate-600">Tap one option below. Bluetooth Classic uses printers already paired in Android Settings.</p>
+                <p className="text-xs text-slate-600">Choose a connection method. Bluetooth Classic uses printers already paired in Android Settings. Telugu POS text printing needs printer-specific raster support; use Android Print / Save PDF for Telugu pages.</p>
               </div>
               <button type="button" onClick={() => setShowPrinterOptions(false)} className="rounded-lg border bg-white px-2 py-1 text-xs">Close</button>
             </div>

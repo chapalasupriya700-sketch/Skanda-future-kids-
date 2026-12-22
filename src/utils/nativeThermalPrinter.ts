@@ -19,7 +19,7 @@ function makeEscPosBytes(text: string, width: 32 | 48): Uint8Array {
 }
 export type NativePrintMode = 'bluetooth' | 'ble' | 'usb' | 'wifi';
 export async function printNativeReceipt(mode: NativePrintMode, text: string, paperWidth: '58mm' | '80mm', host?: string): Promise<string> {
-  const data = bytesToBase64(makeEscPosBytes(text, paperWidth === '58mm' ? 32 : 48));
+  const data = bytesToBase64(makeEscPosRasterBytes(text, paperWidth === '58mm' ? 384 : 576));
   let target: PrintTarget;
   if (mode === 'bluetooth') {
     const { devices } = await ThermalPrinter.list({ transport: 'bluetooth' });

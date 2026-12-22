@@ -1,7 +1,7 @@
 /**
- * Render receipt text as ESC/POS raster rows.
- * Rendering Telugu in the Android/WebView canvas avoids relying on the
- * printer's limited built-in character code pages.
+ * Render Telugu/English receipt text as ESC/POS raster data.
+ * One bitmap contains all wrapped lines, so Telugu vowel signs and
+ * conjuncts are drawn together instead of being split across raster rows.
  */
 export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8Array {
   if (typeof document === 'undefined') {
@@ -9,16 +9,24 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
   }
 
   const canvas = document.createElement('canvas');
-  canvas.width = widthDots;
-  canvas.height = 36;
   const ctx = canvas.getContext('2d', { willReadFrequently: true });
   if (!ctx) throw new Error('Could not prepare the printer image.');
 
-  const font = '22px "Noto Sans Telugu", "Noto Sans", "Arial", sans-serif';
+  const font = '22px "Noto Sans Telugu", "Noto Sans", "Nirmala UI", Arial, sans-serif';
+  const lineHeight = 32;
+  const maxTextWidth = widthDots - 16;
   ctx.font = font;
-  ctx.textBaseline = 'top';
 
-  const maxTextWidth = widthDots - 12;
+  const segment = (value: string): string[] => {
+    const Segmenter = (Intl as unknown as {
+      Segmenter?: new (locale?: string, options?: { granularity: 'grapheme' }) => {
+        segment: (input: string) => Iterable<{ segment: string }>;
+      };
+    }).Segmenter;
+    if (Segmenter) return Array.from(new Segmenter('te', { granularity: 'grapheme' }).segment(value), part => part.segment);
+    return Array.from(value);
+  };
+
   const lines: string[] = [];
   for (const paragraph of text.replace(/\r/g, '').split('\n')) {
     if (!paragraph) {
@@ -26,8 +34,7 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
       continue;
     }
     let line = '';
-    for (const word of paragraph.split(/\s+/)) {
-      if (!word) continue;
+    for (const word of paragraph.trim().split(/\s+/)) {
       const candidate = line ? line + ' ' + word : word;
       if (ctx.measureText(candidate).width <= maxTextWidth) {
         line = candidate;
@@ -35,12 +42,11 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
       }
       if (line) lines.push(line);
       line = '';
-      // Break unusually long words by Unicode code point, not UTF-16 unit.
-      for (const char of Array.from(word)) {
-        const next = line + char;
+      for (const cluster of segment(word)) {
+        const next = line + cluster;
         if (line && ctx.measureText(next).width > maxTextWidth) {
           lines.push(line);
-          line = char;
+          line = cluster;
         } else {
           line = next;
         }
@@ -49,42 +55,45 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
     if (line) lines.push(line);
   }
 
+  if (lines.length === 0) lines.push('');
   const widthBytes = widthDots / 8;
-  const chunks: Uint8Array[] = [new Uint8Array([0x1b, 0x40])];
-  for (const line of lines) {
-    ctx.fillStyle = '#ffffff';
-    ctx.fillRect(0, 0, widthDots, canvas.height);
-    if (line) {
-      ctx.fillStyle = '#000000';
-      ctx.font = font;
-      ctx.fillText(line, 4, 4, maxTextWidth);
-    }
-    const pixels = ctx.getImageData(0, 0, widthDots, canvas.height).data;
-    const raster = new Uint8Array(widthBytes * canvas.height);
-    for (let y = 0; y < canvas.height; y++) {
-      for (let x = 0; x < widthDots; x++) {
-        const p = (y * widthDots + x) * 4;
-        const luminance = (pixels[p] * 299 + pixels[p + 1] * 587 + pixels[p + 2] * 114) / 1000;
-        if (pixels[p + 3] > 0 && luminance < 160) {
-          raster[y * widthBytes + (x >> 3)] |= 0x80 >> (x & 7);
-        }
+  const contentHeight = lines.length * lineHeight + 8;
+  if (contentHeight > 60000) throw new Error('Receipt is too long for one thermal print job. Print one lesson or section at a time.');
+
+  canvas.width = widthDots;
+  canvas.height = contentHeight;
+  ctx.fillStyle = '#ffffff';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.font = font;
+  ctx.textBaseline = 'top';
+  ctx.fillStyle = '#000000';
+  lines.forEach((line, index) => {
+    if (line) ctx.fillText(line, 4, 4 + index * lineHeight, maxTextWidth);
+  });
+
+  const pixels = ctx.getImageData(0, 0, widthDots, contentHeight).data;
+  const raster = new Uint8Array(widthBytes * contentHeight);
+  for (let y = 0; y < contentHeight; y++) {
+    for (let x = 0; x < widthDots; x++) {
+      const p = (y * widthDots + x) * 4;
+      const luminance = (pixels[p] * 299 + pixels[p + 1] * 587 + pixels[p + 2] * 114) / 1000;
+      if (pixels[p + 3] > 0 && luminance < 160) {
+        raster[y * widthBytes + (x >> 3)] |= 0x80 >> (x & 7);
       }
     }
-    // GS v 0 raster image: width in bytes and height in dots, little-endian.
-    const header = new Uint8Array([
-      0x1d, 0x76, 0x30, 0x00,
-      widthBytes & 0xff, (widthBytes >> 8) & 0xff,
-      canvas.height & 0xff, (canvas.height >> 8) & 0xff,
-    ]);
-    chunks.push(header, raster, new Uint8Array([0x0a]));
   }
-  chunks.push(new Uint8Array([0x0a, 0x0a, 0x1d, 0x56, 0x42, 0x00]));
-  const totalLength = chunks.reduce((sum, chunk) => sum + chunk.length, 0);
-  const result = new Uint8Array(totalLength);
-  let offset = 0;
-  for (const chunk of chunks) {
-    result.set(chunk, offset);
-    offset += chunk.length;
-  }
+
+  // ESC @ initializes the printer; GS v 0 sends one full-width bitmap.
+  const header = new Uint8Array([
+    0x1b, 0x40,
+    0x1d, 0x76, 0x30, 0x00,
+    widthBytes & 0xff, (widthBytes >> 8) & 0xff,
+    contentHeight & 0xff, (contentHeight >> 8) & 0xff,
+  ]);
+  const footer = new Uint8Array([0x0a, 0x0a, 0x1d, 0x56, 0x42, 0x00]);
+  const result = new Uint8Array(header.length + raster.length + footer.length);
+  result.set(header, 0);
+  result.set(raster, header.length);
+  result.set(footer, header.length + raster.length);
   return result;
 }

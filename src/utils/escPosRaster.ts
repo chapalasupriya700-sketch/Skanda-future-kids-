@@ -50,7 +50,7 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
   }
 
   const widthBytes = widthDots / 8;
-  const output: number[] = [0x1b, 0x40];
+  const chunks: Uint8Array[] = [new Uint8Array([0x1b, 0x40])];
   for (const line of lines) {
     ctx.fillStyle = '#ffffff';
     ctx.fillRect(0, 0, widthDots, canvas.height);
@@ -71,14 +71,20 @@ export function makeEscPosRasterBytes(text: string, widthDots: 384 | 576): Uint8
       }
     }
     // GS v 0 raster image: width in bytes and height in dots, little-endian.
-    output.push(
+    const header = new Uint8Array([
       0x1d, 0x76, 0x30, 0x00,
       widthBytes & 0xff, (widthBytes >> 8) & 0xff,
       canvas.height & 0xff, (canvas.height >> 8) & 0xff,
-      ...raster,
-      0x0a
-    );
+    ]);
+    chunks.push(header, raster, new Uint8Array([0x0a]));
   }
-  output.push(0x0a, 0x0a, 0x1d, 0x56, 0x42, 0x00);
-  return new Uint8Array(output);
+  chunks.push(new Uint8Array([0x0a, 0x0a, 0x1d, 0x56, 0x42, 0x00]));
+  const totalLength = chunks.reduce((sum, chunk) => sum + chunk.length, 0);
+  const result = new Uint8Array(totalLength);
+  let offset = 0;
+  for (const chunk of chunks) {
+    result.set(chunk, offset);
+    offset += chunk.length;
+  }
+  return result;
 }

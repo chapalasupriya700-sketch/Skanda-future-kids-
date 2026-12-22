@@ -1,22 +1,6 @@
 import { ThermalPrinter, bytesToBase64, type PrintTarget } from '@devlas/capacitor-thermal-printer';
+import { makeEscPosRasterBytes } from './escPosRaster.ts';
 
-function makeEscPosBytes(text: string, width: 32 | 48): Uint8Array {
-  if (/[^\x20-\x7E\n\r\t]/.test(text)) {
-    throw new Error('ఈ POS text mode Telugu అక్షరాలను print చేయదు. Telugu content తొలగిపోకుండా printing ఆపబడింది. Telugu కోసం image/raster printing support అవసరం; A4/A5 Print / Save PDF వాడండి.');
-  }
-  const lines: string[] = [];
-  for (const raw of text.split('\n')) {
-    let line = '';
-    for (const word of raw.trim().split(/\s+/)) {
-      if (!word) continue;
-      if (!line) line = word.slice(0, width);
-      else if (line.length + word.length + 1 <= width) line += ' ' + word;
-      else { lines.push(line); line = word.slice(0, width); }
-    }
-    if (line) lines.push(line);
-  }
-  return new Uint8Array([0x1b, 0x40, ...new TextEncoder().encode(lines.join('\n') + '\n\n\n'), 0x1d, 0x56, 0x42, 0x00]);
-}
 export type NativePrintMode = 'bluetooth' | 'ble' | 'usb' | 'wifi';
 export async function printNativeReceipt(mode: NativePrintMode, text: string, paperWidth: '58mm' | '80mm', host?: string): Promise<string> {
   const data = bytesToBase64(makeEscPosRasterBytes(text, paperWidth === '58mm' ? 384 : 576));

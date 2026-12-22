@@ -79,7 +79,7 @@ function extractClassNumber(levelName: string): number {
 const u = (en: string, te: string, group?: string): BoardUnit => ({ en, te, group });
 const list = (items: string[], group?: string): BoardUnit[] => items.map((en) => u(en, '', group));
 
-// ---- VERIFIED OFFICIAL MATHEMATICS CHAPTERS (CLASSES 1–10) ----
+// ---- REFERENCE MATHEMATICS CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const MATH_ALL: Record<number, BoardUnit[]> = {
   1: list([
     'Finding the Furry Cat! (Pre-number Concepts)',
@@ -233,7 +233,7 @@ const MATH_ALL: Record<number, BoardUnit[]> = {
   ], 'Mathematics'),
 };
 
-// ---- VERIFIED OFFICIAL EVS CHAPTERS (CLASSES 1–5) ----
+// ---- REFERENCE EVS CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const EVS_ALL: Record<number, BoardUnit[]> = {
   1: list([
     'My Body & Clean Habits',
@@ -337,7 +337,7 @@ const EVS_ALL: Record<number, BoardUnit[]> = {
   ], 'Looking Around'),
 };
 
-// ---- VERIFIED OFFICIAL SCIENCE CHAPTERS (CLASSES 6–10) ----
+// ---- REFERENCE SCIENCE CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const SCIENCE_ALL: Record<number, { physics: string[]; biology: string[]; general: string[] }> = {
   6: {
     physics: [
@@ -454,7 +454,7 @@ const SCIENCE_ALL: Record<number, { physics: string[]; biology: string[]; genera
   },
 };
 
-// ---- VERIFIED OFFICIAL SOCIAL SCIENCE CHAPTERS (CLASSES 6–10) ----
+// ---- REFERENCE SOCIAL SCIENCE CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const SOCIAL_ALL: Record<number, BoardUnit[]> = {
   1: list(['My Home, Family & Neighborhood', 'Good Habits & Helpers', 'Festivals & Celebrations'], 'Primary Social'),
   2: list(['Community Helpers & Services', 'Local Places & Safety', 'Transport & National Symbols'], 'Primary Social'),
@@ -587,7 +587,7 @@ const SOCIAL_ALL: Record<number, BoardUnit[]> = {
   ],
 };
 
-// ---- VERIFIED OFFICIAL ENGLISH CHAPTERS (CLASSES 1–10) ----
+// ---- REFERENCE ENGLISH CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const ENGLISH_ALL: Record<number, BoardUnit[]> = {
   1: list([
     'Unit 1: Two Little Hands (Poem)',
@@ -780,7 +780,7 @@ const ENGLISH_ALL: Record<number, BoardUnit[]> = {
   ],
 };
 
-// ---- VERIFIED OFFICIAL HINDI CHAPTERS (CLASSES 1–10, MAIN + SUPPLEMENTARY) ----
+// ---- REFERENCE HINDI CHAPTER LISTS; VERIFY AGAINST CURRENT AP/TS TEXTBOOKS ----
 const HINDI_ALL: Record<number, BoardUnit[]> = {
   1: list([
     'मीना का परिवार / चंदा मामा दूर के', 'दादा-दादी', 'रीना का दिन', 'रसोई घर',
@@ -888,7 +888,7 @@ const HINDI_ALL: Record<number, BoardUnit[]> = {
   ],
 };
 
-// ---- VERIFIED OFFICIAL AP SCERT & TS SCERT TELUGU LESSONS ----
+// ---- AP/TS TELUGU REFERENCE LESSON LISTS; VERIFY CURRENT EDITION AND ORDER ----
 const AP_CLASS10_TELUGU: BoardUnit[] = [
   u('1. Prathyaksha Daivaalu', 'ప్రత్యక్ష దైవాలు', 'అక్షరార్చన (AP SCERT)'),
   u('2. Batuku Gampa', 'బతుకు గంప', 'అక్షరార్చన (AP SCERT)'),

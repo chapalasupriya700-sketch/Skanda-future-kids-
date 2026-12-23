@@ -163,7 +163,7 @@ export function PrintModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-2 sm:p-6">
+    <div className="print-modal-root fixed inset-0 z-50 flex items-center justify-center bg-slate-900/50 p-2 sm:p-6">
       <style>{pageStyle}</style>
       <div className="w-full max-w-5xl max-h-[94vh] bg-white rounded-2xl shadow-xl flex flex-col overflow-hidden">
         {/* Toolbar */}

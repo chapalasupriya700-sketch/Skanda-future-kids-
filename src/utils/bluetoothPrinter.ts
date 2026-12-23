@@ -68,11 +68,16 @@ export function disconnectBluetoothPrinter(printer: ConnectedPrinter | null): vo
 }
 export async function sendEscPosReceipt(printer: ConnectedPrinter, receiptText: string, paperWidth: '58mm' | '80mm'): Promise<void> {
   const bytes = makeEscPosRasterBytes(receiptText, paperWidth === '58mm' ? 384 : 576);
-  for (let offset = 0; offset < bytes.length; offset += 100) {
-    const chunk = bytes.slice(offset, offset + 100);
-    if (printer.characteristic.properties.writeWithoutResponse && printer.characteristic.writeValueWithoutResponse) await printer.characteristic.writeValueWithoutResponse(chunk);
-    else await printer.characteristic.writeValue(chunk);
-    await new Promise((resolve) => setTimeout(resolve, 20));
+  // 20-byte payloads work with the default BLE ATT MTU (23 bytes),
+  // avoiding oversized writes on printers that do not negotiate a larger MTU.
+  for (let offset = 0; offset < bytes.length; offset += 20) {
+    const chunk = bytes.slice(offset, offset + 20);
+    if (printer.characteristic.properties.writeWithoutResponse && printer.characteristic.writeValueWithoutResponse) {
+      await printer.characteristic.writeValueWithoutResponse(chunk);
+    } else {
+      await printer.characteristic.writeValue(chunk);
+    }
+    await new Promise((resolve) => setTimeout(resolve, 12));
   }
 }
 export function downloadReceiptTxt(filename: string, text: string): void {

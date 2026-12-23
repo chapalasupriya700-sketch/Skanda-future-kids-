@@ -44,6 +44,38 @@ body {
     print-color-adjust: exact;
   }
 
+  /* Print only the selected lesson/syllabus. Hide the app behind the modal. */
+  body * {
+    visibility: hidden !important;
+  }
+
+  .print-modal-root,
+  .print-modal-root * {
+    visibility: visible !important;
+  }
+
+  .print-modal-root {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+
+  .print-modal-root > div {
+    width: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+  }
+
   .no-print {
     display: none !important;
   }

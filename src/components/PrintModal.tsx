@@ -281,6 +281,16 @@ export function PrintModal({
               {btBusy ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Printer className="w-3.5 h-3.5" />}
               Choose Printer
             </button>
+            <button
+              type="button"
+              disabled={btBusy}
+              onClick={() => void handleNativePrint('bluetooth')}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sky-700 text-white font-semibold hover:bg-sky-800 disabled:opacity-50 whitespace-nowrap shrink-0"
+              title="Print using a printer already paired in Android Bluetooth settings"
+            >
+              {btBusy ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Bluetooth className="w-3.5 h-3.5" />}
+              Print Paired Bluetooth
+            </button>
             {!btPrinter ? (
               <button
                 type="button"

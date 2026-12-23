@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="te"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skanda Future Kids — Full App Content Audit</title>
+<style>
+body{font-family:Arial,"Noto Sans Telugu",sans-serif;max-width:1000px;margin:auto;padding:18px;line-height:1.65;color:#18324b}
+h1,h2{color:#174e78}section{border:1px solid #d7e2eb;border-radius:12px;padding:16px;margin:14px 0}
+.note{background:#fff7e6;border-left:4px solid #d49a20;padding:12px}.good{background:#eef8f0;border-left:4px solid #39834c;padding:12px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd7e2;padding:8px;text-align:left;vertical-align:top}
+small{color:#596e80}@media print{button{display:none}}
+</style></head><body>
+<h1>Skanda Future Kids — మొత్తం విద్యా యాప్ కంటెంట్ ఆడిట్</h1>
+<p><b>తేదీ:</b> 23-12-2026 · <b>తనిఖీ పరిధి:</b> GitHub main branch source data, public/books index, HTML book filenames and completion register.</p>
+<div class="note"><b>ముఖ్యమైన నిజమైన ఫలితం:</b> యాప్‌లో నాలుగు అకాడమీలు, పాఠ్య ప్రణాళికలు, నమూనా పాఠాలు, పుస్తక ఫైళ్లు ఉన్నాయి. కానీ అన్ని తరగతులు/రాష్ట్రాలు/సబ్జెక్టుల ప్రతి అధికారిక పాఠానికి పూర్తి bilingual lesson + 50 ప్రత్యేక ప్రశ్నలు ఉన్నాయని ఆధారం లేదు. ఈ ఆడిట్ వాటిని పూర్తయినట్లుగా గుర్తించదు.</div>
+<section><h2>1. యాప్‌లో ఉన్న ప్రధాన విభాగాలు</h2>
+<ul><li>School Academy — Classes 1–10; Telugu, English, Hindi, Maths, EVS/Science, Social Studies, GK, Computer వంటి సబ్జెక్టు డేటా.</li>
+<li>Robotics & Drone Academy — Robotics, Drone Technology, Electronics, AI, Coding, Engineering అనే 6 కోర్సులు.</li>
+<li>Skills Academy — Tailoring, Welding Science, Cooking/Food Science, Electrical Awareness, Plumbing/Carpentry/Gardening అనే 5 కోర్సు సమూహాలు.</li>
+<li>Montessori — Language, Mathematics, Sensorial, Practical Life, Culture/Nature డేటా; Toddler/Nursery/LKG/UKG/School Readiness స్థాయిలు చూపే ప్రణాళిక.</li>
+<li>Entrance Prep — JNVST/Navodaya మరియు AISSEE/Sainik Class 6 & 9 లక్ష్యంగా MAT, Maths, Language, GK/Science/Social నమూనా పాఠాలు/మాక్ టెస్టులు.</li></ul></section>
+<section><h2>2. GitHub పుస్తకాల ఫైళ్ల తనిఖీ</h2>
+<p><b>public/books లో 215 HTML ఫైళ్లు</b> ఉన్నాయి. ఇవి పుస్తకాల పేర్ల ఆధారంగా లెక్క; 215 పూర్తి పాఠాలు అని కాదు.</p>
+<table><tr><th>ఫైల్ పేర్లలో కనిపించిన విభాగం</th><th>ఫైళ్ల సంఖ్య</th><th>ఆడిట్ వ్యాఖ్య</th></tr>
+<tr><td>AP గుర్తింపు ఉన్నవి</td><td>30</td><td>వివిధ నమూనా పాఠాలు, workbookలు, official book lists ఉన్నాయి; అన్ని తరగతుల పూర్తి chapter coverage కాదు.</td></tr>
+<tr><td>TS గుర్తింపు ఉన్నవి</td><td>60</td><td>గణనీయమైన భాగం TS Class 3 English/EVS/Maths; కొన్ని Maths/MAT​HEMATICS పేర్లతో డూప్లికేట్ కంటెంట్ ఉండే అవకాశం ఉంది — పోల్చాలి.</td></tr>
+<tr><td>Class 1</td><td>15</td><td>సబ్జెక్టు workbooks, కొన్ని మొదటి పాఠాలు/50 Q&A మాత్రమే.</td></tr>
+<tr><td>Class 2</td><td>12</td><td>సబ్జెక్టు workbooks, కొన్ని మొదటి పాఠాలు/50 Q&A మాత్రమే.</td></tr>
+<tr><td>Class 3</td><td>64</td><td>TS Class 3 ఫైళ్లు అధికం; కొన్ని duplicate filename families ఉన్నాయి.</td></tr>
+<tr><td>Class 4</td><td>15</td><td>కొన్ని AP Maths chapters + సాధారణ subject samples; పూర్తి పాఠ్యపుస్తక coverage కాదు.</td></tr>
+<tr><td>Class 5</td><td>25</td><td>AP Maths/EVS కొంత chapter-wise work; మిగిలిన సబ్జెక్టులు/రాష్ట్రం పూర్తి కాదు.</td></tr>
+<tr><td>Class 6–10</td><td>11, 11, 13, 18, 11</td><td>Workbooks, selected first lessons, selected chapter maps; అన్ని chapters కాదు.</td></tr>
+</table>
+<p><small>లెక్కలు GitHub treeలోని filename prefixల ఆధారంగా. ఒకే ఫైల్ ఒకటి కంటే ఎక్కువ patternలలో లెక్కించబడవచ్చు; ఇవి మొత్తం unique coverageని సూచించవు.</small></p></section>
+<section><h2>3. School Academy — పెద్ద పెండింగ్ పని</h2>
+<ul><li>AP మరియు Telangana పాఠ్యపుస్తకాలు వేర్వేరుగా, academic year/medium/subject/chapter క్రమంతో verify చేయాలి.</li>
+<li>Classes 1–3లో కొన్ని నమూనా పాఠాలు, workbooks ఉన్నాయి; ప్రతి subjectలో అన్ని chapters ఉన్నాయని నిర్ధారణ లేదు.</li>
+<li>Classes 4–10 completion registerలోనే ప్రతి రాష్ట్రం, తరగతి, సబ్జెక్టు అధికారిక పుస్తక/అధ్యాయాల ధృవీకరణ pending అని పేర్కొంది. 35 first-lesson practice links అన్ని పాఠాలు కావు.</li>
+<li>Class 1–10 bilingual core lessons పేజీ Telugu-first supplementary draft; పూర్తి English explanations మరియు official AP/TS chapter mapping మిగిలి ఉన్నాయని index స్వయంగా చెబుతోంది.</li>
+<li>ప్రతి పాఠానికి objectives, Telugu + English explanation, worked examples, diagrams, activities, worksheet, revision, 50 non-duplicate Q&A, answer key అవసరం.</li></ul></section>
+<section><h2>4. Robotics & Drone — ప్రస్తుతం ఉన్నవి / మిగిలినవి</h2>
+<p>Sourceలో 6 కోర్సులు, కనీసం 6 ప్రధాన complete-status topic records కనిపించాయి. Robotics sensors/controller/actuators, drone anatomy/lift/simulator, safe low-voltage circuits, AI patterns, coding logic, engineering/trusses వంటి అంశాలు ఉన్నాయి.</p>
+<p>అయితే ప్రతి కోర్సులో పూర్తి స్థాయి beginner-to-advanced chapter/topic coverage, ప్రతి topicకు స్వంత bilingual lesson, simulator task, diagram, quiz/question bank ఉందని నిర్ధారణ కాలేదు. కొన్ని syllabus-only topics roadmap text మాత్రమే చూపుతాయి.</p>
+</section>
+<section><h2>5. Skills Academy — ప్రస్తుతం ఉన్నవి / మిగిలినవి</h2>
+<p>5 కోర్సు సమూహాలు: Tailoring, Welding Science, Cooking/Food Science, Electrical Awareness, Plumbing/Carpentry/Gardening. Sourceలో 5 complete-status main lesson records మాత్రమే కనిపించాయి; మిగిలిన syllabus topicsలో చాలా roadmap స్థాయిలో ఉన్నాయి.</p>
+<p>టైలరింగ్‌కు measurement/pattern basics ఉన్నాయి; కానీ kids-to-adult size pattern sets, shirts/pants/shorts/nightwear పూర్తి printable pattern library ఇంకా auditలో నిర్ధారణ కాలేదు. Welding/electrical/tool practice పిల్లలకు ప్రత్యక్షంగా చేయించకుండా safety-first theory, adult-supervised demos మాత్రమే ఉండాలి.</p>
+</section>
+<section><h2>6. Montessori — ప్రస్తుతం ఉన్నవి / మిగిలినవి</h2>
+<p>10 areas అని academy description చెబుతోంది; sourceలో ఐదు ప్రధాన complete-status lesson records కనిపించాయి: Language, Maths, Sensorial, Practical Life, Culture/Nature. Toddler–School Readiness levels ప్రణాళిక ఉంది.</p>
+<p>అన్ని 10 areasకు age/level-wise scope & sequence, material cards, step-by-step activity, observation checklist, parent guide, print-ready cards పూర్తి అయ్యాయని నిర్ధారణ కాలేదు.</p>
+</section>
+<section><h2>7. Navodaya & Sainik Entrance — ప్రస్తుతం ఉన్నవి / మిగిలినవి</h2>
+<p>Sourceలో 3 ప్రధాన entrance topic records, 3 extra topic records; Navodaya/Sainik Class 6 mock tests మరియు పాత pattern model papers ఉన్నాయి. Language, Class 9 Science/Social support కూడా ఉంది.</p>
+<p>పూర్తి JNVST Class 6 syllabus: Mental Ability, Arithmetic, Language; AISSEE Class 6/9 subject-wise current pattern, MAT, Maths, Language/Science/Social, timed mock tests, answer explanations, year-wise verified pattern — అన్నీ సమగ్రంగా ఉన్నాయని ఇంకా నిర్ధారణ కాలేదు. అధికారిక తాజా notificationతో పరీక్షా patternను మళ్లీ సరిపోల్చాలి.</p>
+</section>
+<section><h2>8. యాప్ ఫంక్షన్లు — పరీక్షించాల్సినవి</h2>
+<ul><li>AI Teacher / lesson generation / answer checking — code ఉంది; API key, network, quota, error statesతో live test అవసరం.</li>
+<li>Offline lesson builder/cache — code ఉంది; airplane-mode test అవసరం.</li>
+<li>Progress, quiz score, certificate — code ఉంది; fresh install, reload, data persistence test అవసరం.</li>
+<li>Print/Save PDF, WhatsApp share, TXT receipt — code ఉంది; Android phone మరియు physical printer test అవసరం.</li>
+<li>Bluetooth Classic, BLE, USB OTG, Wi-Fi/LAN — code paths ఉన్నాయి; ప్రతి transport/deviceని hardwareపై వేర్వేరుగా పరీక్షించాలి.</li>
+</ul></section>
+<section><h2>9. సరిచేసే క్రమం — duplicate చేయకుండా</h2>
+<ol><li>Official AP/TS textbook index: ప్రతి academic year, class, medium, subject, chapter listను వేరుగా freeze చేయాలి.</li>
+<li>Master coverage matrix: State × Class × Subject × Chapter; ప్రతి rowకు source, lesson, 50-Q&A, bilingual, review, print status.</li>
+<li>ప్రస్తుతం ఉన్న 215 HTML ఫైళ్లను చదివి duplicate content, broken links, wrong class/board labels, answer-key gaps తొలగించాలి.</li>
+<li>School chaptersను 1–10 క్రమంలో, మొదట 1–3 తర్వాత 4–10, రాష్ట్రాలవారీగా పూర్తి చేయాలి.</li>
+<li>Entrance: JNVST/AISSEE Class 6 & 9 విడిగా syllabus + topic bank + mock exams పూర్తి చేయాలి.</li>
+<li>Robotics/Drone 6 courses, Skills 5 groups, Montessori 10 areas — syllabus-only placeholdersను నిజమైన reviewed lessonsగా మార్చాలి.</li>
+<li>ప్రతి మార్పు తర్వాత build, route/link test, print/PDF test, Android regression test చేయాలి.</li></ol></section>
+<div class="good"><b>ఆడిట్ ముగింపు:</b> యాప్‌కు మంచి నిర్మాణం మరియు గణనీయమైన నమూనా కంటెంట్ ఉంది. కానీ “మొత్తం విద్యా యాప్ 100% పూర్తి” అని చెప్పడానికి సరిపడా పూర్తి, ధృవీకరించిన chapter-wise content ఇంకా లేదు. ఈ reportనే ఇకపై duplicate కాకుండా పని ట్రాక్ చేయడానికి baselineగా ఉపయోగించాలి.</div>
+<p><small>Source files inspected: academies.ts, boardSyllabi.ts, schoolData.ts, highSchoolData.ts, stateCoreLessons.ts, techData.ts, vocationalData.ts, montessoriData.ts, entranceData.ts, entranceExtraLessons.ts, richHighSchoolLessons.ts, extraSubjectsCatalog.ts, App.tsx, public/books/index.html and classes-4-to-10 completion register.</small></p>
+</body></html>

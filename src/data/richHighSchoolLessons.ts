@@ -410,6 +410,260 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Whole Numbers",
+      "unitTitleTe": "పూర్ణ సంఖ్యలు",
+      "topic": {
+        "id": "c6-mat-whole-numbers",
+        "title": "Whole Numbers, Successor, Predecessor & Number Patterns",
+        "titleTe": "పూర్ణ సంఖ్యలు, తరువాతి సంఖ్య, ముందు సంఖ్య మరియు సంఖ్యా నమూనాలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "TS SCERT Class 6 Mathematics — Whole Numbers chapter-aligned lesson",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Recognise whole numbers and explain the role of zero.",
+              "te": "పూర్ణ సంఖ్యలను గుర్తించి సున్నా పాత్రను వివరించడం."
+            },
+            {
+              "en": "Find successors, predecessors and simple number patterns.",
+              "te": "తరువాతి సంఖ్య, ముందు సంఖ్య, సరళ సంఖ్యా నమూనాలను కనుగొనడం."
+            }
+          ],
+          "introduction": {
+            "en": "Whole numbers are 0, 1, 2, 3 and so on. They are used to count objects and describe quantities. Zero represents none, and every whole number has a successor.",
+            "te": "పూర్ణ సంఖ్యలు 0, 1, 2, 3 ఇలా కొనసాగుతాయి. వస్తువులను లెక్కించడానికి వీటిని వాడుతాం. సున్నా ఏమీ లేనిదాన్ని సూచిస్తుంది. ప్రతి పూర్ణ సంఖ్యకు తరువాతి సంఖ్య ఉంటుంది."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "A number line beginning at zero and moving right through whole numbers.",
+              "te": "సున్నా నుంచి కుడివైపు పూర్ణ సంఖ్యలు చూపే సంఖ్యారేఖ."
+            },
+            "labels": [
+              "0",
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Whole numbers",
+                "te": "1. పూర్ణ సంఖ్యలు"
+              },
+              "body": {
+                "en": "The whole-number set begins at zero: 0, 1, 2, 3, 4, ... It does not include fractions or negative numbers.",
+                "te": "పూర్ణ సంఖ్యల సమూహం సున్నాతో ప్రారంభమవుతుంది: 0, 1, 2, 3, 4, ... ఇందులో భిన్నాలు లేదా ఋణ సంఖ్యలు ఉండవు."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Successor and predecessor",
+                "te": "2. తరువాతి సంఖ్య, ముందు సంఖ్య"
+              },
+              "body": {
+                "en": "The successor is one more than a number. The predecessor is one less, when the number is greater than zero. For 8, the successor is 9 and predecessor is 7.",
+                "te": "ఒక సంఖ్యకు ఒకటి కలిపితే తరువాతి సంఖ్య వస్తుంది. సున్నా కంటే పెద్ద సంఖ్యకు ఒకటి తీసేస్తే ముందు సంఖ్య వస్తుంది. 8కు తరువాతి సంఖ్య 9, ముందు సంఖ్య 7."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Number patterns",
+                "te": "3. సంఖ్యా నమూనాలు"
+              },
+              "body": {
+                "en": "Numbers can follow a rule. In 2, 4, 6, 8, each step adds 2. On a number line, numbers increase as we move right.",
+                "te": "సంఖ్యలు ఒక నియమాన్ని అనుసరించవచ్చు. 2, 4, 6, 8లో ప్రతి దశలో 2 కలుస్తుంది. సంఖ్యారేఖపై కుడివైపు వెళ్తే సంఖ్యలు పెరుగుతాయి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "If a box has 12 pencils and one more is added, it has 13 pencils — the successor of 12.",
+              "te": "ఒక పెట్టెలో 12 పెన్సిళ్లు ఉండగా మరొకటి వేస్తే 13 అవుతాయి. 13 అనేది 12 తరువాతి సంఖ్య."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Continue the number pattern",
+              "te": "సంఖ్యా నమూనాను కొనసాగించండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Write 5, 10, 15, 20 and ask what changes each time.",
+              "te": "5, 10, 15, 20 అని రాసి ప్రతిసారి ఏమి మారుతుందో చూడండి."
+            },
+            "childParticipation": {
+              "en": "Write the next two numbers and explain the rule.",
+              "te": "తరువాతి రెండు సంఖ్యలు రాసి నియమాన్ని వివరించండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognising and extending a number pattern.",
+              "te": "సంఖ్యా నమూనాను గుర్తించి కొనసాగించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to describe the rule in their own words.",
+              "te": "నియమాన్ని తమ మాటల్లో వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Why is zero a whole number even though it represents no objects?",
+            "te": "ఏ వస్తువులూ లేవని సూచించినా సున్నా పూర్ణ సంఖ్య ఎందుకు?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6wn-f1",
+              "sentence": {
+                "en": "The successor of 19 is ___.",
+                "te": "19 తరువాతి సంఖ్య ___."
+              },
+              "answer": "20"
+            },
+            {
+              "id": "c6wn-f2",
+              "sentence": {
+                "en": "The predecessor of 30 is ___.",
+                "te": "30 ముందు సంఖ్య ___."
+              },
+              "answer": "29"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6wn-m1",
+              "left": "Successor of 6",
+              "right": "7"
+            },
+            {
+              "id": "c6wn-m2",
+              "left": "Predecessor of 9",
+              "right": "8"
+            },
+            {
+              "id": "c6wn-m3",
+              "left": "Smallest whole number",
+              "right": "0"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6wn-w1",
+              "type": "short",
+              "question": {
+                "en": "Write the first six whole numbers.",
+                "te": "మొదటి ఆరు పూర్ణ సంఖ్యలు రాయండి."
+              },
+              "sampleAnswer": {
+                "en": "0, 1, 2, 3, 4, 5.",
+                "te": "0, 1, 2, 3, 4, 5."
+              }
+            },
+            {
+              "id": "c6wn-w2",
+              "type": "short",
+              "question": {
+                "en": "Find the successor and predecessor of 25.",
+                "te": "25కు తరువాతి సంఖ్య, ముందు సంఖ్య కనుగొనండి."
+              },
+              "sampleAnswer": {
+                "en": "Successor 26; predecessor 24.",
+                "te": "తరువాతి సంఖ్య 26; ముందు సంఖ్య 24."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6wn-q1",
+              "question": {
+                "en": "Which is the smallest whole number?",
+                "te": "అతి చిన్న పూర్ణ సంఖ్య ఏది?"
+              },
+              "options": [
+                {
+                  "en": "0",
+                  "te": "0"
+                },
+                {
+                  "en": "1",
+                  "te": "1"
+                },
+                {
+                  "en": "−1",
+                  "te": "−1"
+                },
+                {
+                  "en": "1/2",
+                  "te": "1/2"
+                }
+              ],
+              "correctIndex": 0,
+              "explanation": {
+                "en": "Whole numbers begin at zero.",
+                "te": "పూర్ణ సంఖ్యలు సున్నాతో ప్రారంభమవుతాయి."
+              }
+            },
+            {
+              "id": "c6wn-q2",
+              "question": {
+                "en": "What is the successor of 49?",
+                "te": "49 తరువాతి సంఖ్య ఏది?"
+              },
+              "options": [
+                {
+                  "en": "48",
+                  "te": "48"
+                },
+                {
+                  "en": "50",
+                  "te": "50"
+                },
+                {
+                  "en": "51",
+                  "te": "51"
+                },
+                {
+                  "en": "40",
+                  "te": "40"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "Add one to find the successor: 49 + 1 = 50.",
+                "te": "తరువాతి సంఖ్య కోసం ఒకటి కలపాలి: 49 + 1 = 50."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Whole numbers are 0, 1, 2, 3, ...",
+              "te": "పూర్ణ సంఖ్యలు 0, 1, 2, 3, ... ."
+            },
+            {
+              "en": "Successor means one more; predecessor means one less for numbers above zero.",
+              "te": "తరువాతి సంఖ్య అంటే ఒకటి ఎక్కువ; ముందు సంఖ్య అంటే సున్నా కంటే పెద్ద సంఖ్యకు ఒకటి తక్కువ."
+            },
+            {
+              "en": "Number patterns follow a rule such as adding 2 each time.",
+              "te": "ప్రతి దశలో 2 కలపడం వంటి నియమాన్ని సంఖ్యా నమూనాలు అనుసరిస్తాయి."
+            }
+          ]
+        }
+      }
     }
   c8: [
     {

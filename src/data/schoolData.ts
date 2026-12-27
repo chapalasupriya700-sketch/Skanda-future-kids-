@@ -232,7 +232,98 @@ const class1Subjects: SubjectOrCourse[] = [
               ],
             },
           },
-          pendingTopic('c1-tel-u1-t2', 'Remaining Vowels (ఋ–అః)', 'మిగిలిన అచ్చులు (ఋ–అః)'),
+          {
+            id: 'c1-tel-u1-t2',
+            title: 'Remaining Telugu Vowels (ఋ–అః)',
+            titleTe: 'మిగిలిన తెలుగు అచ్చులు (ఋ–అః)',
+            durationMinutes: 25,
+            contentStatus: 'complete',
+            syllabusSource: 'Core Curriculum',
+            difficulty: 'Beginner',
+            printableType: 'lesson',
+            lesson: {
+              objectives: [
+                { en: 'Recognize the remaining traditional Telugu vowels: ఋ, ౠ, ఌ, ౡ, ఎ, ఏ, ఐ, ఒ, ఓ, ఔ, అం, అః.', te: 'మిగిలిన సంప్రదాయ తెలుగు అచ్చులు ఋ, ౠ, ఌ, ౡ, ఎ, ఏ, ఐ, ఒ, ఓ, ఔ, అం, అః లను గుర్తించడం.' },
+                { en: 'Read familiar words that begin with ఎ, ఏ, ఐ, ఒ, ఓ and ఔ.', te: 'ఎ, ఏ, ఐ, ఒ, ఓ, ఔ అక్షరాలతో మొదలయ్యే పరిచయమైన పదాలను చదవడం.' },
+                { en: 'Understand that ఋ, ౠ, ఌ and ౡ are rare in everyday modern Telugu words.', te: 'ఋ, ౠ, ఌ, ౡ అక్షరాలు నేటి సాధారణ తెలుగు పదాల్లో చాలా అరుదుగా కనిపిస్తాయని తెలుసుకోవడం.' }
+              ],
+              introduction: {
+                en: 'We have already learned అ, ఆ, ఇ, ఈ, ఉ and ఊ. Now let us explore the other vowel signs. Some are heard in everyday words, while a few are mostly seen in traditional spelling and Sanskrit-based words.',
+                te: 'ఇప్పటికే అ, ఆ, ఇ, ఈ, ఉ, ఊ నేర్చుకున్నాం. ఇప్పుడు మిగిలిన అచ్చులను చూద్దాం. కొన్ని మన రోజువారీ మాటల్లో వినిపిస్తాయి; మరికొన్ని సంప్రదాయ పదాల్లో ఎక్కువగా కనిపిస్తాయి.'
+              },
+              visual: {
+                kind: 'svg-telugu-vowels',
+                caption: { en: 'Telugu vowel reference chart: traditional order with familiar example words.', te: 'తెలుగు అచ్చుల సూచిక పట్టిక: సంప్రదాయ క్రమం మరియు సులభమైన ఉదాహరణ పదాలు.' },
+                labels: ['ఋ','ౠ','ఌ','ౡ','ఎ','ఏ','ఐ','ఒ','ఓ','ఔ','అం','అః']
+              },
+              steps: [
+                {
+                  heading: { en: 'Step 1: Rare traditional vowels', te: 'మెట్టు 1: అరుదుగా కనిపించే సంప్రదాయ అచ్చులు' },
+                  body: { en: 'Read ఋ, ౠ, ఌ and ౡ slowly. These letters are part of the traditional vowel list, but children will rarely meet ౠ, ఌ and ౡ in ordinary Telugu reading. Do not worry if they feel unfamiliar.', te: 'ఋ, ౠ, ఌ, ౡ అక్షరాలను నెమ్మదిగా చదవండి. ఇవి సంప్రదాయ అచ్చుల జాబితాలో ఉంటాయి. అయితే ౠ, ఌ, ౡ సాధారణ తెలుగు చదువులో చాలా అరుదుగా కనిపిస్తాయి. వెంటనే గుర్తుపట్టకపోయినా పరవాలేదు.' },
+                  bullets: [
+                    { en: 'ఋ — seen in words such as ఋషి (sage).', te: 'ఋ — ఋషి అనే పదంలో కనిపిస్తుంది.' },
+                    { en: 'ౠ, ఌ, ౡ — rare letters; learn to recognize their shapes.', te: 'ౠ, ఌ, ౡ — అరుదైన అక్షరాలు; వాటి ఆకారాలను గుర్తించండి.' }
+                  ]
+                },
+                {
+                  heading: { en: 'Step 2: Everyday vowel sounds', te: 'మెట్టు 2: రోజువారీ అచ్చు ధ్వనులు' },
+                  body: { en: 'Say each sound and read the example: ఎలుక, ఏనుగు, ఐదు, ఒంటె, ఓడ and ఔషధం. Notice how the first letter guides the sound of the word.', te: 'ప్రతి అక్షరాన్ని పలికి ఉదాహరణ పదాన్ని చదవండి: ఎలుక, ఏనుగు, ఐదు, ఒంటె, ఓడ, ఔషధం. మొదటి అక్షరం పదం పలుకుబడికి ఎలా సహాయపడుతుందో గమనించండి.' },
+                  bullets: [
+                    { en: 'ఎ — ఎలుక (mouse); ఏ — ఏనుగు (elephant).', te: 'ఎ — ఎలుక; ఏ — ఏనుగు.' },
+                    { en: 'ఐ — ఐదు (five); ఒ — ఒంటె (camel).', te: 'ఐ — ఐదు; ఒ — ఒంటె.' },
+                    { en: 'ఓ — ఓడ (ship); ఔ — ఔషధం (medicine).', te: 'ఓ — ఓడ; ఔ — ఔషధం.' }
+                  ]
+                },
+                {
+                  heading: { en: 'Step 3: Anusvara and visarga signs', te: 'మెట్టు 3: అనుస్వారం మరియు విసర్గ గుర్తులు' },
+                  body: { en: 'అం is called anusvara and అః is called visarga. You may see them in traditional spelling and Sanskrit-derived words. Practice recognizing the signs without rushing.', te: 'అం ను అనుస్వారం, అః ను విసర్గ అంటారు. ఇవి సంప్రదాయ అక్షరరూపాల్లో మరియు సంస్కృత మూల పదాల్లో కనిపిస్తాయి. తొందరపడకుండా వాటిని గుర్తించడం అభ్యసించండి.' },
+                  bullets: [
+                    { en: 'అం — the dot above the letter is important.', te: 'అం — అక్షరం పైన ఉండే బిందువును గమనించండి.' },
+                    { en: 'అః — the two small marks after the letter identify visarga.', te: 'అః — అక్షరం తరువాత ఉండే రెండు చిన్న గుర్తులు విసర్గను సూచిస్తాయి.' }
+                  ]
+                }
+              ],
+              realLifeExamples: [
+                { en: 'Find the words ఏనుగు, ఐదు or ఓడ in a Telugu picture book and point to the first vowel.', te: 'తెలుగు బొమ్మల పుస్తకంలో ఏనుగు, ఐదు లేదా ఓడ పదాలను చూసి మొదటి అచ్చును చూపండి.' },
+                { en: 'Make a small word-and-picture card for ఎలుక, ఒంటె and ఔషధం.', te: 'ఎలుక, ఒంటె, ఔషధం పదాలకు చిన్న బొమ్మల కార్డులు తయారు చేయండి.' }
+              ],
+              activity: {
+                title: { en: 'Vowel Picture Match', te: 'అచ్చు–బొమ్మ జత ఆట' },
+                adultSupervisionRequired: false,
+                supervisionLabel: 'Independent or parent-guided',
+                materials: ['Paper cards', 'Pencil or crayons', 'A Telugu picture book'],
+                howToIntroduce: { en: 'Write ఎ, ఏ, ఐ, ఒ, ఓ and ఔ on separate cards. Draw or write one example word beside each.', te: 'ఎ, ఏ, ఐ, ఒ, ఓ, ఔ అక్షరాలను వేర్వేరు కార్డులపై రాసి, ఒక్కో అక్షరానికి ఒక ఉదాహరణ పదం లేదా బొమ్మ వేయండి.' },
+                childParticipation: { en: 'The child reads the vowel, says its example word and matches it to the correct card.', te: 'పిల్లలు అచ్చును చదివి, ఉదాహరణ పదాన్ని పలికి, సరైన కార్డుతో జత చేస్తారు.' },
+                whatChildLearns: { en: 'Vowel recognition, sound-letter connection and early vocabulary.', te: 'అచ్చుల గుర్తింపు, ధ్వని–అక్షర సంబంధం మరియు కొత్త పదాలు.' },
+                parentGuidance: { en: 'Practice a few cards at a time. Celebrate careful reading rather than speed.', te: 'ఒక్కసారి కొన్ని కార్డులనే అభ్యసించండి. వేగం కంటే శ్రద్ధగా చదవడాన్ని ప్రోత్సహించండి.' }
+              },
+              thinkPrompt: { en: 'Which vowel begins the word ఏనుగు? Can you find another word that starts with the same vowel?', te: 'ఏనుగు అనే పదం ఏ అచ్చుతో మొదలవుతుంది? అదే అచ్చుతో మొదలయ్యే మరో పదం చెప్పగలరా?' },
+              fillBlanks: [
+                { id: 'c1telv-f1', sentence: { en: '___నుగు means elephant.', te: '___నుగు అంటే ఏనుగు.' }, answer: 'ఏ', hint: 'Long E sound' },
+                { id: 'c1telv-f2', sentence: { en: 'ఐదు means the number ___.', te: 'ఐదు అంటే సంఖ్య ___.' }, answer: '5', hint: 'Count one, two, three, four…' }
+              ],
+              matchPairs: [
+                { id: 'c1telv-m1', left: 'ఎ', right: 'ఎలుక (Mouse)' },
+                { id: 'c1telv-m2', left: 'ఏ', right: 'ఏనుగు (Elephant)' },
+                { id: 'c1telv-m3', left: 'ఐ', right: 'ఐదు (Five)' },
+                { id: 'c1telv-m4', left: 'ఒ', right: 'ఒంటె (Camel)' },
+                { id: 'c1telv-m5', left: 'ఓ', right: 'ఓడ (Ship)' }
+              ],
+              writtenQuestions: [
+                { id: 'c1telv-w1', type: 'short', question: { en: 'Write any four vowels from ఎ to ఔ and one example word for each.', te: 'ఎ నుండి ఔ వరకు ఉన్న ఏవైనా నాలుగు అచ్చులు, ఒక్కో అచ్చుకు ఒక ఉదాహరణ పదం రాయండి.' }, sampleAnswer: { en: 'ఎ–ఎలుక, ఏ–ఏనుగు, ఐ–ఐదు, ఒ–ఒంటె.', te: 'ఎ–ఎలుక, ఏ–ఏనుగు, ఐ–ఐదు, ఒ–ఒంటె.' } }
+              ],
+              quiz: [
+                { id: 'c1telv-q1', question: { en: 'Which vowel begins ఏనుగు?', te: 'ఏనుగు ఏ అచ్చుతో మొదలవుతుంది?' }, options: [{ en: 'ఎ', te: 'ఎ' }, { en: 'ఏ', te: 'ఏ' }, { en: 'ఐ', te: 'ఐ' }, { en: 'ఒ', te: 'ఒ' }], correctIndex: 1, explanation: { en: 'ఏనుగు begins with ఏ.', te: 'ఏనుగు అనే పదం ఏ అచ్చుతో మొదలవుతుంది.' } },
+                { id: 'c1telv-q2', question: { en: 'What does ఐదు mean?', te: 'ఐదు అంటే ఏమిటి?' }, options: [{ en: 'Four', te: 'నాలుగు' }, { en: 'Five', te: 'ఐదు' }, { en: 'Six', te: 'ఆరు' }, { en: 'Seven', te: 'ఏడు' }], correctIndex: 1, explanation: { en: 'ఐదు means five.', te: 'ఐదు అంటే Five.' } },
+                { id: 'c1telv-q3', question: { en: 'Which word starts with ఓ?', te: 'ఓ అచ్చుతో మొదలయ్యే పదం ఏది?' }, options: [{ en: 'ఓడ', te: 'ఓడ' }, { en: 'ఎలుక', te: 'ఎలుక' }, { en: 'ఒంటె', te: 'ఒంటె' }, { en: 'ఏనుగు', te: 'ఏనుగు' }], correctIndex: 0, explanation: { en: 'ఓడ starts with ఓ.', te: 'ఓడ అనే పదం ఓ తో మొదలవుతుంది.' } }
+              ],
+              revisionNotes: [
+                { en: 'Everyday examples: ఎలుక, ఏనుగు, ఐదు, ఒంటె, ఓడ, ఔషధం.', te: 'రోజువారీ ఉదాహరణలు: ఎలుక, ఏనుగు, ఐదు, ఒంటె, ఓడ, ఔషధం.' },
+                { en: 'ఋ, ౠ, ఌ and ౡ are traditional and mostly rare in modern everyday Telugu.', te: 'ఋ, ౠ, ఌ, ౡ సంప్రదాయ అచ్చులు; నేటి సాధారణ తెలుగు వాడుకలో అరుదు.' },
+                { en: 'అం is anusvara; అః is visarga.', te: 'అం అనుస్వారం; అః విసర్గ.' }
+              ]
+            }
+          },
         ],
       },
       {

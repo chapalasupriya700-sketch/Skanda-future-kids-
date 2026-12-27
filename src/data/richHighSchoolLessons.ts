@@ -2361,6 +2361,390 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Integers",
+      "unitTitleTe": "పూర్ణాంకాలు",
+      "topic": {
+        "id": "c6-mat-integers",
+        "title": "Positive and Negative Integers",
+        "titleTe": "ధన, ఋణ పూర్ణాంకాలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Recognise positive numbers, negative numbers and zero.",
+              "te": "ధన సంఖ్యలు, ఋణ సంఖ్యలు, సున్నాను గుర్తించడం."
+            },
+            {
+              "en": "Compare and order integers on a number line.",
+              "te": "సంఖ్యారేఖపై పూర్ణాంకాలను పోల్చి క్రమంలో అమర్చడం."
+            }
+          ],
+          "introduction": {
+            "en": "Integers include positive whole numbers, negative whole numbers and zero. They are useful when a quantity can be above or below a reference point.",
+            "te": "పూర్ణాంకాలలో ధన పూర్ణ సంఖ్యలు, ఋణ పూర్ణ సంఖ్యలు, సున్నా ఉంటాయి. ఒక పరిమాణం సూచిక స్థానం కంటే ఎక్కువగా లేదా తక్కువగా ఉన్నప్పుడు ఇవి ఉపయోగపడతాయి."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Positive and Negative Integers",
+              "te": "ధన, ఋణ పూర్ణాంకాలు"
+            },
+            "labels": "కుడివైపు ఎక్కువ దూరంలో ఉన్న పూర్ణాంకం పెద్దది."
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Positive and negative",
+                "te": "1. ధన, ఋణ సంఖ్యలు"
+              },
+              "body": {
+                "en": "Numbers greater than zero are positive. Numbers less than zero are negative. Zero is neither positive nor negative.",
+                "te": "సున్నా కంటే పెద్ద సంఖ్యలు ధన సంఖ్యలు. సున్నా కంటే చిన్నవి ఋణ సంఖ్యలు. సున్నా ధనమూ కాదు, ఋణమూ కాదు."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Number line",
+                "te": "2. సంఖ్యారేఖ"
+              },
+              "body": {
+                "en": "On a number line, numbers increase to the right and decrease to the left. Negative numbers lie to the left of zero.",
+                "te": "సంఖ్యారేఖపై కుడివైపు వెళ్తే సంఖ్యలు పెరుగుతాయి; ఎడమవైపు వెళ్తే తగ్గుతాయి. ఋణ సంఖ్యలు సున్నాకు ఎడమవైపు ఉంటాయి."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Compare integers",
+                "te": "3. పూర్ణాంకాల పోలిక"
+              },
+              "body": {
+                "en": "An integer farther to the right is greater. For example, −2 is greater than −5 because −2 lies to the right of −5.",
+                "te": "సంఖ్యారేఖపై కుడివైపు ఉన్న పూర్ణాంకం పెద్దది. ఉదాహరణకు −2 అనేది −5 కంటే పెద్దది; ఎందుకంటే −2 కుడివైపు ఉంటుంది."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "Temperatures below zero can be shown with negative numbers; a temperature of −3°C is colder than 2°C.",
+              "te": "సున్నా కంటే తక్కువ ఉష్ణోగ్రతలను ఋణ సంఖ్యలతో చూపుతారు. −3°C అనేది 2°C కంటే చల్లగా ఉంటుంది."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Mark integers on a number line",
+              "te": "సంఖ్యారేఖపై పూర్ణాంకాలను గుర్తించండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Number line"
+            ],
+            "howToIntroduce": {
+              "en": "Draw a model in your notebook and label each step.",
+              "te": "మీ నోటుబుక్‌లో నమూనా గీసి ప్రతి దశకు పేరు పెట్టండి."
+            },
+            "childParticipation": {
+              "en": "Complete the examples and explain your reasoning.",
+              "te": "ఉదాహరణలు పూర్తి చేసి మీ ఆలోచనను వివరించండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognise positive numbers, negative numbers and zero.",
+              "te": "ధన సంఖ్యలు, ఋణ సంఖ్యలు, సున్నాను గుర్తించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain the rule in their own words.",
+              "te": "నియమాన్ని తమ మాటల్లో వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "How does this mathematical idea help solve everyday problems?",
+            "te": "రోజువారీ సమస్యలను పరిష్కరించడంలో ఈ గణిత భావన ఎలా సహాయపడుతుంది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-integers-f1",
+              "sentence": {
+                "en": "An integer less than zero is called a ___ integer.",
+                "te": "సున్నా కంటే తక్కువ పూర్ణాంకాన్ని ___ పూర్ణాంకం అంటారు."
+              },
+              "answer": "negative"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-integers-m1",
+              "left": "Number",
+              "right": "Value"
+            },
+            {
+              "id": "c6-mat-integers-m2",
+              "left": "Model",
+              "right": "Visual representation"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-integers-w1",
+              "type": "short",
+              "question": {
+                "en": "ఋణ",
+                "te": "How does a number line help compare integers?"
+              },
+              "sampleAnswer": {
+                "en": "పూర్ణాంకాలను పోల్చడంలో సంఖ్యారేఖ ఎలా సహాయపడుతుంది?",
+                "te": "The integer farther to the right is greater."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-integers-q1",
+              "question": {
+                "en": "Which integer is greater: −2 or −5?",
+                "te": "−2, −5లలో ఏ పూర్ణాంకం పెద్దది?"
+              },
+              "options": [
+                {
+                  "en": "−5",
+                  "te": "−5"
+                },
+                {
+                  "en": "−2",
+                  "te": "−2"
+                },
+                {
+                  "en": "Both are equal",
+                  "te": "రెండూ సమానం"
+                },
+                {
+                  "en": "0",
+                  "te": "0"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "−2 is to the right of −5 on the number line.",
+                "te": "సంఖ్యారేఖపై −2 అనేది −5కు కుడివైపు ఉంటుంది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Recognise positive numbers, negative numbers and zero.",
+              "te": "ధన సంఖ్యలు, ఋణ సంఖ్యలు, సున్నాను గుర్తించడం."
+            },
+            {
+              "en": "Numbers greater than zero are positive. Numbers less than zero are negative. Zero is neither positive nor negative.",
+              "te": "సున్నా కంటే పెద్ద సంఖ్యలు ధన సంఖ్యలు. సున్నా కంటే చిన్నవి ఋణ సంఖ్యలు. సున్నా ధనమూ కాదు, ఋణమూ కాదు."
+            },
+            {
+              "en": "On a number line, numbers increase to the right and decrease to the left. Negative numbers lie to the left of zero.",
+              "te": "సంఖ్యారేఖపై కుడివైపు వెళ్తే సంఖ్యలు పెరుగుతాయి; ఎడమవైపు వెళ్తే తగ్గుతాయి. ఋణ సంఖ్యలు సున్నాకు ఎడమవైపు ఉంటాయి."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Measures of Lines and Angles",
+      "unitTitleTe": "రేఖలు, కోణాల కొలతలు",
+      "topic": {
+        "id": "c6-mat-angles",
+        "title": "Measuring and Classifying Angles",
+        "titleTe": "కోణాలను కొలవడం, వర్గీకరించడం",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Identify an angle as a turn between two rays.",
+              "te": "రెండు కిరణాల మధ్య మలుపుగా కోణాన్ని గుర్తించడం."
+            },
+            {
+              "en": "Measure and classify angles using degrees.",
+              "te": "డిగ్రీలతో కోణాలను కొలిచి వర్గీకరించడం."
+            }
+          ],
+          "introduction": {
+            "en": "An angle is formed by two rays with a common endpoint. Angles are measured in degrees using a protractor.",
+            "te": "ఒకే ప్రారంభ బిందువు ఉన్న రెండు కిరణాలతో కోణం ఏర్పడుతుంది. కోణాలను కోణమాపకంతో డిగ్రీలలో కొలుస్తారు."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Measuring and Classifying Angles",
+              "te": "కోణాలను కొలవడం, వర్గీకరించడం"
+            },
+            "labels": "కేంద్రాన్ని శీర్షంపై ఉంచి, ఆధార రేఖను ఒక భుజంతో సరిపోల్చి, మరో భుజం వద్ద స్కేల్ చదవాలి."
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Parts of an angle",
+                "te": "1. కోణ భాగాలు"
+              },
+              "body": {
+                "en": "The common endpoint is the vertex. The two rays are the arms of the angle.",
+                "te": "రెండు కిరణాలకు ఉమ్మడి ప్రారంభ బిందువు శీర్షం. ఆ రెండు కిరణాలను కోణ భుజాలు అంటారు."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Angle types",
+                "te": "2. కోణాల రకాలు"
+              },
+              "body": {
+                "en": "An acute angle is less than 90°. A right angle is 90°. An obtuse angle is between 90° and 180°. A straight angle is 180°.",
+                "te": "అల్పకోణం 90° కంటే తక్కువ. లంబకోణం 90°. అధికకోణం 90° నుంచి 180° మధ్య. సరళకోణం 180°."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Measure carefully",
+                "te": "3. జాగ్రత్తగా కొలవడం"
+              },
+              "body": {
+                "en": "Place the protractor centre at the vertex, align its baseline with one arm, and read where the other arm crosses the scale.",
+                "te": "కోణమాపకం కేంద్రాన్ని శీర్షంపై ఉంచి, ఆధార రేఖను ఒక భుజంతో సరిపోల్చి, మరో భుజం స్కేల్‌ను దాటే చోట కొలత చదవాలి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A square corner on a notebook page is a right angle of 90 degrees.",
+              "te": "నోటుబుక్ పేజీలోని చతురస్ర మూల 90 డిగ్రీల లంబకోణం."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Draw and label three different angles",
+              "te": "మూడు రకాల కోణాలు గీసి పేర్లు రాయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Number line"
+            ],
+            "howToIntroduce": {
+              "en": "Draw a model in your notebook and label each step.",
+              "te": "మీ నోటుబుక్‌లో నమూనా గీసి ప్రతి దశకు పేరు పెట్టండి."
+            },
+            "childParticipation": {
+              "en": "Complete the examples and explain your reasoning.",
+              "te": "ఉదాహరణలు పూర్తి చేసి మీ ఆలోచనను వివరించండి."
+            },
+            "whatChildLearns": {
+              "en": "Identify an angle as a turn between two rays.",
+              "te": "రెండు కిరణాల మధ్య మలుపుగా కోణాన్ని గుర్తించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain the rule in their own words.",
+              "te": "నియమాన్ని తమ మాటల్లో వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "How does this mathematical idea help solve everyday problems?",
+            "te": "రోజువారీ సమస్యలను పరిష్కరించడంలో ఈ గణిత భావన ఎలా సహాయపడుతుంది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-angles-f1",
+              "sentence": {
+                "en": "A right angle measures ___ degrees.",
+                "te": "లంబకోణం ___ డిగ్రీలు ఉంటుంది."
+              },
+              "answer": "90"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-angles-m1",
+              "left": "Number",
+              "right": "Value"
+            },
+            {
+              "id": "c6-mat-angles-m2",
+              "left": "Model",
+              "right": "Visual representation"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-angles-w1",
+              "type": "short",
+              "question": {
+                "en": "90",
+                "te": "What are the steps to measure an angle with a protractor?"
+              },
+              "sampleAnswer": {
+                "en": "కోణమాపకంతో కోణాన్ని కొలిచే దశలు ఏమిటి?",
+                "te": "Place its centre at the vertex, align the baseline with one arm and read the scale at the other arm."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-angles-q1",
+              "question": {
+                "en": "An angle of 120° is which type?",
+                "te": "120° కోణం ఏ రకం?"
+              },
+              "options": [
+                {
+                  "en": "Acute",
+                  "te": "అల్పకోణం"
+                },
+                {
+                  "en": "Right",
+                  "te": "లంబకోణం"
+                },
+                {
+                  "en": "Obtuse",
+                  "te": "అధికకోణం"
+                },
+                {
+                  "en": "Zero",
+                  "te": "శూన్యకోణం"
+                }
+              ],
+              "correctIndex": 2,
+              "explanation": {
+                "en": "120° is greater than 90° and less than 180°, so it is obtuse.",
+                "te": "120° అనేది 90° కంటే ఎక్కువ, 180° కంటే తక్కువ కాబట్టి అధికకోణం."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Identify an angle as a turn between two rays.",
+              "te": "రెండు కిరణాల మధ్య మలుపుగా కోణాన్ని గుర్తించడం."
+            },
+            {
+              "en": "The common endpoint is the vertex. The two rays are the arms of the angle.",
+              "te": "రెండు కిరణాలకు ఉమ్మడి ప్రారంభ బిందువు శీర్షం. ఆ రెండు కిరణాలను కోణ భుజాలు అంటారు."
+            },
+            {
+              "en": "An acute angle is less than 90°. A right angle is 90°. An obtuse angle is between 90° and 180°. A straight angle is 180°.",
+              "te": "అల్పకోణం 90° కంటే తక్కువ. లంబకోణం 90°. అధికకోణం 90° నుంచి 180° మధ్య. సరళకోణం 180°."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

@@ -1,5 +1,5 @@
 {
-  "name": "Future Genius Kids",
+  "name": "Skanda Future Kids",
   "description": "Four complete bilingual Telugu and English learning academies: Class 1–5 School Education, Robotics/Drone/Tech, Tailoring/Welding/Cooking, and Montessori Learning System.",
   "requestFramePermissions": ["microphone"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

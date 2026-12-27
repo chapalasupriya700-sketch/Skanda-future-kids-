@@ -1173,6 +1173,403 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Understanding Elementary Shapes",
+      "unitTitleTe": "ప్రాథమిక ఆకారాలను అర్థం చేసుకోవడం",
+      "topic": {
+        "id": "c6-mat-shapes",
+        "title": "Angles, Triangles and Quadrilaterals",
+        "titleTe": "కోణాలు, త్రిభుజాలు మరియు చతుర్భుజాలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Identify right, acute and obtuse angles.",
+              "te": "లంబ, అల్ప, అధిక కోణాలను గుర్తించడం."
+            },
+            {
+              "en": "Classify triangles and common quadrilaterals by their sides and angles.",
+              "te": "భుజాలు, కోణాల ఆధారంగా త్రిభుజాలు, చతుర్భుజాలను వర్గీకరించడం."
+            }
+          ],
+          "introduction": {
+            "en": "Shapes can be described by their sides, corners and angles. An angle is formed when two rays meet at a common endpoint called the vertex.",
+            "te": "ఆకారాలను వాటి భుజాలు, మూలలు, కోణాల ఆధారంగా వివరించవచ్చు. ఒకే ప్రారంభ బిందువు వద్ద రెండు కిరణాలు కలిసినప్పుడు కోణం ఏర్పడుతుంది."
+          },
+          "visual": {
+            "kind": "image-geometry",
+            "caption": {
+              "en": "Angles, Triangles and Quadrilaterals",
+              "te": "కోణాలు, త్రిభుజాలు మరియు చతుర్భుజాలు"
+            },
+            "labels": [
+              "Acute angle",
+              "Right angle",
+              "Obtuse angle",
+              "Triangle",
+              "Square",
+              "Rectangle"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Types of angles",
+                "te": "1. కోణాల రకాలు"
+              },
+              "body": {
+                "en": "A right angle is 90°. An acute angle is smaller than 90°. An obtuse angle is greater than 90° but less than 180°.",
+                "te": "లంబకోణం 90°. అల్పకోణం 90° కంటే తక్కువ. అధికకోణం 90° కంటే ఎక్కువ, 180° కంటే తక్కువ."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Triangles",
+                "te": "2. త్రిభుజాలు"
+              },
+              "body": {
+                "en": "A triangle has three sides and three angles. It may be classified by sides as equilateral, isosceles or scalene.",
+                "te": "త్రిభుజానికి మూడు భుజాలు, మూడు కోణాలు ఉంటాయి. భుజాల ఆధారంగా సమబాహు, సమద్విబాహు, విషమబాహు త్రిభుజాలుగా వర్గీకరిస్తారు."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Quadrilaterals",
+                "te": "3. చతుర్భుజాలు"
+              },
+              "body": {
+                "en": "A quadrilateral has four sides. A square has four equal sides and four right angles; a rectangle has opposite sides equal and four right angles.",
+                "te": "చతుర్భుజానికి నాలుగు భుజాలు ఉంటాయి. చతురస్రానికి నాలుగు సమాన భుజాలు, నాలుగు లంబకోణాలు ఉంటాయి. దీర్ఘచతురస్రానికి ఎదురెదురు భుజాలు సమానం, నాలుగు లంబకోణాలు ఉంటాయి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A window frame is often rectangular, while a set square can show a right angle.",
+              "te": "కిటికీ చట్రం సాధారణంగా దీర్ఘచతురస్రంగా ఉంటుంది; జ్యామితి స్కేలు లంబకోణాన్ని చూపుతుంది."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Angle and shape sketchbook",
+              "te": "కోణాలు, ఆకారాల చిత్ర పుస్తకం"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Read the examples and draw the model in your notebook.",
+              "te": "ఉదాహరణలు చదివి నమూనాను మీ నోటుబుక్‌లో గీయండి."
+            },
+            "childParticipation": {
+              "en": "Complete the drawing and write one example of your own.",
+              "te": "బొమ్మను పూర్తి చేసి మీ స్వంత ఉదాహరణ ఒకటి రాయండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognising and applying the main idea.",
+              "te": "ముఖ్య భావనను గుర్తించి ఉపయోగించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain each step in their own words.",
+              "te": "ప్రతి దశను తమ మాటల్లో వివరించమని ప్రోత్సహించండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Explain how this idea helps us describe objects around us.",
+            "te": "మన చుట్టూ ఉన్న వస్తువులను వివరించడానికి ఈ భావన ఎలా సహాయపడుతుంది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-shapes-f1",
+              "sentence": {
+                "en": "The sum of the angles in a triangle is ___.",
+                "te": "త్రిభుజంలోని కోణాల మొత్తం ___ ."
+              },
+              "answer": "180 degrees"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-shapes-m1",
+              "left": "Example 1",
+              "right": "Key idea 1"
+            },
+            {
+              "id": "c6-mat-shapes-m2",
+              "left": "Example 2",
+              "right": "Key idea 2"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-shapes-w1",
+              "type": "short",
+              "question": {
+                "en": "Name two properties of a square.",
+                "te": "చతురస్రం యొక్క రెండు లక్షణాలు రాయండి."
+              },
+              "sampleAnswer": {
+                "en": "It has four equal sides and four right angles.",
+                "te": "దీనికి నాలుగు సమాన భుజాలు, నాలుగు లంబకోణాలు ఉంటాయి."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-shapes-q1",
+              "question": {
+                "en": "Which angle measures exactly 90 degrees?",
+                "te": "ఖచ్చితంగా 90 డిగ్రీల కోణం ఏది?"
+              },
+              "options": [
+                {
+                  "en": "Acute angle",
+                  "te": "అల్పకోణం"
+                },
+                {
+                  "en": "Right angle",
+                  "te": "లంబకోణం"
+                },
+                {
+                  "en": "Obtuse angle",
+                  "te": "అధికకోణం"
+                },
+                {
+                  "en": "Straight angle",
+                  "te": "సరళకోణం"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "A right angle measures 90 degrees.",
+                "te": "లంబకోణం 90 డిగ్రీలు ఉంటుంది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Identify right, acute and obtuse angles.",
+              "te": "లంబ, అల్ప, అధిక కోణాలను గుర్తించడం."
+            },
+            {
+              "en": "A right angle is 90°. An acute angle is smaller than 90°. An obtuse angle is greater than 90° but less than 180°.",
+              "te": "లంబకోణం 90°. అల్పకోణం 90° కంటే తక్కువ. అధికకోణం 90° కంటే ఎక్కువ, 180° కంటే తక్కువ."
+            },
+            {
+              "en": "A triangle has three sides and three angles. It may be classified by sides as equilateral, isosceles or scalene.",
+              "te": "త్రిభుజానికి మూడు భుజాలు, మూడు కోణాలు ఉంటాయి. భుజాల ఆధారంగా సమబాహు, సమద్విబాహు, విషమబాహు త్రిభుజాలుగా వర్గీకరిస్తారు."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Fractions",
+      "unitTitleTe": "భిన్నాలు",
+      "topic": {
+        "id": "c6-mat-fractions",
+        "title": "Understanding Fractions and Equivalent Fractions",
+        "titleTe": "భిన్నాలు మరియు సమాన భిన్నాలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Understand a fraction as equal parts of a whole.",
+              "te": "ఒక సంపూర్ణాన్ని సమాన భాగాలుగా విభజించినప్పుడు భిన్నాన్ని అర్థం చేసుకోవడం."
+            },
+            {
+              "en": "Identify numerator, denominator and simple equivalent fractions.",
+              "te": "లవం, హారం, సరళ సమాన భిన్నాలను గుర్తించడం."
+            }
+          ],
+          "introduction": {
+            "en": "A fraction names equal parts of one whole. In 3/4, the whole is divided into four equal parts and three parts are considered.",
+            "te": "ఒక సంపూర్ణాన్ని సమాన భాగాలుగా విభజించినప్పుడు ప్రతి భాగాన్ని భిన్నంతో సూచిస్తాం. 3/4లో సంపూర్ణాన్ని నాలుగు సమాన భాగాలుగా చేసి వాటిలో మూడు భాగాలను తీసుకుంటాం."
+          },
+          "visual": {
+            "kind": "svg-fractions",
+            "caption": {
+              "en": "Understanding Fractions and Equivalent Fractions",
+              "te": "భిన్నాలు మరియు సమాన భిన్నాలు"
+            },
+            "labels": [
+              "1/2",
+              "2/4",
+              "3/4",
+              "Numerator",
+              "Denominator"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Numerator and denominator",
+                "te": "1. లవం మరియు హారం"
+              },
+              "body": {
+                "en": "The denominator tells how many equal parts make the whole. The numerator tells how many of those parts are taken.",
+                "te": "హారం సంపూర్ణంలో మొత్తం ఎన్ని సమాన భాగాలు ఉన్నాయో చెబుతుంది. లవం తీసుకున్న భాగాల సంఖ్యను చెబుతుంది."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Unit fractions",
+                "te": "2. ఏక భిన్నాలు"
+              },
+              "body": {
+                "en": "A unit fraction has 1 as its numerator, such as 1/2, 1/3 or 1/5.",
+                "te": "లవం 1గా ఉన్న భిన్నాన్ని ఏక భిన్నం అంటారు. ఉదా: 1/2, 1/3, 1/5."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Equivalent fractions",
+                "te": "3. సమాన భిన్నాలు"
+              },
+              "body": {
+                "en": "Fractions can look different but represent the same amount. For example, 1/2 and 2/4 are equivalent because both show half of a whole.",
+                "te": "రూపం వేరుగా ఉన్నా ఒకే పరిమాణాన్ని చూపే భిన్నాలను సమాన భిన్నాలు అంటారు. ఉదా: 1/2, 2/4 రెండూ సగభాగాన్ని సూచిస్తాయి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "If a paper strip is folded into four equal parts and two parts are shaded, the shaded part is 2/4, which is equal to 1/2.",
+              "te": "కాగితపు పట్టీని నాలుగు సమాన భాగాలుగా చేసి రెండు భాగాలకు రంగు వేస్తే 2/4 వస్తుంది. ఇది 1/2కు సమానం."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Fraction strip drawing",
+              "te": "భిన్నాల పట్టీ చిత్రం"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Read the examples and draw the model in your notebook.",
+              "te": "ఉదాహరణలు చదివి నమూనాను మీ నోటుబుక్‌లో గీయండి."
+            },
+            "childParticipation": {
+              "en": "Complete the drawing and write one example of your own.",
+              "te": "బొమ్మను పూర్తి చేసి మీ స్వంత ఉదాహరణ ఒకటి రాయండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognising and applying the main idea.",
+              "te": "ముఖ్య భావనను గుర్తించి ఉపయోగించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain each step in their own words.",
+              "te": "ప్రతి దశను తమ మాటల్లో వివరించమని ప్రోత్సహించండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Explain how this idea helps us describe objects around us.",
+            "te": "మన చుట్టూ ఉన్న వస్తువులను వివరించడానికి ఈ భావన ఎలా సహాయపడుతుంది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-fractions-f1",
+              "sentence": {
+                "en": "In 3/7, the denominator is ___.",
+                "te": "3/7లో హారం ___ ."
+              },
+              "answer": "7"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-fractions-m1",
+              "left": "Example 1",
+              "right": "Key idea 1"
+            },
+            {
+              "id": "c6-mat-fractions-m2",
+              "left": "Example 2",
+              "right": "Key idea 2"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-fractions-w1",
+              "type": "short",
+              "question": {
+                "en": "What do the numerator and denominator tell us?",
+                "te": "లవం, హారం ఏమి తెలియజేస్తాయి?"
+              },
+              "sampleAnswer": {
+                "en": "The numerator tells the selected parts; the denominator tells the total equal parts in the whole.",
+                "te": "లవం తీసుకున్న భాగాలను, హారం మొత్తం సమాన భాగాలను తెలియజేస్తాయి."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-fractions-q1",
+              "question": {
+                "en": "Which fraction is equivalent to 1/2?",
+                "te": "1/2కు సమానమైన భిన్నం ఏది?"
+              },
+              "options": [
+                {
+                  "en": "1/3",
+                  "te": "1/3"
+                },
+                {
+                  "en": "2/4",
+                  "te": "2/4"
+                },
+                {
+                  "en": "3/4",
+                  "te": "3/4"
+                },
+                {
+                  "en": "1/5",
+                  "te": "1/5"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "Two out of four equal parts represent one half.",
+                "te": "నాలుగు సమాన భాగాల్లో రెండు భాగాలు ఒక సగాన్ని సూచిస్తాయి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Understand a fraction as equal parts of a whole.",
+              "te": "ఒక సంపూర్ణాన్ని సమాన భాగాలుగా విభజించినప్పుడు భిన్నాన్ని అర్థం చేసుకోవడం."
+            },
+            {
+              "en": "The denominator tells how many equal parts make the whole. The numerator tells how many of those parts are taken.",
+              "te": "హారం సంపూర్ణంలో మొత్తం ఎన్ని సమాన భాగాలు ఉన్నాయో చెబుతుంది. లవం తీసుకున్న భాగాల సంఖ్యను చెబుతుంది."
+            },
+            {
+              "en": "A unit fraction has 1 as its numerator, such as 1/2, 1/3 or 1/5.",
+              "te": "లవం 1గా ఉన్న భిన్నాన్ని ఏక భిన్నం అంటారు. ఉదా: 1/2, 1/3, 1/5."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

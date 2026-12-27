@@ -2160,6 +2160,207 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Understanding 3D and 2D Shapes",
+      "unitTitleTe": "త్రిమితీయ, ద్విమితీయ ఆకారాలు",
+      "topic": {
+        "id": "c6-mat-3d",
+        "title": "Faces, Edges and Vertices of Solid Shapes",
+        "titleTe": "ఘనాకారాల ముఖాలు, అంచులు మరియు శీర్షాలు",
+        "durationMinutes": 30,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "diagram",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Distinguish flat 2D shapes from solid 3D objects.",
+              "te": "సమతల 2D ఆకారాలు, ఘన 3D వస్తువుల మధ్య తేడా తెలుసుకోవడం."
+            },
+            {
+              "en": "Identify faces, edges and vertices of common solids.",
+              "te": "సాధారణ ఘనాకారాలలో ముఖాలు, అంచులు, శీర్షాలను గుర్తించడం."
+            }
+          ],
+          "introduction": {
+            "en": "Two-dimensional shapes have length and breadth. Three-dimensional solids have length, breadth and height and occupy space.",
+            "te": "ద్విమితీయ ఆకారాలకు పొడవు, వెడల్పు ఉంటాయి. త్రిమితీయ ఘనాకారాలకు పొడవు, వెడల్పు, ఎత్తు ఉండి స్థలాన్ని ఆక్రమిస్తాయి."
+          },
+          "visual": {
+            "kind": "image-geometry",
+            "caption": {
+              "en": "Common solid shapes with labelled faces, edges and vertices.",
+              "te": "ముఖాలు, అంచులు, శీర్షాలు గుర్తించిన సాధారణ ఘనాకారాలు."
+            },
+            "labels": [
+              "Cube",
+              "Cuboid",
+              "Cylinder",
+              "Cone",
+              "Sphere",
+              "Face",
+              "Edge",
+              "Vertex"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. 2D shapes",
+                "te": "1. 2D ఆకారాలు"
+              },
+              "body": {
+                "en": "A square, triangle and circle are flat shapes. They can be drawn on a sheet of paper.",
+                "te": "చతురస్రం, త్రిభుజం, వృత్తం సమతల ఆకారాలు. వీటిని కాగితంపై గీయవచ్చు."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. 3D solids",
+                "te": "2. 3D ఘనాకారాలు"
+              },
+              "body": {
+                "en": "A cube, cuboid, cylinder, cone and sphere are solid shapes. They occupy space.",
+                "te": "ఘనం, దీర్ఘఘనం, స్థూపం, శంకువు, గోళం ఘనాకారాలు. ఇవి స్థలాన్ని ఆక్రమిస్తాయి."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Faces, edges and vertices",
+                "te": "3. ముఖాలు, అంచులు, శీర్షాలు"
+              },
+              "body": {
+                "en": "A face is a flat surface, an edge is where two faces meet, and a vertex is a corner where edges meet. A cube has 6 faces, 12 edges and 8 vertices.",
+                "te": "ముఖం అంటే సమతల ఉపరితలం; రెండు ముఖాలు కలిసే చోటు అంచు; అంచులు కలిసే మూల శీర్షం. ఘనానికి 6 ముఖాలు, 12 అంచులు, 8 శీర్షాలు ఉంటాయి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A dice is shaped like a cube, while a ball is approximately a sphere.",
+              "te": "పాచిక ఘనాకారంలో ఉంటుంది; బంతి సుమారు గోళాకారంలో ఉంటుంది."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Sketch solids and label their parts",
+              "te": "ఘనాకారాలు గీసి వాటి భాగాలను గుర్తించండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Draw a cube and a cuboid using simple 3D sketches.",
+              "te": "సరళమైన 3D చిత్రాలతో ఘనం, దీర్ఘఘనం గీయండి."
+            },
+            "childParticipation": {
+              "en": "Label one face, one edge and one vertex on each drawing.",
+              "te": "ప్రతి చిత్రంలో ఒక ముఖం, ఒక అంచు, ఒక శీర్షాన్ని గుర్తించండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognising parts of solid shapes.",
+              "te": "ఘనాకారాల భాగాలను గుర్తించడం."
+            },
+            "parentGuidance": {
+              "en": "Use pictures of a dice and a box to connect the idea to objects.",
+              "te": "భావనను వస్తువులతో అనుసంధానించడానికి పాచిక, పెట్టె చిత్రాలు చూపండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Why can a drawing of a cube show a 3D object on a flat page?",
+            "te": "సమతల కాగితంపై ఘనాకారపు చిత్రం 3D వస్తువును ఎలా చూపగలదు?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6m3d-f1",
+              "sentence": {
+                "en": "A cube has ___ faces.",
+                "te": "ఘనానికి ___ ముఖాలు ఉంటాయి."
+              },
+              "answer": "6"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6m3d-m1",
+              "left": "Face",
+              "right": "Flat surface"
+            },
+            {
+              "id": "c6m3d-m2",
+              "left": "Edge",
+              "right": "Where two faces meet"
+            },
+            {
+              "id": "c6m3d-m3",
+              "left": "Vertex",
+              "right": "Corner where edges meet"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6m3d-w1",
+              "type": "short",
+              "question": {
+                "en": "What is one difference between a 2D shape and a 3D solid?",
+                "te": "2D ఆకారం, 3D ఘనాకారం మధ్య ఒక తేడా ఏమిటి?"
+              },
+              "sampleAnswer": {
+                "en": "A 2D shape is flat; a 3D solid has length, breadth and height and occupies space.",
+                "te": "2D ఆకారం సమతలంగా ఉంటుంది; 3D ఘనాకారానికి పొడవు, వెడల్పు, ఎత్తు ఉండి స్థలాన్ని ఆక్రమిస్తుంది."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6m3d-q1",
+              "question": {
+                "en": "How many faces does a cube have?",
+                "te": "ఘనానికి ఎన్ని ముఖాలు ఉంటాయి?"
+              },
+              "options": [
+                {
+                  "en": "4",
+                  "te": "4"
+                },
+                {
+                  "en": "6",
+                  "te": "6"
+                },
+                {
+                  "en": "8",
+                  "te": "8"
+                },
+                {
+                  "en": "12",
+                  "te": "12"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "A cube has six equal square faces.",
+                "te": "ఘనానికి ఆరు సమాన చతురస్ర ముఖాలు ఉంటాయి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "2D shapes are flat; 3D solids occupy space.",
+              "te": "2D ఆకారాలు సమతలంగా ఉంటాయి; 3D ఘనాకారాలు స్థలాన్ని ఆక్రమిస్తాయి."
+            },
+            {
+              "en": "A cube has 6 faces, 12 edges and 8 vertices.",
+              "te": "ఘనానికి 6 ముఖాలు, 12 అంచులు, 8 శీర్షాలు ఉంటాయి."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

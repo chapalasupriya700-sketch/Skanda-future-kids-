@@ -579,8 +579,8 @@ const class1Subjects: SubjectOrCourse[] = [
               ],
             },
           },
-          pendingTopic('c1-math-u1-t2', 'Addition Within 20', '20 లోపు కూడికలు'),
-          pendingTopic('c1-math-u1-t3', 'Shapes Around Us', 'మన చుట్టూ ఉన్న ఆకారాలు'),
+          starterLessonTopic('c1-math-u1-t2', 'Addition Within 20', '20 లోపు కూడికలు', 'Add two small groups by counting all objects or counting on. Learn that the plus sign (+) means put groups together.', 'రెండు చిన్న సమూహాలను కలిపి లెక్కించడం లేదా ముందుకు లెక్కించడం ద్వారా కూడిక చేయండి. + గుర్తు కలపడం అని తెలుసుకోండి.', [{en:'2 + 3 = 5',te:'2 + 3 = 5'}, {en:'4 + 2 = 6',te:'4 + 2 = 6'}, {en:'7 + 1 = 8',te:'7 + 1 = 8'}, {en:'10 + 5 = 15',te:'10 + 5 = 15'}], 'Use buttons or pencils to show 6 + 3. Count all the objects and write the total.', '6 + 3 చూపడానికి బటన్లు లేదా పెన్సిళ్లు వాడండి. అన్నింటినీ లెక్కించి మొత్తాన్ని రాయండి.'),
+          starterLessonTopic('c1-math-u1-t3', 'Shapes Around Us', 'మన చుట్టూ ఉన్న ఆకారాలు', 'Identify common flat shapes: circle, square, triangle and rectangle. Compare their sides and corners.', 'వృత్తం, చతురస్రం, త్రిభుజం, దీర్ఘచతురస్రం వంటి సాధారణ ఆకారాలను గుర్తించి వాటి భుజాలు, మూలలను పోల్చండి.', [{en:'Circle — coin',te:'వృత్తం — నాణెం'}, {en:'Square — chessboard tile',te:'చతురస్రం — చదరపు పలక'}, {en:'Triangle — road sign',te:'త్రిభుజం — రహదారి సూచిక'}, {en:'Rectangle — book cover',te:'దీర్ఘచతురస్రం — పుస్తకం అట్ట'}], 'Find one object at home for each shape and draw its outline.', 'ప్రతి ఆకారానికి ఇంట్లో ఒక వస్తువును కనుగొని దాని అంచులను గీయండి.'),
         ],
       },
     ],
@@ -591,7 +591,7 @@ const class1Subjects: SubjectOrCourse[] = [
     nameTe: 'పరిసరాల విజ్ఞానం',
     shortDesc: 'My family, good habits, clean surroundings, and neighborhood helpers.',
     shortDescTe: 'నా కుటుంబం, మంచి అలవాట్లు, పరిశుభ్రత మరియు సహాయకులు.',
-    chapters: [{ id: 'c1-evs-u1', unitNumber: 1, title: 'Myself & My Family', titleTe: 'నేను మరియు నా కుటుంబం', topics: [pendingTopic('c1-evs-t1', 'Healthy Daily Habits', 'ఆరోగ్యకరమైన రోజువారీ అలవాట్లు'), pendingTopic('c1-evs-t2', 'My Home and Helpers', 'నా ఇల్లు మరియు సహాయకులు')] }],
+    chapters: [{ id: 'c1-evs-u1', unitNumber: 1, title: 'Myself & My Family', titleTe: 'నేను మరియు నా కుటుంబం', topics: [starterLessonTopic('c1-evs-t1', 'Healthy Daily Habits', 'ఆరోగ్యకరమైన రోజువారీ అలవాట్లు', 'Learn simple habits that support health: washing hands, brushing teeth, bathing, eating varied food, drinking safe water and sleeping well.', 'ఆరోగ్యానికి తోడ్పడే అలవాట్లు నేర్చుకోండి: చేతులు కడుక్కోవడం, పళ్లు తోముకోవడం, స్నానం, వివిధ ఆహారాలు తినడం, శుభ్రమైన నీరు తాగడం, సమయానికి నిద్రపోవడం.', [{en:'Wash hands before eating',te:'తినే ముందు చేతులు కడుక్కోవాలి'}, {en:'Brush teeth morning and night',te:'ఉదయం, రాత్రి పళ్లు తోముకోవాలి'}, {en:'Drink clean water',te:'శుభ్రమైన నీరు తాగాలి'}, {en:'Sleep at a regular time',te:'సరైన సమయంలో నిద్రపోవాలి'}], 'Put the healthy habits in the order you follow during a normal day.', 'రోజూ పాటించే ఆరోగ్య అలవాట్లను సరైన క్రమంలో చెప్పండి.'), starterLessonTopic('c1-evs-t2', 'My Home and Community Helpers', 'నా ఇల్లు మరియు సమాజ సహాయకులు', 'Recognize different kinds of homes and understand how community helpers support people.', 'వివిధ రకాల ఇళ్లను గుర్తించి, సమాజంలో వివిధ వృత్తుల వారు మనకు ఎలా సహాయం చేస్తారో తెలుసుకోండి.', [{en:'House — a place where a family lives',te:'ఇల్లు — కుటుంబం నివసించే స్థలం'}, {en:'Teacher — helps children learn',te:'ఉపాధ్యాయుడు — పిల్లలకు చదువు నేర్పుతారు'}, {en:'Nurse — cares for people',te:'నర్సు — రోగులను చూసుకుంటారు'}, {en:'Farmer — grows food',te:'రైతు — ఆహారం పండిస్తారు'}], 'Name one helper you meet in your community and explain how that person helps.', 'మీ పరిసరాల్లో కనిపించే ఒక సహాయక వృత్తి వ్యక్తి పేరు చెప్పి, వారు చేసే సహాయాన్ని వివరించండి.')] }],
   },
   {
     id: 'c1-science',
@@ -599,7 +599,7 @@ const class1Subjects: SubjectOrCourse[] = [
     nameTe: 'సైన్స్',
     shortDesc: 'Living vs non-living things, senses, plants, and gentle animals.',
     shortDescTe: 'సజీవ–నిర్జీవ వస్తువులు, జ్ఞానేంద్రియాలు, మొక్కలు మరియు జంతువులు.',
-    chapters: [{ id: 'c1-sci-u1', unitNumber: 1, title: 'Our Five Senses', titleTe: 'మన పంచేంద్రియాలు', topics: [pendingTopic('c1-sci-t1', 'Eyes, Ears, Nose, Tongue & Skin', 'కళ్లు, చెవులు, ముక్కు, నాలుక మరియు చర్మం'), pendingTopic('c1-sci-t2', 'Living and Non-Living Things', 'సజీవ మరియు నిర్జీవ వస్తువులు')] }],
+    chapters: [{ id: 'c1-sci-u1', unitNumber: 1, title: 'Our Five Senses', titleTe: 'మన పంచేంద్రియాలు', topics: [starterLessonTopic('c1-sci-t1', 'Our Five Sense Organs', 'మన ఐదు జ్ఞానేంద్రియాలు', 'Learn how eyes, ears, nose, tongue and skin help us see, hear, smell, taste and feel.', 'కళ్లు, చెవులు, ముక్కు, నాలుక, చర్మం మనకు చూడటం, వినటం, వాసన చూడటం, రుచి తెలుసుకోవటం, స్పర్శను గుర్తించటం ఎలా సహాయపడతాయో తెలుసుకోండి.', [{en:'Eyes — seeing colours',te:'కళ్లు — రంగులు చూడటం'}, {en:'Ears — hearing sounds',te:'చెవులు — శబ్దాలు వినటం'}, {en:'Nose — smelling a flower',te:'ముక్కు — పువ్వు వాసన చూడటం'}, {en:'Tongue — tasting food',te:'నాలుక — ఆహారం రుచి చూడటం'}, {en:'Skin — feeling warm or cool',te:'చర్మం — వేడి లేదా చల్లదనం తెలుసుకోవటం'}], 'Match each sense organ to the action it helps us do. Never taste or touch unknown substances.', 'ప్రతి జ్ఞానేంద్రియాన్ని అది చేసే పనితో జత చేయండి. తెలియని పదార్థాలను రుచి చూడకండి లేదా తాకకండి.'), starterLessonTopic('c1-sci-t2', 'Living and Non-Living Things', 'సజీవ మరియు నిర్జీవ వస్తువులు', 'Compare living things, which grow and need air, water or food, with non-living things such as a stone or chair.', 'పెరిగి, గాలి, నీరు లేదా ఆహారం అవసరమయ్యే సజీవాలను రాయి, కుర్చీ వంటి నిర్జీవ వస్తువులతో పోల్చండి.', [{en:'Tree — living thing',te:'చెట్టు — సజీవం'}, {en:'Bird — living thing',te:'పక్షి — సజీవం'}, {en:'Stone — non-living thing',te:'రాయి — నిర్జీవం'}, {en:'Chair — non-living thing',te:'కుర్చీ — నిర్జీవం'}], 'Look at five things around you and sort them into living and non-living groups.', 'మీ చుట్టూ ఉన్న ఐదు వస్తువులను సజీవాలు, నిర్జీవాలుగా వర్గీకరించండి.')] }],
   },
   {
     id: 'c1-social',
@@ -607,7 +607,7 @@ const class1Subjects: SubjectOrCourse[] = [
     nameTe: 'సాంఘిక శాస్త్రం',
     shortDesc: 'School rules, sharing, festivals of India, and community kindness.',
     shortDescTe: 'పాఠశాల నియమాలు, పండుగలు మరియు సమాజంలో సహకారం.',
-    chapters: [{ id: 'c1-soc-u1', unitNumber: 1, title: 'Our School & Festivals', titleTe: 'మన పాఠశాల మరియు పండుగలు', topics: [pendingTopic('c1-soc-t1', 'People Who Help at School', 'పాఠశాలలో మనకు సహాయపడేవారు')] }],
+    chapters: [{ id: 'c1-soc-u1', unitNumber: 1, title: 'Our School & Festivals', titleTe: 'మన పాఠశాల మరియు పండుగలు', topics: [starterLessonTopic('c1-soc-t1', 'People Who Help at School', 'పాఠశాలలో మనకు సహాయపడేవారు', 'Identify school community members and learn to speak respectfully with them.', 'పాఠశాల సమాజంలోని సభ్యులను గుర్తించి వారితో గౌరవంగా మాట్లాడటం నేర్చుకోండి.', [{en:'Teacher — teaches lessons',te:'ఉపాధ్యాయుడు — పాఠాలు చెబుతారు'}, {en:'Librarian — helps find books',te:'గ్రంథపాలకుడు — పుస్తకాలు అందిస్తారు'}, {en:'Principal — guides the school',te:'ప్రధానోపాధ్యాయుడు — పాఠశాలను నడిపిస్తారు'}, {en:'Cleaner — keeps spaces tidy',te:'పరిశుభ్రత సిబ్బంది — పరిసరాలను శుభ్రంగా ఉంచుతారు'}], 'Draw your school and label two people who help there.', 'మీ పాఠశాల బొమ్మ గీసి, అక్కడ సహాయపడే ఇద్దరి పేర్లు రాయండి.')] }],
   },
   {
     id: 'c1-gk',
@@ -615,7 +615,7 @@ const class1Subjects: SubjectOrCourse[] = [
     nameTe: 'సాధారణ జ్ఞానం',
     shortDesc: 'National symbols, rainbow colors, fruits, and days of the week.',
     shortDescTe: 'జాతీయ చిహ్నాలు, ఇంద్రధనస్సు రంగులు మరియు వారంలోని రోజులు.',
-    chapters: [{ id: 'c1-gk-u1', unitNumber: 1, title: 'Colors, Days & National Symbols', titleTe: 'రంగులు, రోజులు మరియు జాతీయ చిహ్నాలు', topics: [pendingTopic('c1-gk-t1', 'India National Symbols', 'భారతదేశ జాతీయ చిహ్నాలు', 'Beginner', 15, 'Supplementary Enrichment')] }],
+    chapters: [{ id: 'c1-gk-u1', unitNumber: 1, title: 'Colors, Days & National Symbols', titleTe: 'రంగులు, రోజులు మరియు జాతీయ చిహ్నాలు', topics: [starterLessonTopic('c1-gk-t1', 'National Symbols of India', 'భారతదేశ జాతీయ చిహ్నాలు', 'Recognize important national symbols of India and understand that they represent the country.', 'భారతదేశ ముఖ్య జాతీయ చిహ్నాలను గుర్తించి, అవి దేశాన్ని సూచిస్తాయని తెలుసుకోండి.', [{en:'National flag — Tiranga',te:'జాతీయ జెండా — త్రివర్ణ పతాకం'}, {en:'National anthem — Jana Gana Mana',te:'జాతీయ గీతం — జనగణమన'}, {en:'National animal — Bengal tiger',te:'జాతీయ జంతువు — బెంగాల్ పులి'}, {en:'National bird — Indian peafowl',te:'జాతీయ పక్షి — నెమలి'}], 'Name two national symbols and explain why we treat them with respect.', 'రెండు జాతీయ చిహ్నాల పేర్లు చెప్పి, వాటిని ఎందుకు గౌరవించాలో వివరించండి.')] }],
   },
   {
     id: 'c1-comp',

@@ -155,7 +155,7 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
         },
       },
     },
-  ],,
+  ],
     {
       "subjectId": "c6-mat",
       "unitTitle": "Knowing Our Numbers & Integers",

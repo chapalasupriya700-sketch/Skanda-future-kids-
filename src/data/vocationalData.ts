@@ -46,6 +46,45 @@ const makeFoodLesson = (p: {
   safetyNote: { en: p.safety, te: p.safetyTe },
 });
 
+
+const makeTailoringPaperLesson = (p: {
+  id: string; objective: string; objectiveTe: string; intro: string; introTe: string;
+  a: string; aTe: string; b: string; bTe: string; c: string; cTe: string;
+  example: string; exampleTe: string; prompt: string; promptTe: string;
+  answer: string; answerTe: string; quiz: string; quizTe: string;
+  correct: string; correctTe: string; explain: string; explainTe: string;
+  fill: string; fillTe: string; fillAnswer: string; safety: string; safetyTe: string;
+}): NonNullable<Topic['lesson']> => ({
+  objectives: [{ en: p.objective, te: p.objectiveTe }, { en: 'Read and explain a simple garment design using paper only.', te: 'కాగితంపై మాత్రమే సరళమైన దుస్తుల డిజైన్‌ను చదివి వివరించడం.' }],
+  introduction: { en: p.intro, te: p.introTe },
+  visual: { kind: 'svg-tailoring-shirt-pattern', caption: { en: 'Paper pattern learning chart — measurement, grainline, fold and seam symbols.', te: 'పేపర్ ప్యాటర్న్ అభ్యాస చిత్రం — కొలతలు, గ్రెయిన్‌లైన్, మడత, సీమ్ గుర్తులు.' }, labels: ['Measure', 'Mark', 'Label', 'Review'] },
+  steps: [
+    { heading: { en: '1. Understand the design', te: '1. డిజైన్‌ను అర్థం చేసుకోండి' }, body: { en: p.a, te: p.aTe } },
+    { heading: { en: '2. Read the pattern', te: '2. ప్యాటర్న్ చదవండి' }, body: { en: p.b, te: p.bTe } },
+    { heading: { en: '3. Check comfort and clarity', te: '3. సౌకర్యం, స్పష్టత చూడండి' }, body: { en: p.c, te: p.cTe } },
+  ],
+  realLifeExamples: [{ en: p.example, te: p.exampleTe }],
+  activity: {
+    title: { en: 'Draw and label a paper garment plan', te: 'కాగితంపై దుస్తుల నమూనా గీసి గుర్తించండి' },
+    adultSupervisionRequired: false, supervisionLabel: 'Paper-only design activity',
+    materials: ['Paper', 'Pencil', 'Ruler', 'Colour pencils'],
+    howToIntroduce: { en: 'Show a printed garment outline and explain its labels before drawing.', te: 'ముందుగా ముద్రించిన దుస్తుల ఆకారాన్ని చూపించి దానిపై ఉన్న గుర్తులను వివరించండి.' },
+    childParticipation: { en: 'Draw a simple front view, add labels and write what each symbol means. Do not cut fabric or use needles, scissors or machines.', te: 'ముందు భాగాన్ని సరళంగా గీసి గుర్తులు పెట్టి వాటి అర్థం రాయండి. బట్ట కత్తిరించడం, సూదులు, కత్తెరలు లేదా యంత్రాలు వాడకండి.' },
+    whatChildLearns: { en: 'Visual planning, measurement vocabulary and design communication.', te: 'చిత్ర ప్రణాళిక, కొలతల పదజాలం, డిజైన్‌ను వివరించడం.' },
+    parentGuidance: { en: 'Keep this as a drawing exercise. Adults or trained instructors handle all tools and garment construction.', te: 'దీనిని చిత్రలేఖన అభ్యాసంగానే ఉంచండి. పనిముట్లు, దుస్తుల తయారీని పెద్దలు లేదా శిక్షణ పొందినవారే చేయాలి.' },
+  },
+  thinkPrompt: { en: p.prompt, te: p.promptTe },
+  fillBlanks: [{ id: p.id + '-f1', sentence: { en: p.fill, te: p.fillTe }, answer: p.fillAnswer }],
+  matchPairs: [{ id: p.id + '-m1', left: 'Grainline', right: 'Fabric length direction' }, { id: p.id + '-m2', left: 'Seam allowance', right: 'Extra margin outside stitch line' }, { id: p.id + '-m3', left: 'Fold line', right: 'Place along folded edge' }],
+  writtenQuestions: [{ id: p.id + '-w1', type: 'short', question: { en: p.prompt, te: p.promptTe }, sampleAnswer: { en: p.answer, te: p.answerTe } }],
+  quiz: [{ id: p.id + '-q1', question: { en: p.quiz, te: p.quizTe }, options: [
+    { en: p.correct, te: p.correctTe }, { en: 'A decorative colour only', te: 'అలంకార రంగు మాత్రమే' },
+    { en: 'A random mark with no meaning', te: 'అర్థం లేని గుర్తు' }, { en: 'A sewing-machine setting', te: 'కుట్టు యంత్రం సెట్టింగ్' },
+  ], correctIndex: 0, explanation: { en: p.explain, te: p.explainTe } }],
+  revisionNotes: [{ en: p.objective + ' ' + p.example, te: p.objectiveTe + ' ' + p.exampleTe }],
+  safetyNote: { en: p.safety, te: p.safetyTe },
+});
+
 const vocLessonContent: Record<string, NonNullable<Topic['lesson']>> = {
   'tail-s2': {
     objectives: [{ en: 'Recognise common tailoring terms used in a garment pattern.', te: 'దుస్తుల ప్యాటర్న్‌లో వాడే సాధారణ టైలరింగ్ పదాలను గుర్తించడం.' }, { en: 'Distinguish stitching line, cutting line, seam, hem and grainline.', te: 'కుట్టు గీత, కటింగ్ గీత, సీమ్, హేమ్, గ్రెయిన్‌లైన్ మధ్య తేడా తెలుసుకోవడం.' }],
@@ -257,6 +296,65 @@ const vocLessonContent: Record<string, NonNullable<Topic['lesson']>> = {
     correct: 'Carrot', correctTe: 'క్యారెట్', explanation: 'Carrot is an edible root.', explanationTe: 'క్యారెట్ తినదగిన వేరు కూర.',
     fill: 'Wash produce with ______ water.', fillTe: 'పండ్లు, కూరగాయలను ______ నీటితో కడగాలి.', fillAnswer: 'safe',
     safety: 'Children use pictures only. Adults handle washing, cutting, refrigeration and food preparation.', safetyTe: 'పిల్లలు చిత్రాలనే వాడాలి. కడగడం, కోయడం, ఫ్రిజ్‌లో ఉంచడం, ఆహార తయారీ అన్నీ పెద్దలే చేయాలి.',
+  }),
+
+
+  'tail-s7': makeTailoringPaperLesson({
+    id: 'tail-s7', objective: 'Explain why measurement charts use consistent units and clearly named body points.', objectiveTe: 'కొలతల పట్టికల్లో ఒకే ప్రమాణాలు, స్పష్టమైన శరీర భాగాల పేర్లు ఎందుకు అవసరమో వివరించడం.',
+    intro: 'A measurement chart records information in an organised way. A tailor checks which measurement is needed, the unit used and the date or version of the chart. Standard units make comparisons easier.',
+    introTe: 'కొలతల పట్టిక సమాచారాన్ని క్రమంగా నమోదు చేస్తుంది. ఏ కొలత అవసరం, ఏ ప్రమాణం వాడారు, పట్టిక తేదీ లేదా సంచిక ఏమిటో పరిశీలించాలి. ఒకే ప్రమాణాలు పోల్చడం సులభం చేస్తాయి.',
+    a: 'Common garment measurements include chest, waist, hip, shoulder width, sleeve length and garment length. Each name must refer to a clearly defined measurement point.',
+    aTe: 'దుస్తుల సాధారణ కొలతల్లో ఛాతీ, నడుము, తుంటి, భుజాల వెడల్పు, చేతి పొడవు, దుస్తుల పొడవు ఉంటాయి. ప్రతి పేరు స్పష్టమైన కొలత స్థానాన్ని సూచించాలి.',
+    b: 'Write centimetres (cm) or inches (in) beside every value. Never mix units in one column. A chart is a reference, not a substitute for measuring the intended wearer correctly.',
+    bTe: 'ప్రతి విలువ పక్కన సెంటీమీటర్లు (cm) లేదా అంగుళాలు (in) రాయాలి. ఒకే నిలువు వరుసలో ప్రమాణాలను కలపకూడదు. పట్టిక సూచన మాత్రమే; ధరించే వ్యక్తి కొలతకు ప్రత్యామ్నాయం కాదు.',
+    c: 'Comfort allowance depends on garment style, fabric and movement. Different brands and age groups may use different size charts.',
+    cTe: 'సౌకర్యపు సడలింపు దుస్తుల శైలి, బట్ట, కదలికపై ఆధారపడుతుంది. వేర్వేరు బ్రాండ్లు, వయస్సు సమూహాలకు వేర్వేరు సైజు పట్టికలు ఉండవచ్చు.',
+    example: 'A sample chart should show a measurement name, a number, a unit and a note explaining how it was taken.',
+    exampleTe: 'ఉదాహరణ పట్టికలో కొలత పేరు, సంఖ్య, ప్రమాణం, కొలత ఎలా తీసుకున్నారో తెలిపే గమనిక ఉండాలి.',
+    prompt: 'Why should a measurement chart state whether values are in centimetres or inches?', promptTe: 'కొలతలు సెంటీమీటర్లలోనా అంగుళాల్లోనా అని పట్టికలో ఎందుకు రాయాలి?',
+    answer: 'Because the same number represents different lengths in different units.', answerTe: 'ఎందుకంటే ఒకే సంఖ్య వేర్వేరు ప్రమాణాల్లో వేర్వేరు పొడవును సూచిస్తుంది.',
+    quiz: 'Which label makes a measurement value clear?', quizTe: 'కొలత విలువను స్పష్టంగా చేసేది ఏది?',
+    correct: 'A number with its unit', correctTe: 'ప్రమాణంతో కూడిన సంఖ్య', explain: 'The unit tells the reader how to interpret the number.', explainTe: 'ప్రమాణం వల్ల సంఖ్యను ఎలా అర్థం చేసుకోవాలో తెలుస్తుంది.',
+    fill: 'A measurement value should include a number and a ______.', fillTe: 'కొలత విలువలో సంఖ్యతో పాటు ______ ఉండాలి.', fillAnswer: 'unit',
+    safety: 'Use sample paper charts only. Measuring a person or handling tools must be guided by a trusted adult; no cutting or machine use.', safetyTe: 'ఉదాహరణ కాగితపు పట్టికలనే వాడండి. వ్యక్తిని కొలవడం లేదా పనిముట్లు వాడడం పెద్దల మార్గదర్శకత్వంలోనే జరగాలి; కటింగ్ లేదా యంత్రాల వాడకం వద్దు.',
+  }),
+  'tail-s8': makeTailoringPaperLesson({
+    id: 'tail-s8', objective: 'Identify the main parts of a paper garment pattern and explain their purpose.', objectiveTe: 'కాగితపు దుస్తుల ప్యాటర్న్‌లోని ముఖ్య భాగాలను గుర్తించి వాటి ఉపయోగాన్ని వివరించడం.',
+    intro: 'A pattern is a plan for garment pieces. Pattern makers use lines, labels and symbols so that each piece can be understood before any fabric is prepared.',
+    introTe: 'ప్యాటర్న్ అనేది దుస్తుల భాగాల ప్రణాళిక. బట్ట సిద్ధం చేసే ముందు ప్రతి భాగం అర్థమయ్యేలా ప్యాటర్న్ తయారీదారులు గీతలు, పేర్లు, గుర్తులు వాడతారు.',
+    a: 'A pattern piece may show its name, size, centre line, grainline, fold placement and the number of pieces required. Clear labels prevent confusion.',
+    aTe: 'ప్యాటర్న్ భాగంపై పేరు, సైజు, మధ్య గీత, గ్రెయిన్‌లైన్, మడత స్థానం, అవసరమైన భాగాల సంఖ్య ఉండవచ్చు. స్పష్టమైన పేర్లు గందరగోళాన్ని నివారిస్తాయి.',
+    b: 'The grainline indicates the fabric direction. A fold mark shows where a paper or fabric edge is aligned with a fold. Seam allowance is extra material outside the stitching line.',
+    bTe: 'గ్రెయిన్‌లైన్ బట్ట దిశను సూచిస్తుంది. ఫోల్డ్ గుర్తు మడత అంచుతో ఎలా అమర్చాలో చూపుతుంది. సీమ్ అలవెన్స్ కుట్టు గీత బయట ఉండే అదనపు అంచు.',
+    c: 'Pattern instructions should include scale and units. A printed pattern should be checked against its calibration square before an adult uses it.',
+    cTe: 'ప్యాటర్న్ సూచనల్లో స్కేలు, ప్రమాణాలు ఉండాలి. పెద్దలు వాడే ముందు ముద్రించిన ప్యాటర్న్‌ను దాని కొలత చతురస్రంతో తనిఖీ చేయాలి.',
+    example: 'A paper shirt-front pattern can be labelled with size, grainline arrow, fold edge and seam allowance.',
+    exampleTe: 'కాగితపు షర్ట్ ముందు భాగపు ప్యాటర్న్‌పై సైజు, గ్రెయిన్‌లైన్ బాణం, మడత అంచు, సీమ్ అలవెన్స్ గుర్తించవచ్చు.',
+    prompt: 'What information does a grainline arrow provide?', promptTe: 'గ్రెయిన్‌లైన్ బాణం ఏ సమాచారాన్ని ఇస్తుంది?',
+    answer: 'It shows the direction in which the pattern should align with the fabric grain.', answerTe: 'ప్యాటర్న్‌ను బట్ట దిశకు అనుగుణంగా ఎలా అమర్చాలో చూపుతుంది.',
+    quiz: 'What does seam allowance mean?', quizTe: 'సీమ్ అలవెన్స్ అంటే ఏమిటి?',
+    correct: 'Extra margin outside the stitching line', correctTe: 'కుట్టు గీత బయట ఉండే అదనపు అంచు', explain: 'It provides material between the stitching line and the cut edge.', explainTe: 'కుట్టు గీతకు, కత్తిరించిన అంచుకు మధ్య అదనపు బట్టను ఇస్తుంది.',
+    fill: 'The arrow showing fabric direction is called the ______.', fillTe: 'బట్ట దిశను చూపే బాణాన్ని ______ అంటారు.', fillAnswer: 'grainline',
+    safety: 'This is a paper-reading lesson only. Children must not cut fabric or use shears, pins, needles, irons or sewing machines.', safetyTe: 'ఇది కాగితపు ప్యాటర్న్ చదివే పాఠం మాత్రమే. పిల్లలు బట్ట కత్తిరించకూడదు; కత్తెరలు, పిన్నులు, సూదులు, ఇస్త్రీ లేదా కుట్టు యంత్రాలు వాడకూడదు.',
+  }),
+  'tail-s9': makeTailoringPaperLesson({
+    id: 'tail-s9', objective: 'Read common pattern symbols and distinguish cutting, stitching and fold lines.', objectiveTe: 'సాధారణ ప్యాటర్న్ గుర్తులను చదివి కటింగ్, కుట్టు, మడత గీతలను వేరు చేయడం.',
+    intro: 'Pattern symbols are a shared visual language. They help a maker understand where pieces join, where a fold sits and how the pattern is oriented.',
+    introTe: 'ప్యాటర్న్ గుర్తులు అందరూ అర్థం చేసుకునే చిత్ర భాష. భాగాలు ఎక్కడ కలుస్తాయి, మడత ఎక్కడ ఉంటుంది, ప్యాటర్న్ దిశ ఏమిటో తెలియజేస్తాయి.',
+    a: 'A solid line may represent a stitching line, while a separate outer line may show the cutting edge. Always read the legend supplied with that specific pattern.',
+    aTe: 'నిండైన గీత కుట్టు గీతను, బయట వేరే గీత కత్తిరించే అంచును సూచించవచ్చు. ఆ ప్యాటర్న్‌తో ఇచ్చిన గుర్తుల వివరణను తప్పనిసరిగా చదవాలి.',
+    b: 'Notches help match corresponding edges. Darts indicate shaping. Buttons, buttonholes and pocket placements may be marked with their own symbols.',
+    bTe: 'నాచ్ గుర్తులు సరిపోయే అంచులను కలపడానికి సహాయపడతాయి. డార్ట్‌లు ఆకారం ఇవ్వడానికి ఉంటాయి. బటన్లు, బటన్ హోల్స్, పాకెట్ స్థానాలకు ప్రత్యేక గుర్తులు ఉండవచ్చు.',
+    c: 'Symbols can vary between pattern publishers. Never assume a mark has the same meaning without checking its legend.',
+    cTe: 'ప్యాటర్న్ ప్రచురణకర్తలను బట్టి గుర్తులు మారవచ్చు. వివరణ చూడకుండా ఒక గుర్తుకు ఎప్పుడూ ఒకే అర్థం అని అనుకోకూడదు.',
+    example: 'A pattern legend may explain a triangle notch, a grainline arrow and a fold symbol.',
+    exampleTe: 'ప్యాటర్న్ వివరణలో త్రిభుజ నాచ్, గ్రెయిన్‌లైన్ బాణం, మడత గుర్తు అర్థాలు ఉండవచ్చు.',
+    prompt: 'Why should a learner check the pattern legend?', promptTe: 'అభ్యాసకుడు ప్యాటర్న్ గుర్తుల వివరణను ఎందుకు చూడాలి?',
+    answer: 'Because symbols and line styles can differ between pattern sets.', answerTe: 'వేర్వేరు ప్యాటర్న్‌లలో గుర్తులు, గీతల అర్థాలు మారవచ్చు.',
+    quiz: 'Which mark commonly helps match two corresponding pattern edges?', quizTe: 'రెండు సరిపోయే ప్యాటర్న్ అంచులను కలపడానికి సాధారణంగా ఏ గుర్తు సహాయపడుతుంది?',
+    correct: 'A notch', correctTe: 'నాచ్ గుర్తు', explain: 'Matching notches help align adjoining pieces correctly.', explainTe: 'సరిపోయే నాచ్ గుర్తులు కలిసే భాగాలను సరిగ్గా అమర్చడంలో సహాయపడతాయి.',
+    fill: 'A pattern symbol guide is also called a ______.', fillTe: 'ప్యాటర్న్ గుర్తుల వివరణను ______ అంటారు.', fillAnswer: 'legend',
+    safety: 'Study printed symbols and draw them on paper only. All fabric cutting and machine work is for trained adults under suitable supervision.', safetyTe: 'ముద్రించిన గుర్తులను చదివి కాగితంపై మాత్రమే గీయండి. బట్ట కటింగ్, యంత్రాల పని శిక్షణ పొందిన పెద్దలు తగిన పర్యవేక్షణలోనే చేయాలి.',
   }),
 
 

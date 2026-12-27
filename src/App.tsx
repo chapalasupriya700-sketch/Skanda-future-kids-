@@ -223,7 +223,7 @@ export default function App() {
         language: progress.preferredLanguage,
       }
     : {
-        academy: entranceOpen ? 'Navodaya & Sainik School Entrance Academy' : activeAcademy?.title || 'Future Genius Kids',
+        academy: entranceOpen ? 'Navodaya & Sainik School Entrance Academy' : activeAcademy?.title || 'Skanda Future Kids',
         level: aiOverrideContext?.level || activeAcademy?.levels[0]?.name || 'Class 6 & Class 9',
         subject: aiOverrideContext?.subject || 'General Guidance',
         chapter: aiOverrideContext?.topic ? 'Syllabus Unit' : 'Academy Overview',
@@ -254,7 +254,7 @@ export default function App() {
             }}
             className="text-lg font-display font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer"
           >
-            Future Genius Kids
+            Skanda Future Kids
           </button>
 
           {/* Zone 2: 5 concise single-line text links */}
@@ -714,7 +714,7 @@ export default function App() {
       {activeAcademy && (
         <footer className="border-t border-slate-200 bg-white mt-12 no-print">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
-            <span>Future Genius Kids · Class 1–10 Study, Robotics &amp; Drone, Skills &amp; Montessori</span>
+            <span>Skanda Future Kids · Class 1–10 Study, Robotics &amp; Drone, Skills &amp; Montessori</span>
             <div className="flex flex-wrap items-center gap-4">
               <button
                 type="button"

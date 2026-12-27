@@ -2745,6 +2745,382 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Introduction to Algebra",
+      "unitTitleTe": "బీజగణిత పరిచయం",
+      "topic": {
+        "id": "c6-mat-algebra",
+        "title": "Variables and Simple Expressions",
+        "titleTe": "చరరాశులు, సరళ బీజగణిత వ్యక్తీకరణలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Use a letter such as x to represent an unknown number.",
+              "te": "తెలియని సంఖ్యను సూచించడానికి x వంటి అక్షరాన్ని ఉపయోగించండి."
+            },
+            {
+              "en": "A term is a number, a variable or their product in an expression.",
+              "te": "వ్యక్తీకరణలోని సంఖ్య, చరరాశి లేదా వాటి గుణితాన్ని పదం అంటారు."
+            }
+          ],
+          "introduction": {
+            "en": "Use a letter such as x to represent an unknown number.",
+            "te": "తెలియని సంఖ్యను సూచించడానికి x వంటి అక్షరాన్ని ఉపయోగించండి."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Variables and Simple Expressions",
+              "te": "చరరాశులు, సరళ బీజగణిత వ్యక్తీకరణలు"
+            },
+            "labels": "సంఖ్యను సూచించే అక్షరం. ఉదా: x + 2లో x."
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. A variable is a letter used to represent a number that may be unknown or changing.",
+                "te": "1. తెలియని లేదా మారే సంఖ్యను సూచించడానికి ఉపయోగించే అక్షరాన్ని చరరాశి అంటారు."
+              },
+              "body": {
+                "en": "Use a letter such as x to represent an unknown number.",
+                "te": "తెలియని సంఖ్యను సూచించడానికి x వంటి అక్షరాన్ని ఉపయోగించండి."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. An expression combines numbers, variables and operations, such as x + 3 or 2 × y.",
+                "te": "2. సంఖ్యలు, చరరాశులు, క్రియలను కలిపి x + 3 లేదా 2 × y వంటి వ్యక్తీకరణలు ఏర్పడతాయి."
+              },
+              "body": {
+                "en": "A term is a number, a variable or their product in an expression.",
+                "te": "వ్యక్తీకరణలోని సంఖ్య, చరరాశి లేదా వాటి గుణితాన్ని పదం అంటారు."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. If x = 5, then x + 3 = 5 + 3 = 8. A letter helps write a rule that works for many values.",
+                "te": "3. x = 5 అయితే x + 3 = 5 + 3 = 8. ఒక అక్షరం అనేక విలువలకు వర్తించే నియమాన్ని రాయడంలో సహాయపడుతుంది."
+              },
+              "body": {
+                "en": "A number pattern can be described using a rule such as n + 2.",
+                "te": "సంఖ్యల క్రమాన్ని n + 2 వంటి నియమంతో వివరించవచ్చు."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A number pattern can be described using a rule such as n + 2.",
+              "te": "సంఖ్యల క్రమాన్ని n + 2 వంటి నియమంతో వివరించవచ్చు."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Practice in your notebook",
+              "te": "మీ నోటుబుక్‌లో అభ్యాసం చేయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Review the steps and copy the example.",
+              "te": "దశలను చదివి ఉదాహరణను రాయండి."
+            },
+            "childParticipation": {
+              "en": "Complete one new example independently.",
+              "te": "కొత్త ఉదాహరణను స్వయంగా పూర్తి చేయండి."
+            },
+            "whatChildLearns": {
+              "en": "Use a letter such as x to represent an unknown number.",
+              "te": "తెలియని సంఖ్యను సూచించడానికి x వంటి అక్షరాన్ని ఉపయోగించండి."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to describe the method.",
+              "te": "విధానాన్ని వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Which step should you check first to avoid a mistake?",
+            "te": "తప్పు జరగకుండా ముందుగా ఏ దశను తనిఖీ చేయాలి?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-algebra-f1",
+              "sentence": {
+                "en": "In x + 4, if x = 3, the value is ___.",
+                "te": "x + 4లో x = 3 అయితే విలువ ___ ."
+              },
+              "answer": "7"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-algebra-m1",
+              "left": "Rule",
+              "right": "A mathematical instruction"
+            },
+            {
+              "id": "c6-mat-algebra-m2",
+              "left": "Example",
+              "right": "A use of the rule"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-algebra-w1",
+              "type": "short",
+              "question": {
+                "en": "7",
+                "te": "What is a variable? Give one example."
+              },
+              "sampleAnswer": {
+                "en": "చరరాశి అంటే ఏమిటి? ఒక ఉదాహరణ ఇవ్వండి.",
+                "te": "A letter that represents a number, such as x in x + 2."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-algebra-q1",
+              "question": {
+                "en": "Which is a variable in the expression x + 7?",
+                "te": "x + 7లో చరరాశి ఏది?"
+              },
+              "options": [
+                {
+                  "en": "7",
+                  "te": "7"
+                },
+                {
+                  "en": "+",
+                  "te": "+"
+                },
+                {
+                  "en": "x",
+                  "te": "x"
+                },
+                {
+                  "en": "Both 7 and +",
+                  "te": "7 మరియు +"
+                }
+              ],
+              "correctIndex": 2,
+              "explanation": {
+                "en": "The letter x represents a number and is the variable.",
+                "te": "x ఒక సంఖ్యను సూచించే అక్షరం కాబట్టి చరరాశి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Use a letter such as x to represent an unknown number.",
+              "te": "తెలియని సంఖ్యను సూచించడానికి x వంటి అక్షరాన్ని ఉపయోగించండి."
+            },
+            {
+              "en": "A term is a number, a variable or their product in an expression.",
+              "te": "వ్యక్తీకరణలోని సంఖ్య, చరరాశి లేదా వాటి గుణితాన్ని పదం అంటారు."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Practical Geometry",
+      "unitTitleTe": "ప్రయోగాత్మక జ్యామితి",
+      "topic": {
+        "id": "c6-mat-practical-geometry",
+        "title": "Drawing Line Segments and Circles Accurately",
+        "titleTe": "రేఖాఖండాలు, వృత్తాలను ఖచ్చితంగా గీయడం",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Recognise a circle's centre and radius.",
+              "te": "వృత్త కేంద్రం, వ్యాసార్థాన్ని గుర్తించడం."
+            },
+            {
+              "en": "A ruler is used to draw and measure a straight line segment.",
+              "te": "నిటారు రేఖాఖండాన్ని గీయడానికి, కొలవడానికి స్కేల్ ఉపయోగిస్తారు."
+            }
+          ],
+          "introduction": {
+            "en": "Recognise a circle's centre and radius.",
+            "te": "వృత్త కేంద్రం, వ్యాసార్థాన్ని గుర్తించడం."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Drawing Line Segments and Circles Accurately",
+              "te": "రేఖాఖండాలు, వృత్తాలను ఖచ్చితంగా గీయడం"
+            },
+            "labels": "వృత్త కేంద్రం నుంచి పరిధిపై ఉన్న ఏ బిందువుకైనా ఉన్న దూరం."
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Use a ruler to draw and measure a line segment.",
+                "te": "1. స్కేల్‌తో రేఖాఖండాన్ని గీయడం, కొలవడం."
+              },
+              "body": {
+                "en": "Recognise a circle's centre and radius.",
+                "te": "వృత్త కేంద్రం, వ్యాసార్థాన్ని గుర్తించడం."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. A line segment has two endpoints and a fixed length.",
+                "te": "2. రేఖాఖండానికి రెండు చివరి బిందువులు, నిర్ణీత పొడవు ఉంటాయి."
+              },
+              "body": {
+                "en": "A ruler is used to draw and measure a straight line segment.",
+                "te": "నిటారు రేఖాఖండాన్ని గీయడానికి, కొలవడానికి స్కేల్ ఉపయోగిస్తారు."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. A circle is the set of points at the same distance from its centre. That fixed distance is the radius.",
+                "te": "3. కేంద్రం నుంచి సమాన దూరంలో ఉన్న బిందువుల సమితి వృత్తం. ఆ నిర్ణీత దూరాన్ని వ్యాసార్థం అంటారు."
+              },
+              "body": {
+                "en": "A compass can be used in a supervised classroom activity to draw a circle of a chosen radius.",
+                "te": "ఉపాధ్యాయుల పర్యవేక్షణలో కంపాస్‌తో ఎంచుకున్న వ్యాసార్థం గల వృత్తాన్ని గీయవచ్చు."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A compass can be used in a supervised classroom activity to draw a circle of a chosen radius.",
+              "te": "ఉపాధ్యాయుల పర్యవేక్షణలో కంపాస్‌తో ఎంచుకున్న వ్యాసార్థం గల వృత్తాన్ని గీయవచ్చు."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Practice in your notebook",
+              "te": "మీ నోటుబుక్‌లో అభ్యాసం చేయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Review the steps and copy the example.",
+              "te": "దశలను చదివి ఉదాహరణను రాయండి."
+            },
+            "childParticipation": {
+              "en": "Complete one new example independently.",
+              "te": "కొత్త ఉదాహరణను స్వయంగా పూర్తి చేయండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognise a circle's centre and radius.",
+              "te": "వృత్త కేంద్రం, వ్యాసార్థాన్ని గుర్తించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to describe the method.",
+              "te": "విధానాన్ని వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Which step should you check first to avoid a mistake?",
+            "te": "తప్పు జరగకుండా ముందుగా ఏ దశను తనిఖీ చేయాలి?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6-mat-practical-geometry-f1",
+              "sentence": {
+                "en": "The fixed distance from a circle's centre to its edge is the ___.",
+                "te": "వృత్త కేంద్రం నుంచి అంచు వరకు ఉన్న నిర్ణీత దూరం ___ ."
+              },
+              "answer": "radius"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6-mat-practical-geometry-m1",
+              "left": "Rule",
+              "right": "A mathematical instruction"
+            },
+            {
+              "id": "c6-mat-practical-geometry-m2",
+              "left": "Example",
+              "right": "A use of the rule"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6-mat-practical-geometry-w1",
+              "type": "short",
+              "question": {
+                "en": "వ్యాసార్థం",
+                "te": "What is the radius of a circle?"
+              },
+              "sampleAnswer": {
+                "en": "వృత్త వ్యాసార్థం అంటే ఏమిటి?",
+                "te": "The distance from the centre of a circle to any point on its circumference."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6-mat-practical-geometry-q1",
+              "question": {
+                "en": "Which instrument is used to measure a straight line segment?",
+                "te": "రేఖాఖండాన్ని కొలవడానికి ఏ పరికరం ఉపయోగిస్తారు?"
+              },
+              "options": [
+                {
+                  "en": "Ruler",
+                  "te": "స్కేల్"
+                },
+                {
+                  "en": "Thermometer",
+                  "te": "ఉష్ణమాపకం"
+                },
+                {
+                  "en": "Clock",
+                  "te": "గడియారం"
+                },
+                {
+                  "en": "Weighing scale",
+                  "te": "తూకం కొలిచే త్రాసు"
+                }
+              ],
+              "correctIndex": 0,
+              "explanation": {
+                "en": "A ruler measures straight lengths.",
+                "te": "స్కేల్ నిటారు పొడవులను కొలుస్తుంది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Recognise a circle's centre and radius.",
+              "te": "వృత్త కేంద్రం, వ్యాసార్థాన్ని గుర్తించడం."
+            },
+            {
+              "en": "A ruler is used to draw and measure a straight line segment.",
+              "te": "నిటారు రేఖాఖండాన్ని గీయడానికి, కొలవడానికి స్కేల్ ఉపయోగిస్తారు."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

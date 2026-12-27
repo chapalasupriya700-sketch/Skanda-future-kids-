@@ -6,14 +6,90 @@ function techPending(
   titleTe: string,
   difficulty: 'Beginner' | 'Intermediate' | 'Advanced',
 ): Topic {
+  const roboticsLessons: Record<string, Topic['lesson']> = {
+    'rob-t4': {
+      objectives: [
+        { en: 'Explain how an electric motor changes electrical energy into movement.', te: 'విద్యుత్ మోటార్ విద్యుత్ శక్తిని కదలికగా ఎలా మారుస్తుందో వివరించడం.' },
+        { en: 'Describe how gears can change speed, turning force and direction.', te: 'గేర్లు వేగం, తిరిగే బలం, దిశను ఎలా మార్చగలవో తెలుసుకోవడం.' },
+      ],
+      introduction: { en: 'A robot needs a way to move. Motors provide movement, while gears transfer that movement between parts. The right design depends on the job: a robot arm, a small wheeled rover and a clockwork mechanism need different motion.', te: 'రోబో కదలడానికి మోటార్లు అవసరం. గేర్లు ఆ కదలికను ఒక భాగం నుంచి మరొక భాగానికి చేరుస్తాయి. రోబో చేయి, చక్రాల రోవర్, గడియార యంత్రాంగం వంటి వాటికి వేర్వేరు కదలికలు అవసరం.' },
+      visual: { kind: 'image-robotics', caption: { en: 'Concept diagram: motor shaft → gear pair → wheel or robot joint.', te: 'భావ చిత్రం: మోటార్ అక్షం → గేర్ల జత → చక్రం లేదా రోబో జాయింట్.' }, labels: ['Motor', 'Gear', 'Wheel', 'Joint'] },
+      steps: [
+        { heading: { en: '1. What a motor does', te: '1. మోటార్ పని' }, body: { en: 'An electric motor uses electrical energy to produce rotary motion. A controller can switch the motor on or off and, with suitable electronics, control its speed and direction.', te: 'ఎలక్ట్రిక్ మోటార్ విద్యుత్ శక్తిని తిరిగే కదలికగా మారుస్తుంది. కంట్రోలర్ మోటార్‌ను ఆన్ లేదా ఆఫ్ చేయగలదు; తగిన ఎలక్ట్రానిక్స్‌తో వేగం, దిశను నియంత్రించవచ్చు.' } },
+        { heading: { en: '2. Why gears are useful', te: '2. గేర్లు ఎందుకు ఉపయోగపడతాయి' }, body: { en: 'A small gear driving a larger gear usually makes the output turn more slowly with greater turning force. A larger gear driving a smaller one usually increases output speed while reducing turning force. The exact result depends on the gear ratio.', te: 'చిన్న గేర్ పెద్ద గేర్‌ను తిప్పితే సాధారణంగా వేగం తగ్గి తిరిగే బలం పెరుగుతుంది. పెద్ద గేర్ చిన్న గేర్‌ను తిప్పితే వేగం పెరిగి బలం తగ్గుతుంది. ఫలితం గేర్ నిష్పత్తిపై ఆధారపడి ఉంటుంది.' } },
+        { heading: { en: '3. Match movement to the task', te: '3. పనికి తగిన కదలిక' }, body: { en: 'Wheels are useful for travelling across a floor. Hinges and geared joints help a robot arm bend. A conveyor uses rollers to move objects along a fixed path.', te: 'నేలపై ప్రయాణించడానికి చక్రాలు ఉపయోగపడతాయి. గేర్ జాయింట్లు రోబో చేతిని వంచడానికి సహాయపడతాయి. కన్వేయర్‌లో రోలర్లు వస్తువులను ఒక మార్గంలో కదిలిస్తాయి.' } },
+      ],
+      realLifeExamples: [
+        { en: 'A toy car uses a motor to turn its wheels.', te: 'బొమ్మ కారులో మోటార్ చక్రాలను తిప్పుతుంది.' },
+        { en: 'A bicycle gear system helps a rider choose an easier or faster pedalling ratio.', te: 'సైకిల్ గేర్లు తొక్కడం సులభంగా లేదా వేగంగా ఉండే నిష్పత్తిని ఎంచుకోవడానికి సహాయపడతాయి.' },
+      ],
+      activity: { title: { en: 'Paper gear-ratio reasoning', te: 'కాగితపు గేర్ల నిష్పత్తి ఆలోచన' }, adultSupervisionRequired: false, supervisionLabel: 'Paper-only activity', materials: ['Paper', 'Pencil'], howToIntroduce: { en: 'Draw a small gear with 8 teeth touching a larger gear with 16 teeth.', te: '8 పళ్ల చిన్న గేర్ 16 పళ్ల పెద్ద గేర్‌ను తాకుతున్నట్లు గీయండి.' }, childParticipation: { en: 'Mark one tooth on each gear and reason which gear makes more turns when the small gear turns twice. Do not build a powered mechanism.', te: 'ప్రతి గేర్‌పై ఒక పన్నును గుర్తించి, చిన్న గేర్ రెండుసార్లు తిరిగితే ఏ గేర్ ఎన్ని సార్లు తిరుగుతుందో ఆలోచించండి. విద్యుత్‌తో నడిచే యంత్రాన్ని తయారు చేయవద్దు.' }, whatChildLearns: { en: 'Gear size and tooth count affect output speed and turning force.', te: 'గేర్ పరిమాణం, పళ్ల సంఖ్య అవుట్‌పుట్ వేగం మరియు బలాన్ని ప్రభావితం చేస్తాయి.' }, parentGuidance: { en: 'Use this as a drawing and reasoning exercise; real moving parts require a supervised classroom kit.', te: 'దీనిని చిత్రలేఖనం, ఆలోచనా వ్యాయామంగా చేయండి; కదిలే భాగాలున్న నిజమైన కిట్‌ను ఉపాధ్యాయ పర్యవేక్షణలో మాత్రమే వాడాలి.' } },
+      thinkPrompt: { en: 'Why might a slow, strong gear arrangement be better for lifting a light robot arm than a very fast arrangement?', te: 'చిన్న రోబో చేతిని పైకి ఎత్తడానికి చాలా వేగంగా తిరిగే గేర్ కంటే నెమ్మదిగా బలంగా తిరిగే గేర్ ఎందుకు మంచిది?' },
+      fillBlanks: [{ id: 'rob-f4a', sentence: { en: 'An electric motor changes electrical energy into ______.', te: 'ఎలక్ట్రిక్ మోటార్ విద్యుత్ శక్తిని ______ గా మారుస్తుంది.' }, answer: 'motion' }],
+      matchPairs: [{ id: 'rob-m4a', left: 'Motor', right: 'Produces movement' }, { id: 'rob-m4b', left: 'Gear pair', right: 'Transfers and changes motion' }, { id: 'rob-m4c', left: 'Wheel', right: 'Helps a robot travel' }],
+      writtenQuestions: [{ id: 'rob-w4a', type: 'short', question: { en: 'What can a gear pair change?', te: 'గేర్ల జత దేనిని మార్చగలదు?' }, sampleAnswer: { en: 'It can change rotational speed, turning force and direction.', te: 'ఇది తిరిగే వేగం, బలం మరియు దిశను మార్చగలదు.' } }],
+      quiz: [{ id: 'rob-q4a', question: { en: 'Which part converts electrical energy into rotary movement?', te: 'విద్యుత్ శక్తిని తిరిగే కదలికగా మార్చేది ఏది?' }, options: [{ en: 'Motor', te: 'మోటార్' }, { en: 'Sticker', te: 'స్టిక్కర్' }, { en: 'Frame', te: 'ఫ్రేమ్' }, { en: 'Wheel cover', te: 'చక్రం కవర్' }], correctIndex: 0, explanation: { en: 'A motor produces movement from electrical energy.', te: 'మోటార్ విద్యుత్ శక్తి నుంచి కదలికను ఉత్పత్తి చేస్తుంది.' } }],
+      revisionNotes: [{ en: 'Motors produce movement; gears transfer and modify it.', te: 'మోటార్లు కదలికను ఉత్పత్తి చేస్తాయి; గేర్లు దానిని మార్చి చేరుస్తాయి.' }, { en: 'Gear ratio affects speed and turning force.', te: 'గేర్ నిష్పత్తి వేగం, తిరిగే బలాన్ని ప్రభావితం చేస్తుంది.' }],
+      safetyNote: { en: 'This is a concept lesson. Do not put fingers near moving gears or connect motors to mains electricity. Use only age-appropriate educational kits with a trained adult.', te: 'ఇది భావనాత్మక పాఠం. కదిలే గేర్ల దగ్గర వేళ్లు పెట్టకండి; మోటార్లను ఇంటి విద్యుత్‌కు కలపకండి. శిక్షణ పొందిన పెద్దల పర్యవేక్షణలో పిల్లలకు సరిపోయే విద్యా కిట్‌లనే వాడాలి.' },
+    },
+    'rob-t5': {
+      objectives: [
+        { en: 'Understand that automation follows a set of instructions.', te: 'ఆటోమేషన్ ఇచ్చిన సూచనలను అనుసరిస్తుందని అర్థం చేసుకోవడం.' },
+        { en: 'Read simple IF–THEN rules and identify their condition and action.', te: 'సరళమైన IF–THEN నియమాల్లో పరిస్థితి, చర్యలను గుర్తించడం.' },
+      ],
+      introduction: { en: 'Automation means using a system to perform a task with limited repeated human input. A simple robot program checks a condition and chooses an action according to a rule.', te: 'ఆటోమేషన్ అంటే మనిషి ప్రతిసారి ఆదేశించకుండా ఒక వ్యవస్థతో పనిని చేయించడం. సరళమైన రోబో ప్రోగ్రామ్ ఒక పరిస్థితిని తనిఖీ చేసి నియమం ప్రకారం చర్యను ఎంచుకుంటుంది.' },
+      visual: { kind: 'image-robotics', caption: { en: 'Flow: read sensor → check condition → choose a safe action → check again.', te: 'క్రమం: సెన్సార్ చదవడం → పరిస్థితి తనిఖీ → సురక్షిత చర్య → మళ్లీ తనిఖీ.' }, labels: ['Input', 'IF condition', 'THEN action', 'Repeat'] },
+      steps: [
+        { heading: { en: '1. Condition and action', te: '1. పరిస్థితి మరియు చర్య' }, body: { en: 'In “IF the light is low, THEN turn on the lamp”, the condition is “light is low” and the action is “turn on the lamp”.', te: '“వెలుతురు తక్కువగా ఉంటే, దీపాన్ని వెలిగించు” అనే వాక్యంలో వెలుతురు తక్కువగా ఉండటం పరిస్థితి; దీపాన్ని వెలిగించడం చర్య.' } },
+        { heading: { en: '2. Sensors provide information', te: '2. సెన్సార్లు సమాచారం ఇస్తాయి' }, body: { en: 'A light sensor can report bright or dim conditions. A temperature sensor can report whether a measured value is above or below a chosen setting. The program uses these readings; sensors do not make decisions by themselves.', te: 'లైట్ సెన్సార్ వెలుతురు ఎక్కువగా ఉందా తక్కువగా ఉందా చెబుతుంది. ఉష్ణోగ్రత సెన్సార్ కొలిచిన విలువ నిర్ణయించిన స్థాయి కంటే ఎక్కువా తక్కువా చెబుతుంది. ప్రోగ్రామ్ ఈ సమాచారాన్ని ఉపయోగిస్తుంది; సెన్సార్లు స్వయంగా నిర్ణయాలు తీసుకోవు.' } },
+        { heading: { en: '3. Test the rule safely', te: '3. నియమాన్ని సురక్షితంగా పరీక్షించండి' }, body: { en: 'Write the rule in plain language first. Check what should happen when the condition is true and when it is false. Consider what the system should do if a sensor gives no reading.', te: 'ముందుగా నియమాన్ని సాధారణ భాషలో రాయండి. పరిస్థితి నిజమైనప్పుడు, అబద్ధమైనప్పుడు ఏమి జరగాలో చూడండి. సెన్సార్ సమాచారం ఇవ్వకపోతే వ్యవస్థ ఏమి చేయాలో కూడా ఆలోచించండి.' } },
+      ],
+      realLifeExamples: [{ en: 'A thermostat may switch a heating or cooling system according to a set temperature.', te: 'థర్మోస్టాట్ నిర్ణయించిన ఉష్ణోగ్రత ఆధారంగా వేడి లేదా చల్లదన వ్యవస్థను ఆన్ చేయవచ్చు.' }, { en: 'A pedestrian crossing signal changes according to its programmed timing and control system.', te: 'పాదచారుల సిగ్నల్ ప్రోగ్రామ్ చేసిన సమయం, నియంత్రణ వ్యవస్థ ప్రకారం మారుతుంది.' }],
+      activity: { title: { en: 'Write three IF–THEN rules', te: 'మూడు IF–THEN నియమాలు రాయండి' }, adultSupervisionRequired: false, supervisionLabel: 'Paper-based activity', materials: ['Paper', 'Pencil'], howToIntroduce: { en: 'Discuss familiar examples such as a dark room, a rainy day and a full classroom bin.', te: 'చీకటి గది, వర్షపు రోజు, నిండిన తరగతి గది చెత్తబుట్ట వంటి ఉదాహరణలను చర్చించండి.' }, childParticipation: { en: 'Write one IF–THEN rule for each example and underline the condition once and the action twice.', te: 'ప్రతి ఉదాహరణకు ఒక IF–THEN నియమం రాసి పరిస్థితికి ఒక గీత, చర్యకు రెండు గీతలు వేయండి.' }, whatChildLearns: { en: 'A clear automation rule contains a condition and an action.', te: 'స్పష్టమైన ఆటోమేషన్ నియమంలో పరిస్థితి, చర్య ఉంటాయి.' }, parentGuidance: { en: 'Ask the learner to explain what happens when the condition is not met.', te: 'పరిస్థితి నెరవేరనప్పుడు ఏమవుతుందో విద్యార్థిని వివరించమని అడగండి.' } },
+      thinkPrompt: { en: 'Why should a robot have a safe response when a sensor reading is missing or unreliable?', te: 'సెన్సార్ సమాచారం అందకపోయినా లేదా నమ్మదగినది కాకపోయినా రోబోకు సురక్షిత స్పందన ఎందుకు ఉండాలి?' },
+      fillBlanks: [{ id: 'rob-f5a', sentence: { en: 'In an IF–THEN rule, IF introduces the ______.', te: 'IF–THEN నియమంలో IF ______ ను సూచిస్తుంది.' }, answer: 'condition' }],
+      matchPairs: [{ id: 'rob-m5a', left: 'IF', right: 'Condition' }, { id: 'rob-m5b', left: 'THEN', right: 'Action' }, { id: 'rob-m5c', left: 'Sensor', right: 'Provides a reading' }],
+      writtenQuestions: [{ id: 'rob-w5a', type: 'short', question: { en: 'Write an IF–THEN rule for switching on a lamp when a room is dark.', te: 'గది చీకటిగా ఉన్నప్పుడు దీపం వెలిగే IF–THEN నియమం రాయండి.' }, sampleAnswer: { en: 'IF the room is dark, THEN switch on the lamp.', te: 'గది చీకటిగా ఉంటే, దీపాన్ని వెలిగించు.' } }],
+      quiz: [{ id: 'rob-q5a', question: { en: 'In “IF it rains, THEN take an umbrella”, what is the condition?', te: '“వర్షం పడితే గొడుగు తీసుకో” అనే నియమంలో పరిస్థితి ఏది?' }, options: [{ en: 'Take an umbrella', te: 'గొడుగు తీసుకోవడం' }, { en: 'It rains', te: 'వర్షం పడటం' }, { en: 'Walk quickly', te: 'త్వరగా నడవడం' }, { en: 'Close a book', te: 'పుస్తకం మూయడం' }], correctIndex: 1, explanation: { en: 'The condition is the part after IF.', te: 'IF తరువాత వచ్చే భాగమే పరిస్థితి.' } }],
+      revisionNotes: [{ en: 'IF describes a condition; THEN describes the action.', te: 'IF పరిస్థితిని; THEN చర్యను సూచిస్తుంది.' }, { en: 'Always consider safe behaviour when inputs are missing.', te: 'సమాచారం అందనప్పుడు సురక్షిత ప్రవర్తనను ముందుగానే ఆలోచించాలి.' }],
+      safetyNote: { en: 'Learn the logic with paper examples or an offline simulator. Do not connect student projects to household appliances or safety-critical equipment.', te: 'కాగితపు ఉదాహరణలు లేదా ఆఫ్‌లైన్ సిమ్యులేటర్‌తో లాజిక్ నేర్చుకోండి. విద్యార్థుల ప్రాజెక్టులను ఇంటి విద్యుత్ పరికరాలకు లేదా భద్రతకు కీలకమైన పరికరాలకు కలపకండి.' },
+    },
+    'rob-t6': {
+      objectives: [
+        { en: 'Plan a small robotics learning project by defining a problem, input, rule and output.', te: 'సమస్య, ఇన్‌పుట్, నియమం, అవుట్‌పుట్‌ను నిర్ణయించి చిన్న రోబోటిక్స్ అభ్యాస ప్రాజెక్టును రూపొందించడం.' },
+        { en: 'Explain why testing, documentation and adult supervision matter.', te: 'పరీక్ష, నమోదు, పెద్దల పర్యవేక్షణ ఎందుకు ముఖ్యమో వివరించడం.' },
+      ],
+      introduction: { en: 'A good robotics project begins with a useful question, not with buying parts. Learners can first model the idea on paper or in a simulator, then discuss whether an age-appropriate classroom kit could demonstrate it safely.', te: 'మంచి రోబోటిక్స్ ప్రాజెక్టు వస్తువులు కొనడంతో కాకుండా ఉపయోగకరమైన ప్రశ్నతో మొదలవుతుంది. ముందుగా కాగితంపై లేదా సిమ్యులేటర్‌లో ఆలోచనను రూపొందించి, తరగతి గది విద్యా కిట్‌తో సురక్షితంగా చూపించగలమా అని పరిశీలించాలి.' },
+      visual: { kind: 'image-robotics', caption: { en: 'Project planning board: problem → input → rule → output → test → improve.', te: 'ప్రాజెక్టు ప్రణాళిక: సమస్య → ఇన్‌పుట్ → నియమం → అవుట్‌పుట్ → పరీక్ష → మెరుగుదల.' }, labels: ['Problem', 'Input', 'Rule', 'Output', 'Test'] },
+      steps: [
+        { heading: { en: '1. Choose a small, safe problem', te: '1. చిన్న, సురక్షిత సమస్యను ఎంచుకోండి' }, body: { en: 'Examples include sorting picture cards, showing a light-level indicator in a simulator, or planning a pretend delivery route on a map. Avoid projects involving sharp tools, heat, high speed or heavy loads.', te: 'చిత్ర కార్డులను వర్గీకరించడం, సిమ్యులేటర్‌లో వెలుతురు సూచిక చూపించడం, మ్యాప్‌పై ఊహాత్మక సరుకు మార్గం రూపొందించడం వంటి ఉదాహరణలను ఎంచుకోండి. పదునైన పరికరాలు, వేడి, అధిక వేగం లేదా బరువైన లోడ్లున్న ప్రాజెక్టులను నివారించండి.' } },
+        { heading: { en: '2. Draw the system', te: '2. వ్యవస్థను గీయండి' }, body: { en: 'Label the input, the rule or program, and the output. For example, a simulated plant monitor reads a pretend soil-moisture value and displays a message such as “check the plant”.', te: 'ఇన్‌పుట్, నియమం లేదా ప్రోగ్రామ్, అవుట్‌పుట్‌లకు పేర్లు పెట్టండి. ఉదాహరణకు, ఊహాత్మక మొక్క పర్యవేక్షణ సిమ్యులేటర్ మట్టి తేమ విలువను చదివి “మొక్కను పరిశీలించండి” అనే సందేశం చూపిస్తుంది.' } },
+        { heading: { en: '3. Test and improve', te: '3. పరీక్షించి మెరుగుపరచండి' }, body: { en: 'Try several sample inputs, record the expected output and compare it with the result. If the result is confusing, make the rule clearer. Record limitations as well as successes.', te: 'కొన్ని నమూనా ఇన్‌పుట్‌లను ప్రయత్నించి, రావాల్సిన అవుట్‌పుట్‌ను రాసి ఫలితంతో పోల్చండి. ఫలితం స్పష్టంగా లేకపోతే నియమాన్ని మెరుగుపరచండి. విజయాలతో పాటు పరిమితులను కూడా నమోదు చేయండి.' } },
+      ],
+      realLifeExamples: [{ en: 'A classroom recycling sorter can be modelled with picture cards and category labels.', te: 'తరగతి గది రీసైక్లింగ్ వర్గీకరణను చిత్ర కార్డులు, వర్గాల పేర్లతో నమూనాగా చూపవచ్చు.' }, { en: 'A simulated greenhouse monitor can display a reminder when a sample value is low.', te: 'సిమ్యులేటెడ్ గ్రీన్‌హౌస్ పర్యవేక్షణలో నమూనా విలువ తక్కువగా ఉన్నప్పుడు గుర్తుచేసే సందేశం చూపవచ్చు.' }],
+      activity: { title: { en: 'Design a paper robot helper', te: 'కాగితపు రోబో సహాయకుడిని రూపొందించండి' }, adultSupervisionRequired: false, supervisionLabel: 'Paper design activity', materials: ['Paper', 'Pencil', 'Colour pencils'], howToIntroduce: { en: 'Ask: what small classroom task could a robot help with safely?', te: 'తరగతి గదిలో రోబో సురక్షితంగా సహాయపడగల చిన్న పని ఏది అని అడగండి.' }, childParticipation: { en: 'Draw the robot, label one pretend input, write one IF–THEN rule and show its output. Present the design without building a powered machine.', te: 'రోబోను గీయండి, ఒక ఊహాత్మక ఇన్‌పుట్‌కు పేరు పెట్టండి, ఒక IF–THEN నియమం రాసి అవుట్‌పుట్ చూపండి. విద్యుత్‌తో నడిచే యంత్రాన్ని తయారు చేయకుండా నమూనాను వివరించండి.' }, whatChildLearns: { en: 'A project connects a real problem to inputs, logic and outputs.', te: 'ఒక ప్రాజెక్టు నిజమైన సమస్యను ఇన్‌పుట్‌లు, లాజిక్, అవుట్‌పుట్‌లతో కలుపుతుంది.' }, parentGuidance: { en: 'Review the design with the learner. Any physical kit activity must be selected and supervised by a trained adult.', te: 'విద్యార్థితో నమూనాను పరిశీలించండి. నిజమైన కిట్‌తో చేసే పని శిక్షణ పొందిన పెద్దలు ఎంచుకుని పర్యవేక్షించాలి.' } },
+      thinkPrompt: { en: 'How could you tell whether your robot design actually solves the problem it was made for?', te: 'మీ రోబో నమూనా తాను రూపొందించిన సమస్యను నిజంగా పరిష్కరిస్తుందో ఎలా తెలుసుకుంటారు?' },
+      fillBlanks: [{ id: 'rob-f6a', sentence: { en: 'A project should be tested with different sample ______.', te: 'ప్రాజెక్టును వేర్వేరు నమూనా ______ తో పరీక్షించాలి.' }, answer: 'inputs' }],
+      matchPairs: [{ id: 'rob-m6a', left: 'Problem', right: 'What needs to be solved' }, { id: 'rob-m6b', left: 'Input', right: 'Information entering the system' }, { id: 'rob-m6c', left: 'Output', right: 'What the system produces' }],
+      writtenQuestions: [{ id: 'rob-w6a', type: 'short', question: { en: 'Name four parts of a simple robotics project plan.', te: 'సరళమైన రోబోటిక్స్ ప్రాజెక్టు ప్రణాళికలోని నాలుగు భాగాలు రాయండి.' }, sampleAnswer: { en: 'Problem, input, rule or program, and output; then test and improve.', te: 'సమస్య, ఇన్‌పుట్, నియమం లేదా ప్రోగ్రామ్, అవుట్‌పుట్; తరువాత పరీక్షించి మెరుగుపరచాలి.' } }],
+      quiz: [{ id: 'rob-q6a', question: { en: 'What should learners do before building a robotics project?', te: 'రోబోటిక్స్ ప్రాజెక్టు నిర్మించే ముందు విద్యార్థులు ఏమి చేయాలి?' }, options: [{ en: 'Define the problem and plan the system', te: 'సమస్యను నిర్వచించి వ్యవస్థను ప్రణాళిక చేయాలి' }, { en: 'Use household electricity', te: 'ఇంటి విద్యుత్తును వాడాలి' }, { en: 'Skip testing', te: 'పరీక్షను వదిలేయాలి' }, { en: 'Choose parts without a purpose', te: 'ఉద్దేశం లేకుండా భాగాలు ఎంచుకోవాలి' }], correctIndex: 0, explanation: { en: 'Planning helps make the project useful, testable and safer.', te: 'ప్రణాళిక ప్రాజెక్టును ఉపయోగకరంగా, పరీక్షించగలిగేలా, సురక్షితంగా చేస్తుంది.' } }],
+      revisionNotes: [{ en: 'Start with a problem and draw the input–logic–output system.', te: 'సమస్యతో మొదలుపెట్టి ఇన్‌పుట్–లాజిక్–అవుట్‌పుట్ వ్యవస్థను గీయండి.' }, { en: 'Test different cases, record results and improve the design.', te: 'వేర్వేరు పరిస్థితుల్లో పరీక్షించి ఫలితాలు రాసి నమూనాను మెరుగుపరచండి.' }],
+      safetyNote: { en: 'This activity is intentionally paper-based. Any real kit must be age-appropriate and handled only with trained adult supervision. Never use mains electricity, blades, soldering tools or flying devices as a child project.', te: 'ఈ కార్యకలాపం ఉద్దేశపూర్వకంగా కాగితంపై మాత్రమే ఉంటుంది. నిజమైన కిట్ వయసుకు తగినదై, శిక్షణ పొందిన పెద్దల పర్యవేక్షణలోనే వాడాలి. ఇంటి విద్యుత్, బ్లేడ్లు, సోల్డరింగ్ పరికరాలు లేదా ఎగిరే పరికరాలను పిల్లల ప్రాజెక్టుగా వాడకూడదు.' },
+    },
+  };
+
+  const lesson = roboticsLessons[id];
+  if (lesson) {
+    return {
+      id, title, titleTe, durationMinutes: 30, contentStatus: 'complete',
+      syllabusSource: 'Supplementary Enrichment', difficulty,
+      printableType: 'lesson', lesson,
+    };
+  }
+
   return {
-    id,
-    title,
-    titleTe,
-    durationMinutes: 25,
-    contentStatus: 'syllabus',
-    syllabusSource: 'Supplementary Enrichment',
-    difficulty,
+    id, title, titleTe, durationMinutes: 25, contentStatus: 'syllabus',
+    syllabusSource: 'Supplementary Enrichment', difficulty,
     printableType: 'diagram',
     summary: {
       en: `Full syllabus module registered under ${difficulty} level. Ask the AI Teacher to walk through safe examples and build mini quizzes right now.`,

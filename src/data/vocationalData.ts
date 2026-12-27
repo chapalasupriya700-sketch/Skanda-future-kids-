@@ -334,7 +334,7 @@ const vocLessonContent: Record<string, NonNullable<Topic['lesson']>> = {
     quiz: 'Which factor matters when choosing fabric?', quizTe: 'బట్ట ఎంచుకునేటప్పుడు ఏ అంశం ముఖ్యం?',
     correct: 'Comfort and intended use', correctTe: 'సౌకర్యం, ఉపయోగం',
     explain: 'Fabric choice should support comfort and purpose.', explainTe: 'బట్ట ఎంపిక సౌకర్యం, ఉపయోగానికి తోడ్పడాలి.',
-    fill: 'A garment design should consider the wearer's ______.', fillTe: 'దుస్తుల డిజైన్ ధరించే వ్యక్తి ______ పరిగణించాలి.', fillAnswer: 'needs',
+    fill: 'A garment design should consider the the person wearing it ______.', fillTe: 'దుస్తుల డిజైన్ ధరించే వ్యక్తి ______ పరిగణించాలి.', fillAnswer: 'needs',
     safety: 'Paper drawing only; no cutting, needles, scissors, irons or machines without trained adult supervision.', safetyTe: 'కాగితపు చిత్రం మాత్రమే; శిక్షణ పొందిన పెద్దల పర్యవేక్షణ లేకుండా కటింగ్, సూది, కత్తెర, ఇస్త్రీ, యంత్రాలు వాడకండి.',
   }),
   'tail-s11': makeTailoringPaperLesson({

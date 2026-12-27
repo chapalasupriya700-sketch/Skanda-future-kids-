@@ -1570,6 +1570,207 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Data Handling",
+      "unitTitleTe": "దత్తాంశ నిర్వహణ",
+      "topic": {
+        "id": "c6-mat-data",
+        "title": "Collecting, Tallying and Reading Data",
+        "titleTe": "దత్తాంశ సేకరణ, ట్యాలీ గుర్తులు మరియు పట్టిక చదవడం",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Collect and organise simple information.",
+              "te": "సరళ సమాచారాన్ని సేకరించి క్రమబద్ధీకరించడం."
+            },
+            {
+              "en": "Read tally marks and frequency tables.",
+              "te": "ట్యాలీ గుర్తులు, పౌనఃపున్య పట్టికలను చదవడం."
+            }
+          ],
+          "introduction": {
+            "en": "Data is information collected to answer a question. We can organise counts in a table and compare categories.",
+            "te": "ఒక ప్రశ్నకు సమాధానం తెలుసుకోవడానికి సేకరించే సమాచారాన్ని దత్తాంశం అంటారు. సంఖ్యలను పట్టికలో అమర్చి వర్గాలను పోల్చవచ్చు."
+          },
+          "visual": {
+            "kind": "svg-place-value",
+            "caption": {
+              "en": "A simple tally and frequency table.",
+              "te": "సరళమైన ట్యాలీ మరియు పౌనఃపున్య పట్టిక."
+            },
+            "labels": [
+              "Category",
+              "Tally",
+              "Frequency",
+              "Total"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Tally marks",
+                "te": "1. ట్యాలీ గుర్తులు"
+              },
+              "body": {
+                "en": "A tally mark records one item. The fifth mark is drawn across the previous four to make counting easier.",
+                "te": "ప్రతి అంశానికి ఒక ట్యాలీ గుర్తు వేస్తారు. ఐదవ గుర్తును ముందు నాలుగు గుర్తులపై అడ్డంగా వేస్తే లెక్కించడం సులభం."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Frequency table",
+                "te": "2. పౌనఃపున్య పట్టిక"
+              },
+              "body": {
+                "en": "A frequency table lists each category and how many times it occurs. The frequency is the count for that category.",
+                "te": "పౌనఃపున్య పట్టికలో ప్రతి వర్గం, అది ఎన్నిసార్లు వచ్చిందో చూపుతారు. ఆ సంఖ్యనే పౌనఃపున్యం అంటారు."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Compare the results",
+                "te": "3. ఫలితాలను పోల్చడం"
+              },
+              "body": {
+                "en": "After counting each category, compare the frequencies to find the most common and least common responses.",
+                "te": "ప్రతి వర్గాన్ని లెక్కించిన తర్వాత పౌనఃపున్యాలను పోల్చి ఎక్కువగా, తక్కువగా వచ్చిన సమాధానాలను గుర్తించండి."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A class can record how many learners prefer different library-book categories and compare the totals.",
+              "te": "తరగతిలో విద్యార్థులు ఇష్టపడే పుస్తకాల రకాలను లెక్కించి మొత్తం సంఖ్యలను పోల్చవచ్చు."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Make a class-preference tally table",
+              "te": "తరగతి అభిరుచుల ట్యాలీ పట్టిక తయారు చేయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Choose three favourite fruits and create a table with one row for each fruit.",
+              "te": "మూడు ఇష్టమైన పండ్లను ఎంచుకుని ప్రతి పండుకు ఒక వరుసతో పట్టిక తయారు చేయండి."
+            },
+            "childParticipation": {
+              "en": "Record sample counts using tally marks and write each frequency.",
+              "te": "ట్యాలీ గుర్తులతో నమూనా లెక్కలు నమోదు చేసి పౌనఃపున్యాన్ని రాయండి."
+            },
+            "whatChildLearns": {
+              "en": "Organising and comparing information.",
+              "te": "సమాచారాన్ని క్రమబద్ధీకరించి పోల్చడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner which category has the highest count and how they know.",
+              "te": "ఏ వర్గానికి ఎక్కువ లెక్క వచ్చిందో, ఎలా తెలుసుకున్నారో అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "How could a school use a survey to decide which books to add to its library?",
+            "te": "లైబ్రరీకి ఏ పుస్తకాలు కొనాలో నిర్ణయించడానికి పాఠశాల సర్వేను ఎలా ఉపయోగించవచ్చు?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6md-f1",
+              "sentence": {
+                "en": "The number of times a category occurs is its ___.",
+                "te": "ఒక వర్గం ఎన్నిసార్లు వచ్చిందో తెలిపేది దాని ___."
+              },
+              "answer": "frequency"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6md-m1",
+              "left": "Data",
+              "right": "Collected information"
+            },
+            {
+              "id": "c6md-m2",
+              "left": "Tally marks",
+              "right": "Counting symbols"
+            },
+            {
+              "id": "c6md-m3",
+              "left": "Frequency",
+              "right": "Number of occurrences"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6md-w1",
+              "type": "short",
+              "question": {
+                "en": "What is a frequency table?",
+                "te": "పౌనఃపున్య పట్టిక అంటే ఏమిటి?"
+              },
+              "sampleAnswer": {
+                "en": "A table that lists categories and the number of times each occurs.",
+                "te": "ప్రతి వర్గం మరియు అది ఎన్నిసార్లు వచ్చిందో చూపే పట్టిక."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6md-q1",
+              "question": {
+                "en": "Which tool helps record counts in groups of five?",
+                "te": "ఐదు చొప్పున లెక్కలను నమోదు చేయడానికి ఏది ఉపయోగపడుతుంది?"
+              },
+              "options": [
+                {
+                  "en": "Tally marks",
+                  "te": "ట్యాలీ గుర్తులు"
+                },
+                {
+                  "en": "Protractor",
+                  "te": "కోణమాపకం"
+                },
+                {
+                  "en": "Thermometer",
+                  "te": "ఉష్ణమాపకం"
+                },
+                {
+                  "en": "Calendar",
+                  "te": "క్యాలెండర్"
+                }
+              ],
+              "correctIndex": 0,
+              "explanation": {
+                "en": "Tally marks group counts in fives.",
+                "te": "ట్యాలీ గుర్తులు ఐదు చొప్పున లెక్కలను సమూహాలుగా చూపుతాయి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Data is collected information.",
+              "te": "దత్తాంశం అంటే సేకరించిన సమాచారం."
+            },
+            {
+              "en": "Tally marks help count in groups of five.",
+              "te": "ట్యాలీ గుర్తులు ఐదు చొప్పున లెక్కించడంలో సహాయపడతాయి."
+            },
+            {
+              "en": "Frequency tells how often a category occurs.",
+              "te": "పౌనఃపున్యం ఒక వర్గం ఎన్నిసార్లు వచ్చిందో చెబుతుంది."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

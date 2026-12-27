@@ -1963,6 +1963,203 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Symmetry",
+      "unitTitleTe": "సౌష్టవం",
+      "topic": {
+        "id": "c6-mat-symmetry",
+        "title": "Line Symmetry in Everyday Shapes",
+        "titleTe": "రోజువారీ ఆకారాలలో రేఖా సౌష్టవం",
+        "durationMinutes": 30,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Recognise a line of symmetry in a plane shape.",
+              "te": "సమతల ఆకారంలో సౌష్టవ రేఖను గుర్తించడం."
+            },
+            {
+              "en": "Identify shapes that match when folded along a line.",
+              "te": "ఒక రేఖ వెంట మడిచినప్పుడు రెండు భాగాలు సరిపడే ఆకారాలను గుర్తించడం."
+            }
+          ],
+          "introduction": {
+            "en": "A line of symmetry divides a shape into two matching halves. If the shape is folded along that line, the two halves fit exactly.",
+            "te": "ఒక ఆకారాన్ని రెండు సరిపోలే భాగాలుగా విభజించే రేఖను సౌష్టవ రేఖ అంటారు. ఆ రేఖ వెంట మడిస్తే రెండు భాగాలు సరిగ్గా సరిపోతాయి."
+          },
+          "visual": {
+            "kind": "image-geometry",
+            "caption": {
+              "en": "Symmetry lines in a square, rectangle and circle.",
+              "te": "చతురస్రం, దీర్ఘచతురస్రం, వృత్తంలో సౌష్టవ రేఖలు."
+            },
+            "labels": [
+              "Square: 4 lines",
+              "Rectangle: 2 lines",
+              "Circle: many lines",
+              "Fold line"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Square symmetry",
+                "te": "1. చతురస్ర సౌష్టవం"
+              },
+              "body": {
+                "en": "A square has four lines of symmetry: two through the midpoints of opposite sides and two along its diagonals.",
+                "te": "చతురస్రానికి నాలుగు సౌష్టవ రేఖలు ఉంటాయి: ఎదురెదురు భుజాల మధ్యబిందువుల గుండా రెండు, కర్ణాల వెంట రెండు."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Other shapes",
+                "te": "2. ఇతర ఆకారాలు"
+              },
+              "body": {
+                "en": "A rectangle has two lines of symmetry through its centre. A circle has many lines of symmetry through its centre.",
+                "te": "దీర్ఘచతురస్రానికి కేంద్రం గుండా రెండు సౌష్టవ రేఖలు ఉంటాయి. వృత్తానికి కేంద్రం గుండా అనేక సౌష్టవ రేఖలు ఉంటాయి."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Test by folding",
+                "te": "3. మడిచి పరీక్షించడం"
+              },
+              "body": {
+                "en": "If both sides of a shape match exactly after folding along a line, that fold is a line of symmetry.",
+                "te": "ఒక రేఖ వెంట మడిచినప్పుడు రెండు వైపులూ సరిగ్గా సరిపోతే ఆ మడత రేఖ సౌష్టవ రేఖ."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A butterfly drawing often shows approximate left-right symmetry around its body.",
+              "te": "సీతాకోకచిలుక చిత్రంలో శరీరం మధ్యగా ఎడమ, కుడి వైపులా సౌష్టవం కనిపిస్తుంది."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Draw and mark symmetry lines",
+              "te": "ఆకారాలు గీసి సౌష్టవ రేఖలు గుర్తించండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Draw a square, rectangle and circle.",
+              "te": "ఒక చతురస్రం, దీర్ఘచతురస్రం, వృత్తం గీయండి."
+            },
+            "childParticipation": {
+              "en": "Draw every line of symmetry you can identify.",
+              "te": "గుర్తించగలిగిన ప్రతి సౌష్టవ రేఖను గీయండి."
+            },
+            "whatChildLearns": {
+              "en": "Recognising symmetry in plane shapes.",
+              "te": "సమతల ఆకారాలలో సౌష్టవాన్ని గుర్తించడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain why each line makes matching halves.",
+              "te": "ప్రతి రేఖ రెండు సరిపోలే భాగాలను ఎలా చేస్తుందో వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Can a circle have more than four lines of symmetry? Explain.",
+            "te": "వృత్తానికి నాలుగు కంటే ఎక్కువ సౌష్టవ రేఖలు ఉండగలవా? వివరించండి."
+          },
+          "fillBlanks": [
+            {
+              "id": "c6ms-f1",
+              "sentence": {
+                "en": "A square has ___ lines of symmetry.",
+                "te": "చతురస్రానికి ___ సౌష్టవ రేఖలు ఉంటాయి."
+              },
+              "answer": "4"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6ms-m1",
+              "left": "Square",
+              "right": "4 symmetry lines"
+            },
+            {
+              "id": "c6ms-m2",
+              "left": "Rectangle",
+              "right": "2 symmetry lines"
+            },
+            {
+              "id": "c6ms-m3",
+              "left": "Circle",
+              "right": "Many symmetry lines"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6ms-w1",
+              "type": "short",
+              "question": {
+                "en": "How can folding help us test symmetry?",
+                "te": "మడవడం ద్వారా సౌష్టవాన్ని ఎలా పరీక్షించవచ్చు?"
+              },
+              "sampleAnswer": {
+                "en": "If both halves overlap exactly after folding, the fold is a line of symmetry.",
+                "te": "మడిచినప్పుడు రెండు భాగాలు సరిగ్గా ఒకదానిపై మరొకటి పడితే ఆ మడత రేఖ సౌష్టవ రేఖ."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6ms-q1",
+              "question": {
+                "en": "How many lines of symmetry does a square have?",
+                "te": "చతురస్రానికి ఎన్ని సౌష్టవ రేఖలు ఉంటాయి?"
+              },
+              "options": [
+                {
+                  "en": "1",
+                  "te": "1"
+                },
+                {
+                  "en": "2",
+                  "te": "2"
+                },
+                {
+                  "en": "3",
+                  "te": "3"
+                },
+                {
+                  "en": "4",
+                  "te": "4"
+                }
+              ],
+              "correctIndex": 3,
+              "explanation": {
+                "en": "A square has four lines of symmetry.",
+                "te": "చతురస్రానికి నాలుగు సౌష్టవ రేఖలు ఉంటాయి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "A symmetry line divides a shape into matching halves.",
+              "te": "సౌష్టవ రేఖ ఆకారాన్ని సరిపోలే రెండు భాగాలుగా విభజిస్తుంది."
+            },
+            {
+              "en": "A square has four symmetry lines; a rectangle has two.",
+              "te": "చతురస్రానికి నాలుగు, దీర్ఘచతురస్రానికి రెండు సౌష్టవ రేఖలు ఉంటాయి."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

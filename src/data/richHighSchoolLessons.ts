@@ -664,6 +664,515 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Playing with Numbers",
+      "unitTitleTe": "సంఖ్యలతో ఆటలు",
+      "topic": {
+        "id": "c6-mat-playing-numbers",
+        "title": "Factors, Multiples and Divisibility",
+        "titleTe": "కారణాంకాలు, గుణిజాలు మరియు భాగహార నియమాలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Identify factors and multiples of whole numbers.",
+              "te": "పూర్ణ సంఖ్యల కారణాంకాలు, గుణిజాలను గుర్తించడం."
+            },
+            {
+              "en": "Use simple divisibility tests for 2, 5 and 10.",
+              "te": "2, 5, 10లతో భాగించగలమో సరళ నియమాలతో తెలుసుకోవడం."
+            }
+          ],
+          "introduction": {
+            "en": "A factor divides a number exactly, with no remainder. A multiple is the result of multiplying a number by 1, 2, 3 and so on. These ideas help us organise numbers.",
+            "te": "ఒక సంఖ్యను శేషం లేకుండా భాగించే సంఖ్య దాని కారణాంకం. ఒక సంఖ్యను 1, 2, 3 ఇలా గుణిస్తే వచ్చే ఫలితాలు దాని గుణిజాలు. ఇవి సంఖ్యలను క్రమబద్ధంగా అర్థం చేసుకోవడానికి సహాయపడతాయి."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Factor pairs of 12 and the first multiples of 4.",
+              "te": "12 యొక్క కారణాంక జంటలు, 4 యొక్క మొదటి గుణిజాలు."
+            },
+            "labels": [
+              "1 × 12",
+              "2 × 6",
+              "3 × 4",
+              "4",
+              "8",
+              "12",
+              "16",
+              "20"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Factors",
+                "te": "1. కారణాంకాలు"
+              },
+              "body": {
+                "en": "The factors of 12 are 1, 2, 3, 4, 6 and 12 because each divides 12 exactly. Factors come in pairs: 1 × 12, 2 × 6 and 3 × 4.",
+                "te": "12ను శేషం లేకుండా భాగించే 1, 2, 3, 4, 6, 12 దాని కారణాంకాలు. ఇవి జంటలుగా ఉంటాయి: 1 × 12, 2 × 6, 3 × 4."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Multiples",
+                "te": "2. గుణిజాలు"
+              },
+              "body": {
+                "en": "Multiples of 4 are 4, 8, 12, 16, 20 and so on. Multiply 4 by whole numbers 1, 2, 3, 4, 5 to get them.",
+                "te": "4 యొక్క గుణిజాలు 4, 8, 12, 16, 20 ఇలా ఉంటాయి. 4ను 1, 2, 3, 4, 5తో గుణిస్తే ఇవి వస్తాయి."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Divisibility clues",
+                "te": "3. భాగహార సూచనలు"
+              },
+              "body": {
+                "en": "A number ending in 0, 2, 4, 6 or 8 is divisible by 2. A number ending in 0 or 5 is divisible by 5. A number ending in 0 is divisible by 10.",
+                "te": "చివరి అంకె 0, 2, 4, 6, 8 అయితే ఆ సంఖ్య 2తో భాగించబడుతుంది. చివరి అంకె 0 లేదా 5 అయితే 5తో భాగించబడుతుంది. చివరి అంకె 0 అయితే 10తో భాగించబడుతుంది."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "12 crayons can be arranged equally into 2, 3, 4 or 6 groups because these are factors of 12.",
+              "te": "12 క్రేయాన్లను 2, 3, 4 లేదా 6 సమాన సమూహాలుగా అమర్చవచ్చు; ఇవి 12 కారణాంకాలు."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Make factor pairs",
+              "te": "కారణాంక జంటలు తయారు చేయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Choose 18 and list pairs of numbers whose product is 18.",
+              "te": "18ను ఎంచుకుని, గుణిస్తే 18 వచ్చే సంఖ్యల జంటలను రాయండి."
+            },
+            "childParticipation": {
+              "en": "Find all factor pairs of 18 and write the first five multiples of 3.",
+              "te": "18 యొక్క అన్ని కారణాంక జంటలు, 3 యొక్క మొదటి ఐదు గుణిజాలు రాయండి."
+            },
+            "whatChildLearns": {
+              "en": "How factors and multiples are related.",
+              "te": "కారణాంకాలు, గుణిజాల మధ్య సంబంధం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to check each factor pair by multiplication.",
+              "te": "ప్రతి కారణాంక జంటను గుణించి సరైనదో లేదో తనిఖీ చేయమని చెప్పండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Can a number have more multiples than factors? Explain with an example.",
+            "te": "ఒక సంఖ్యకు కారణాంకాల కంటే ఎక్కువ గుణిజాలు ఉండగలవా? ఉదాహరణతో వివరించండి."
+          },
+          "fillBlanks": [
+            {
+              "id": "c6pn-f1",
+              "sentence": {
+                "en": "The factors of 10 include 1, 2, 5 and ___.",
+                "te": "10 యొక్క కారణాంకాలలో 1, 2, 5 మరియు ___ ఉంటాయి."
+              },
+              "answer": "10"
+            },
+            {
+              "id": "c6pn-f2",
+              "sentence": {
+                "en": "The first three positive multiples of 3 are 3, 6 and ___.",
+                "te": "3 యొక్క మొదటి మూడు ధన గుణిజాలు 3, 6 మరియు ___."
+              },
+              "answer": "9"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6pn-m1",
+              "left": "Factor of 12",
+              "right": "3"
+            },
+            {
+              "id": "c6pn-m2",
+              "left": "Multiple of 5",
+              "right": "20"
+            },
+            {
+              "id": "c6pn-m3",
+              "left": "Divisible by 10",
+              "right": "Ends in 0"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6pn-w1",
+              "type": "short",
+              "question": {
+                "en": "Write all factors of 15.",
+                "te": "15 యొక్క అన్ని కారణాంకాలు రాయండి."
+              },
+              "sampleAnswer": {
+                "en": "1, 3, 5 and 15.",
+                "te": "1, 3, 5, 15."
+              }
+            },
+            {
+              "id": "c6pn-w2",
+              "type": "short",
+              "question": {
+                "en": "Write the first five multiples of 6.",
+                "te": "6 యొక్క మొదటి ఐదు గుణిజాలు రాయండి."
+              },
+              "sampleAnswer": {
+                "en": "6, 12, 18, 24 and 30.",
+                "te": "6, 12, 18, 24, 30."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6pn-q1",
+              "question": {
+                "en": "Which is a factor of 18?",
+                "te": "18 యొక్క కారణాంకం ఏది?"
+              },
+              "options": [
+                {
+                  "en": "5",
+                  "te": "5"
+                },
+                {
+                  "en": "7",
+                  "te": "7"
+                },
+                {
+                  "en": "6",
+                  "te": "6"
+                },
+                {
+                  "en": "8",
+                  "te": "8"
+                }
+              ],
+              "correctIndex": 2,
+              "explanation": {
+                "en": "18 ÷ 6 = 3 with no remainder.",
+                "te": "18 ÷ 6 = 3; శేషం లేదు."
+              }
+            },
+            {
+              "id": "c6pn-q2",
+              "question": {
+                "en": "Which number is divisible by 10?",
+                "te": "10తో భాగించబడే సంఖ్య ఏది?"
+              },
+              "options": [
+                {
+                  "en": "25",
+                  "te": "25"
+                },
+                {
+                  "en": "42",
+                  "te": "42"
+                },
+                {
+                  "en": "57",
+                  "te": "57"
+                },
+                {
+                  "en": "80",
+                  "te": "80"
+                }
+              ],
+              "correctIndex": 3,
+              "explanation": {
+                "en": "Numbers ending in zero are divisible by 10.",
+                "te": "చివర సున్నా ఉన్న సంఖ్యలు 10తో భాగించబడతాయి."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "A factor divides a number exactly.",
+              "te": "కారణాంకం ఒక సంఖ్యను శేషం లేకుండా భాగిస్తుంది."
+            },
+            {
+              "en": "Multiples are found by multiplying a number by 1, 2, 3, ...",
+              "te": "ఒక సంఖ్యను 1, 2, 3, ...తో గుణిస్తే గుణిజాలు వస్తాయి."
+            },
+            {
+              "en": "Numbers ending in 0 are divisible by 10.",
+              "te": "చివర 0 ఉన్న సంఖ్యలు 10తో భాగించబడతాయి."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Basic Geometrical Ideas",
+      "unitTitleTe": "ప్రాథమిక రేఖాగణిత భావనలు",
+      "topic": {
+        "id": "c6-mat-basic-geometry",
+        "title": "Points, Lines, Line Segments, Rays and Curves",
+        "titleTe": "బిందువులు, రేఖలు, రేఖాఖండాలు, కిరణాలు మరియు వక్రరేఖలు",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Beginner",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Distinguish a point, line, line segment and ray.",
+              "te": "బిందువు, రేఖ, రేఖాఖండం, కిరణం మధ్య తేడాను గుర్తించడం."
+            },
+            {
+              "en": "Recognise simple open and closed curves in everyday shapes.",
+              "te": "రోజువారీ ఆకారాల్లో తెరిచి ఉన్న, మూసి ఉన్న వక్రరేఖలను గుర్తించడం."
+            }
+          ],
+          "introduction": {
+            "en": "Geometry describes shapes, positions and space. A point marks an exact position. Lines and curves help us describe paths and boundaries.",
+            "te": "ఆకారాలు, స్థానాలు, స్థలాన్ని వివరించే గణిత శాఖ రేఖాగణితం. బిందువు ఒక ఖచ్చితమైన స్థానాన్ని సూచిస్తుంది. రేఖలు, వక్రరేఖలు మార్గాలు మరియు సరిహద్దులను వివరించడంలో సహాయపడతాయి."
+          },
+          "visual": {
+            "kind": "image-geometry",
+            "caption": {
+              "en": "A labelled point, straight line, line segment, ray, and open and closed curves.",
+              "te": "పేర్లతో చూపిన బిందువు, సరళరేఖ, రేఖాఖండం, కిరణం, తెరిచి ఉన్న మరియు మూసి ఉన్న వక్రరేఖలు."
+            },
+            "labels": [
+              "Point A",
+              "Line AB",
+              "Segment AB",
+              "Ray AB",
+              "Open curve",
+              "Closed curve"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Point and line",
+                "te": "1. బిందువు మరియు రేఖ"
+              },
+              "body": {
+                "en": "A point shows an exact location and is named with a capital letter, such as A. A straight line extends endlessly in both directions.",
+                "te": "బిందువు ఖచ్చితమైన స్థానాన్ని చూపుతుంది; దానికి A వంటి పెద్ద అక్షరంతో పేరు పెడతారు. సరళరేఖ రెండు దిశల్లో అంతులేకుండా సాగుతుంది."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Segment and ray",
+                "te": "2. రేఖాఖండం మరియు కిరణం"
+              },
+              "body": {
+                "en": "A line segment has two endpoints and a fixed length. A ray has one endpoint and continues endlessly in one direction.",
+                "te": "రేఖాఖండానికి రెండు చివరి బిందువులు ఉండి నిర్దిష్ట పొడవు ఉంటుంది. కిరణానికి ఒక ప్రారంభ బిందువు ఉండి ఒక దిశలో అంతులేకుండా సాగుతుంది."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Curves and boundaries",
+                "te": "3. వక్రరేఖలు మరియు సరిహద్దులు"
+              },
+              "body": {
+                "en": "A curve may be straight or bent. An open curve has separate ends; a closed curve joins back to its starting point and forms a boundary.",
+                "te": "వక్రరేఖ నిటారుగా లేదా వంగి ఉండవచ్చు. తెరిచి ఉన్న వక్రరేఖ చివరలు కలవవు; మూసి ఉన్న వక్రరేఖ ప్రారంభ బిందువుతో కలసి సరిహద్దును ఏర్పరుస్తుంది."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A ruler edge is a useful model of a straight line segment; a torch beam is a simple model of a ray.",
+              "te": "స్కేలు అంచు రేఖాఖండానికి ఉదాహరణ; టార్చ్ కాంతి ఒక కిరణానికి సరళమైన ఉదాహరణ."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Draw and label geometry",
+              "te": "రేఖాగణిత ఆకారాలు గీసి పేర్లు పెట్టండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Show a dot, a ruler edge and a curved path, then name each shape.",
+              "te": "ఒక చుక్క, స్కేలు అంచు, వంగిన మార్గాన్ని చూపించి వాటి పేర్లు చెప్పండి."
+            },
+            "childParticipation": {
+              "en": "Draw one point, one line segment, one ray and one closed curve. Label them.",
+              "te": "ఒక బిందువు, ఒక రేఖాఖండం, ఒక కిరణం, ఒక మూసి ఉన్న వక్రరేఖ గీసి పేర్లు పెట్టండి."
+            },
+            "whatChildLearns": {
+              "en": "Basic geometric objects and their properties.",
+              "te": "ప్రాథమిక రేఖాగణిత ఆకారాలు, వాటి లక్షణాలు."
+            },
+            "parentGuidance": {
+              "en": "Check that the segment has two endpoints and the ray has one.",
+              "te": "రేఖాఖండానికి రెండు చివరలు, కిరణానికి ఒక ప్రారంభ బిందువు ఉన్నాయో చూడండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Why is a line segment more suitable than a line when measuring the length of a notebook edge?",
+            "te": "నోట్‌బుక్ అంచు పొడవు కొలవడానికి అంతులేని రేఖ కంటే రేఖాఖండం ఎందుకు సరైనది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6bg-f1",
+              "sentence": {
+                "en": "A line segment has ___ endpoints.",
+                "te": "రేఖాఖండానికి ___ చివరి బిందువులు ఉంటాయి."
+              },
+              "answer": "two"
+            },
+            {
+              "id": "c6bg-f2",
+              "sentence": {
+                "en": "A ray has ___ endpoint.",
+                "te": "కిరణానికి ___ ప్రారంభ బిందువు ఉంటుంది."
+              },
+              "answer": "one"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6bg-m1",
+              "left": "Point",
+              "right": "Exact position"
+            },
+            {
+              "id": "c6bg-m2",
+              "left": "Line segment",
+              "right": "Two endpoints"
+            },
+            {
+              "id": "c6bg-m3",
+              "left": "Ray",
+              "right": "One endpoint"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6bg-w1",
+              "type": "short",
+              "question": {
+                "en": "What is the difference between a line and a line segment?",
+                "te": "రేఖకు, రేఖాఖండానికి తేడా ఏమిటి?"
+              },
+              "sampleAnswer": {
+                "en": "A line extends endlessly in both directions; a segment has two endpoints and a fixed length.",
+                "te": "రేఖ రెండు దిశల్లో అంతులేకుండా సాగుతుంది; రేఖాఖండానికి రెండు చివరలు, నిర్దిష్ట పొడవు ఉంటాయి."
+              }
+            },
+            {
+              "id": "c6bg-w2",
+              "type": "short",
+              "question": {
+                "en": "Give one example of a closed curve.",
+                "te": "మూసి ఉన్న వక్రరేఖకు ఒక ఉదాహరణ ఇవ్వండి."
+              },
+              "sampleAnswer": {
+                "en": "A circle or the outline of a rectangle.",
+                "te": "వృత్తం లేదా దీర్ఘచతురస్రం యొక్క సరిహద్దు."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6bg-q1",
+              "question": {
+                "en": "Which object has two endpoints?",
+                "te": "రెండు చివరి బిందువులు ఉండేది ఏది?"
+              },
+              "options": [
+                {
+                  "en": "Line",
+                  "te": "రేఖ"
+                },
+                {
+                  "en": "Ray",
+                  "te": "కిరణం"
+                },
+                {
+                  "en": "Line segment",
+                  "te": "రేఖాఖండం"
+                },
+                {
+                  "en": "Point",
+                  "te": "బిందువు"
+                }
+              ],
+              "correctIndex": 2,
+              "explanation": {
+                "en": "A line segment has two endpoints.",
+                "te": "రేఖాఖండానికి రెండు చివరి బిందువులు ఉంటాయి."
+              }
+            },
+            {
+              "id": "c6bg-q2",
+              "question": {
+                "en": "Which curve forms a boundary?",
+                "te": "సరిహద్దును ఏర్పరచేది ఏ వక్రరేఖ?"
+              },
+              "options": [
+                {
+                  "en": "Open curve",
+                  "te": "తెరిచి ఉన్న వక్రరేఖ"
+                },
+                {
+                  "en": "Closed curve",
+                  "te": "మూసి ఉన్న వక్రరేఖ"
+                },
+                {
+                  "en": "Broken line only",
+                  "te": "విరిగిన రేఖ మాత్రమే"
+                },
+                {
+                  "en": "Single point",
+                  "te": "ఒక బిందువు"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "A closed curve joins back to its starting point.",
+                "te": "మూసి ఉన్న వక్రరేఖ ప్రారంభ బిందువుతో తిరిగి కలుస్తుంది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "A point marks a position.",
+              "te": "బిందువు ఒక స్థానాన్ని సూచిస్తుంది."
+            },
+            {
+              "en": "A line extends endlessly in both directions; a segment has two endpoints.",
+              "te": "రేఖ రెండు దిశల్లో అంతులేకుండా సాగుతుంది; రేఖాఖండానికి రెండు చివరలు ఉంటాయి."
+            },
+            {
+              "en": "A ray has one endpoint and extends in one direction.",
+              "te": "కిరణానికి ఒక ప్రారంభ బిందువు ఉండి ఒక దిశలో సాగుతుంది."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

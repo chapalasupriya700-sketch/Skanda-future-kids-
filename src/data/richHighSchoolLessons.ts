@@ -1771,6 +1771,198 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
           ]
         }
       }
+    },
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Ratio and Proportion",
+      "unitTitleTe": "నిష్పత్తి మరియు అనుపాతం",
+      "topic": {
+        "id": "c6-mat-ratio",
+        "title": "Understanding Ratios",
+        "titleTe": "నిష్పత్తులను అర్థం చేసుకోవడం",
+        "durationMinutes": 30,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Compare two quantities of the same kind using a ratio.",
+              "te": "ఒకే రకమైన రెండు పరిమాణాలను నిష్పత్తితో పోల్చడం."
+            },
+            {
+              "en": "Write and simplify simple ratios.",
+              "te": "సరళ నిష్పత్తులను రాసి సరళీకరించడం."
+            }
+          ],
+          "introduction": {
+            "en": "A ratio compares two quantities by division. The order matters: red counters to blue counters is not the same as blue to red.",
+            "te": "భాగహారం ద్వారా రెండు పరిమాణాలను పోల్చడాన్ని నిష్పత్తి అంటారు. క్రమం ముఖ్యం: ఎరుపు గుళికలు : నీలం గుళికలు అనేది నీలం : ఎరుపు కంటే వేరు."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Two groups of counters shown as a ratio.",
+              "te": "రెండు గుళికల సమూహాలను నిష్పత్తిగా చూపడం."
+            },
+            "labels": [
+              "Red counters",
+              "Blue counters",
+              "2:3",
+              "Equivalent ratio 4:6"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Writing a ratio",
+                "te": "1. నిష్పత్తి రాయడం"
+              },
+              "body": {
+                "en": "If there are 2 red counters and 3 blue counters, the ratio of red to blue is 2:3.",
+                "te": "2 ఎరుపు గుళికలు, 3 నీలం గుళికలు ఉంటే ఎరుపు : నీలం నిష్పత్తి 2:3."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Simplifying a ratio",
+                "te": "2. నిష్పత్తి సరళీకరణ"
+              },
+              "body": {
+                "en": "Divide both terms by the same common factor. The ratio 4:6 becomes 2:3 when both terms are divided by 2.",
+                "te": "రెండు పదాలను ఒకే సాధారణ గుణకంతో భాగించాలి. 4:6లో రెండింటినీ 2తో భాగిస్తే 2:3 వస్తుంది."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Equivalent ratios",
+                "te": "3. సమాన నిష్పత్తులు"
+              },
+              "body": {
+                "en": "Multiplying or dividing both terms by the same non-zero number gives an equivalent ratio, such as 2:3 and 4:6.",
+                "te": "రెండు పదాలను ఒకే శూన్యం కాని సంఖ్యతో గుణించినా లేదా భాగించినా సమాన నిష్పత్తి వస్తుంది. ఉదా: 2:3, 4:6."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A picture recipe may show 2 cups of one ingredient for every 3 cups of another; the ratio is 2:3.",
+              "te": "ఒక వంటకం చిత్రంలో ఒక పదార్థానికి 2 కప్పులు, మరొకదానికి 3 కప్పులు ఉంటే నిష్పత్తి 2:3."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Draw and compare two groups of counters",
+              "te": "రెండు గుళికల సమూహాలను గీసి పోల్చండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil"
+            ],
+            "howToIntroduce": {
+              "en": "Draw two red counters and three blue counters.",
+              "te": "రెండు ఎరుపు గుళికలు, మూడు నీలం గుళికలు గీయండి."
+            },
+            "childParticipation": {
+              "en": "Write the ratio in both orders and explain the difference.",
+              "te": "రెండు క్రమాల్లో నిష్పత్తి రాసి తేడాను వివరించండి."
+            },
+            "whatChildLearns": {
+              "en": "Ratios compare quantities in a stated order.",
+              "te": "నిర్దిష్ట క్రమంలో పరిమాణాలను నిష్పత్తులు పోలుస్తాయి."
+            },
+            "parentGuidance": {
+              "en": "Use drawings rather than physical objects if needed.",
+              "te": "అవసరమైతే నిజమైన వస్తువుల బదులు చిత్రాలు ఉపయోగించండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Why must we state which quantity comes first in a ratio?",
+            "te": "నిష్పత్తిలో ఏ పరిమాణం ముందుగా వస్తుందో ఎందుకు చెప్పాలి?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6mr-f1",
+              "sentence": {
+                "en": "The simplified form of 4:6 is ___.",
+                "te": "4:6 యొక్క సరళ రూపం ___."
+              },
+              "answer": "2:3"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6mr-m1",
+              "left": "2:3",
+              "right": "Two to three"
+            },
+            {
+              "id": "c6mr-m2",
+              "left": "4:6",
+              "right": "Equivalent to 2:3"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6mr-w1",
+              "type": "short",
+              "question": {
+                "en": "Why does the order matter in a ratio?",
+                "te": "నిష్పత్తిలో క్రమం ఎందుకు ముఖ్యం?"
+              },
+              "sampleAnswer": {
+                "en": "Because 2:5 and 5:2 compare the quantities in different orders.",
+                "te": "2:5, 5:2 వేర్వేరు క్రమాల్లో పరిమాణాలను పోలుస్తాయి."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6mr-q1",
+              "question": {
+                "en": "What is the simplified form of 4:6?",
+                "te": "4:6 యొక్క సరళ రూపం ఏది?"
+              },
+              "options": [
+                {
+                  "en": "1:3",
+                  "te": "1:3"
+                },
+                {
+                  "en": "2:3",
+                  "te": "2:3"
+                },
+                {
+                  "en": "3:2",
+                  "te": "3:2"
+                },
+                {
+                  "en": "4:3",
+                  "te": "4:3"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "Divide both terms by 2 to get 2:3.",
+                "te": "రెండు పదాలనూ 2తో భాగిస్తే 2:3 వస్తుంది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "A ratio compares quantities in a stated order.",
+              "te": "నిష్పత్తి పరిమాణాలను నిర్దిష్ట క్రమంలో పోలుస్తుంది."
+            },
+            {
+              "en": "Divide both terms by the same common factor to simplify.",
+              "te": "సరళీకరణకు రెండు పదాలనూ ఒకే సాధారణ గుణకంతో భాగించాలి."
+            }
+          ]
+        }
+      }
     }
   ],
   c8: [

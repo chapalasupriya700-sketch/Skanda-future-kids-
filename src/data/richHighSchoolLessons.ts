@@ -421,7 +421,7 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
         "titleTe": "పూర్ణ సంఖ్యలు, తరువాతి సంఖ్య, ముందు సంఖ్య మరియు సంఖ్యా నమూనాలు",
         "durationMinutes": 35,
         "contentStatus": "complete",
-        "syllabusSource": "TS SCERT Class 6 Mathematics — Whole Numbers chapter-aligned lesson",
+        "syllabusSource": "Core Curriculum",
         "difficulty": "Intermediate",
         "printableType": "lesson",
         "lesson": {

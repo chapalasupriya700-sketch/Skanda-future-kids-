@@ -1,18 +1,93 @@
 import type { AcademyLevel, SubjectOrCourse, Topic } from './types.ts';
 
+const montLessonSpecs: Record<string, { intro: { en: string; te: string }; steps: Array<{ heading: { en: string; te: string }; body: { en: string; te: string } }>; example: { en: string; te: string }; activity: { en: string; te: string }; learn: { en: string; te: string }; prompt: { en: string; te: string }; answer: { en: string; te: string }; quiz: { en: string; te: string }; options: Array<{ en: string; te: string }>; correct: number }> = {
+  'ml-t2': {
+    intro: { en: 'Picture-word matching connects a clear image with its spoken and written name. Begin with familiar objects and say the word slowly before inviting the learner to find the matching card.', te: 'బొమ్మ-పదం జతపరచడం స్పష్టమైన చిత్రాన్ని దాని పలికే, రాసే పేరుతో కలుపుతుంది. పరిచయమైన వస్తువులతో ప్రారంభించి, సరైన కార్డు వెతకముందు పదాన్ని నెమ్మదిగా పలకండి.' },
+    steps: [{ heading: { en: '1. Observe the picture', te: '1. బొమ్మను గమనించండి' }, body: { en: 'Choose one clear picture card. Name the object and invite the child to look at its important features.', te: 'ఒక స్పష్టమైన బొమ్మ కార్డు ఎంచుకోండి. వస్తువు పేరు చెప్పి దాని ముఖ్య లక్షణాలను గమనించమని పిల్లలను ఆహ్వానించండి.' } }, { heading: { en: '2. Hear and say the word', te: '2. పదం వినండి, పలకండి' }, body: { en: 'Say the word clearly, listen to its beginning sound and repeat it together without rushing.', te: 'పదాన్ని స్పష్టంగా పలికి, మొదటి ధ్వనిని వినండి; తొందరపడకుండా కలిసి మళ్లీ పలకండి.' } }, { heading: { en: '3. Match the label', te: '3. పద కార్డును జతపరచండి' }, body: { en: 'Offer two or three word labels. Let the learner choose the matching label and explain the clue used.', te: 'రెండు లేదా మూడు పద కార్డులు ఇవ్వండి. సరైన కార్డును ఎంచుకుని ఏ సూచన ఆధారంగా ఎంచుకున్నారో చెప్పనివ్వండి.' } }],
+    example: { en: 'Match a picture of a mango with the printed word “mango”.', te: 'మామిడి పండు బొమ్మను “మామిడి” అనే పదంతో జతపరచండి.' },
+    activity: { en: 'Prepare three familiar picture cards and three matching word cards. Match them on a table.', te: 'మూడు పరిచయమైన బొమ్మ కార్డులు, వాటికి సరిపోయే మూడు పద కార్డులు సిద్ధం చేసి బల్లపై జతపరచండి.' },
+    learn: { en: 'The learner practises vocabulary, visual discrimination and early reading.', te: 'పిల్లలు పదజాలం, దృశ్య భేద గుర్తింపు, ప్రారంభ పఠనాన్ని అభ్యసిస్తారు.' },
+    prompt: { en: 'What sound do you hear at the beginning of the word?', te: 'ఆ పదం ప్రారంభంలో ఏ ధ్వని వినిపిస్తోంది?' },
+    answer: { en: 'The first sound is the opening sound heard when the word is spoken.', te: 'పదాన్ని పలికినప్పుడు మొదట వినిపించే ధ్వనినే మొదటి ధ్వని అంటారు.' },
+    quiz: { en: 'What should be matched to a picture card?', te: 'బొమ్మ కార్డుకు దేనిని జతపరచాలి?' },
+    options: [{ en: 'Its correct word label', te: 'దానికి సరైన పద కార్డు' }, { en: 'An unrelated number', te: 'సంబంధం లేని సంఖ్య' }, { en: 'A random colour', te: 'యాదృచ్ఛిక రంగు' }, { en: 'An empty card', te: 'ఖాళీ కార్డు' }], correct: 0,
+  },
+  'mm-t2': {
+    intro: { en: 'Sorting and pattern work help children notice attributes such as colour, shape, size and quantity. Begin with a small number of objects and invite the learner to explain the rule.', te: 'వర్గీకరణ, నమూనా అభ్యాసం ద్వారా రంగు, ఆకారం, పరిమాణం, సంఖ్య వంటి లక్షణాలను పిల్లలు గమనిస్తారు. కొద్దిపాటి వస్తువులతో ప్రారంభించి వర్గీకరణ నియమాన్ని వివరించమని అడగండి.' },
+    steps: [{ heading: { en: '1. Sort by one attribute', te: '1. ఒక లక్షణం ఆధారంగా వర్గీకరించండి' }, body: { en: 'Group picture cards by colour or shape first. Keep the rule simple and consistent.', te: 'ముందుగా బొమ్మ కార్డులను రంగు లేదా ఆకారం ఆధారంగా వర్గీకరించండి. నియమం సరళంగా, స్థిరంగా ఉండాలి.' } }, { heading: { en: '2. Continue a pattern', te: '2. నమూనాను కొనసాగించండి' }, body: { en: 'Show a repeating sequence such as circle, square, circle, square. Ask what comes next and why.', te: 'వృత్తం, చతురస్రం, వృత్తం, చతురస్రం వంటి పునరావృత క్రమాన్ని చూపండి. తర్వాత ఏది వస్తుందో, ఎందుకో అడగండి.' } }, { heading: { en: '3. Introduce addition stories', te: '3. కూడిక కథలను పరిచయం చేయండి' }, body: { en: 'Use drawings or counters to show joining two small groups. Count all items to find the total; do not rush to memorise symbols.', te: 'రెండు చిన్న సమూహాలను కలపడానికి చిత్రాలు లేదా కౌంటర్లు వాడండి. మొత్తం తెలుసుకోవడానికి అన్నింటినీ లెక్కించండి; గుర్తులను కంఠస్థం చేయడానికి తొందరపడకండి.' } }],
+    example: { en: 'Two red circles and one blue circle make three circles altogether.', te: 'రెండు ఎరుపు వృత్తాలు, ఒక నీలం వృత్తం కలిపితే మొత్తం మూడు వృత్తాలు.' },
+    activity: { en: 'Sort paper shapes, continue a two-shape pattern and draw a picture showing 2 objects plus 1 object.', te: 'కాగితపు ఆకారాలను వర్గీకరించి, రెండు ఆకారాల నమూనాను కొనసాగించి, 2 వస్తువులు + 1 వస్తువు చూపే చిత్రం గీయండి.' },
+    learn: { en: 'The learner practises classification, pattern prediction and the meaning of addition as joining.', te: 'వర్గీకరణ, నమూనా అంచనా, కూడిక అంటే కలపడం అనే భావన అభ్యసిస్తారు.' },
+    prompt: { en: 'How did you decide which shape comes next in the pattern?', te: 'నమూనాలో తర్వాత ఏ ఆకారం రావాలో ఎలా నిర్ణయించారు?' },
+    answer: { en: 'Look for the repeating order and continue the same rule.', te: 'పునరావృతమయ్యే క్రమాన్ని గమనించి అదే నియమాన్ని కొనసాగించాలి.' },
+    quiz: { en: 'What does addition mean in a simple picture story?', te: 'సరళమైన చిత్ర కథలో కూడిక అంటే ఏమిటి?' },
+    options: [{ en: 'Joining groups', te: 'సమూహాలను కలపడం' }, { en: 'Hiding objects', te: 'వస్తువులను దాచడం' }, { en: 'Changing colours', te: 'రంగులు మార్చడం' }, { en: 'Removing labels', te: 'పేర్లు తొలగించడం' }], correct: 0,
+  },
+  'ms-t2': {
+    intro: { en: 'Montessori sensorial activities invite careful observation of size, order and sound. Use safe, lightweight classroom materials and let the child compare one quality at a time.', te: 'మాంటెస్సోరి ఇంద్రియ కార్యకలాపాలు పరిమాణం, క్రమం, ధ్వనిని జాగ్రత్తగా గమనించడానికి సహాయపడతాయి. సురక్షితమైన తేలికపాటి తరగతి గది వస్తువులు వాడి, ఒక్కో లక్షణాన్ని పోల్చనివ్వండి.' },
+    steps: [{ heading: { en: '1. Grade by size', te: '1. పరిమాణం ప్రకారం క్రమపరచండి' }, body: { en: 'Arrange picture blocks from largest to smallest. Notice how each step changes gradually.', te: 'బొమ్మ బ్లాక్‌లను పెద్దది నుంచి చిన్నదిగా అమర్చండి. ప్రతి దశలో పరిమాణం ఎలా క్రమంగా మారుతుందో గమనించండి.' } }, { heading: { en: '2. Listen carefully', te: '2. జాగ్రత్తగా వినండి' }, body: { en: 'Use teacher-approved sound cards or recordings at a comfortable volume. Compare whether sounds are the same or different.', te: 'ఉపాధ్యాయుడు ఆమోదించిన ధ్వని కార్డులు లేదా రికార్డింగులను తగిన శబ్ద స్థాయిలో వినండి. ధ్వనులు ఒకేలా ఉన్నాయా, వేరుగా ఉన్నాయా పోల్చండి.' } }, { heading: { en: '3. Describe the order', te: '3. క్రమాన్ని వివరించండి' }, body: { en: 'Use words such as large, larger, largest, soft and loud. Encourage the child to explain the comparison.', te: 'పెద్ద, ఇంకా పెద్ద, అతి పెద్ద, మృదువైన, గట్టిగా వంటి పదాలు వాడండి. పోలికను వివరించమని ప్రోత్సహించండి.' } }],
+    example: { en: 'Arrange three drawn cubes from small to medium to large.', te: 'చిన్నది, మధ్యస్థం, పెద్దది అనే క్రమంలో మూడు గీసిన ఘనాలను అమర్చండి.' },
+    activity: { en: 'Use printed size cards and sound-symbol cards; match pairs and arrange the size cards in order.', te: 'ముద్రించిన పరిమాణ కార్డులు, ధ్వని-చిహ్న కార్డులు వాడి జతపరచి, పరిమాణ కార్డులను క్రమంలో అమర్చండి.' },
+    learn: { en: 'The learner develops visual discrimination, sequencing and careful listening.', te: 'దృశ్య భేద గుర్తింపు, క్రమపరచడం, శ్రద్ధగా వినడం అభివృద్ధి చెందుతాయి.' },
+    prompt: { en: 'Which feature helped you put the objects in order?', te: 'వస్తువులను క్రమంలో పెట్టడానికి ఏ లక్షణం సహాయపడింది?' },
+    answer: { en: 'The size or the selected sound feature provided the clue.', te: 'పరిమాణం లేదా ఎంచుకున్న ధ్వని లక్షణం సూచన ఇచ్చింది.' },
+    quiz: { en: 'What does grading mean in a size activity?', te: 'పరిమాణ కార్యకలాపంలో క్రమపరచడం అంటే ఏమిటి?' },
+    options: [{ en: 'Arranging from one size to another in order', te: 'పరిమాణాలను ఒక క్రమంలో అమర్చడం' }, { en: 'Mixing all cards randomly', te: 'కార్డులను యాదృచ్ఛికంగా కలపడం' }, { en: 'Covering the pictures', te: 'బొమ్మలను కప్పడం' }, { en: 'Counting sounds as colours', te: 'ధ్వనులను రంగులుగా లెక్కించడం' }], correct: 0,
+  },
+  'mp-t2': {
+    intro: { en: 'Practical-life activities build independence through simple, orderly routines. Folding and sorting are introduced slowly with light, clean materials and a clear workspace.', te: 'ప్రాక్టికల్ లైఫ్ కార్యకలాపాలు సరళమైన, క్రమబద్ధమైన అలవాట్ల ద్వారా స్వతంత్రతను పెంచుతాయి. తేలికపాటి శుభ్రమైన వస్తువులు, స్పష్టమైన పని ప్రదేశంతో మడత, సర్దడం నేర్పాలి.' },
+    steps: [{ heading: { en: '1. Prepare the space', te: '1. ప్రదేశాన్ని సిద్ధం చేయండి' }, body: { en: 'Choose a clean, low table and a small clean cloth. Demonstrate slowly without rushing.', te: 'శుభ్రమైన తక్కువ ఎత్తు బల్ల, చిన్న శుభ్రమైన గుడ్డ ఎంచుకోండి. తొందరపడకుండా నెమ్మదిగా చూపండి.' } }, { heading: { en: '2. Fold in sequence', te: '2. క్రమంగా మడవండి' }, body: { en: 'Smooth the cloth, bring one side to the middle, then the other side, and fold once more if appropriate. Adapt the steps to the cloth size.', te: 'గుడ్డను సరిచేసి, ఒక వైపును మధ్యకు, తర్వాత మరో వైపును మడవండి; అవసరమైతే మరోసారి మడవండి. గుడ్డ పరిమాణానికి అనుగుణంగా దశలు మార్చండి.' } }, { heading: { en: '3. Sort and return', te: '3. వర్గీకరించి తిరిగి ఉంచండి' }, body: { en: 'Place folded items in a labelled basket. Keep clean items separate from used laundry and wash hands after handling soiled cloth.', te: 'మడిచిన వస్తువులను పేరున్న బుట్టలో ఉంచండి. శుభ్రమైన వస్తువులను వాడిన బట్టల నుంచి వేరుగా ఉంచి, మురికి బట్టలు తాకిన తర్వాత చేతులు కడగాలి.' } }],
+    example: { en: 'Fold a clean napkin and place it in the correct labelled basket.', te: 'శుభ్రమైన న్యాప్‌కిన్‌ను మడిచి సరైన పేరు ఉన్న బుట్టలో ఉంచండి.' },
+    activity: { en: 'Practise folding a clean paper square first, then sort printed clothing pictures into labelled groups.', te: 'ముందుగా శుభ్రమైన కాగితపు చతురస్రాన్ని మడిచి, తర్వాత దుస్తుల చిత్రాలను పేరున్న సమూహాలుగా వర్గీకరించండి.' },
+    learn: { en: 'The learner practises sequence, coordination, order and responsibility for shared materials.', te: 'క్రమం, సమన్వయం, శుభ్రత, సామూహిక వస్తువుల బాధ్యత అభ్యసిస్తారు.' },
+    prompt: { en: 'Why should clean and used clothes be stored separately?', te: 'శుభ్రమైన, వాడిన బట్టలను వేరుగా ఎందుకు ఉంచాలి?' },
+    answer: { en: 'Separating them helps keep clean items hygienic.', te: 'వేరుగా ఉంచడం వల్ల శుభ్రమైన వస్తువులు పరిశుభ్రంగా ఉంటాయి.' },
+    quiz: { en: 'What should be used for a folding activity?', te: 'మడత కార్యకలాపానికి ఏది వాడాలి?' },
+    options: [{ en: 'A clean, light cloth or paper', te: 'శుభ్రమైన తేలికపాటి గుడ్డ లేదా కాగితం' }, { en: 'A sharp tool', te: 'పదునైన పరికరం' }, { en: 'A hot iron', te: 'వేడి ఇస్త్రీ' }, { en: 'A chemical cleaner', te: 'రసాయన శుభ్రపరిచే ద్రావకం' }], correct: 0,
+  },
+  'mc-t2': {
+    intro: { en: 'Culture and nature cards help children connect animals, birds, places and community roles with the world around them. Use accurate pictures and respectful language.', te: 'సంస్కృతి, ప్రకృతి కార్డులు జంతువులు, పక్షులు, ప్రదేశాలు, సమాజంలోని పాత్రలను పరిసర ప్రపంచంతో అనుసంధానిస్తాయి. సరైన చిత్రాలు, గౌరవప్రదమైన భాష వాడండి.' },
+    steps: [{ heading: { en: '1. Animals and birds', te: '1. జంతువులు, పక్షులు' }, body: { en: 'Match each animal or bird to its name and broad habitat. Explain that living things need food, water and suitable shelter.', te: 'ప్రతి జంతువు లేదా పక్షిని దాని పేరుతో, సాధారణ నివాస ప్రాంతంతో జతపరచండి. జీవులకు ఆహారం, నీరు, తగిన ఆశ్రయం అవసరమని వివరించండి.' } }, { heading: { en: '2. Continents and places', te: '2. ఖండాలు, ప్రదేశాలు' }, body: { en: 'Introduce the seven continent names using a child-friendly map. Explain that a continent contains many countries and communities.', te: 'పిల్లలకు అనుకూలమైన మ్యాప్‌తో ఏడు ఖండాల పేర్లు పరిచయం చేయండి. ఒక ఖండంలో అనేక దేశాలు, సమాజాలు ఉంటాయని వివరించండి.' } }, { heading: { en: '3. Community helpers', te: '3. సమాజ సహాయకులు' }, body: { en: 'Discuss how teachers, health workers, farmers, sanitation workers and many others contribute. Respect every job and avoid stereotypes about who can do it.', te: 'ఉపాధ్యాయులు, ఆరోగ్య సిబ్బంది, రైతులు, పారిశుద్ధ్య కార్మికులు తదితరులు ఎలా సేవలందిస్తారో చర్చించండి. ప్రతి పనిని గౌరవించండి; ఎవరు చేయగలరనే మూస అభిప్రాయాలు వద్దు.' } }],
+    example: { en: 'A veterinarian helps care for animals; a farmer grows food.', te: 'పశువైద్యుడు జంతువుల సంరక్షణలో సహాయపడతారు; రైతు ఆహారం పండిస్తారు.' },
+    activity: { en: 'Sort picture cards into animals, birds, continents and community helpers, then name one contribution from each group.', te: 'బొమ్మ కార్డులను జంతువులు, పక్షులు, ఖండాలు, సమాజ సహాయకులుగా వర్గీకరించి ప్రతి సమూహం నుంచి ఒక ఉపయోగం చెప్పండి.' },
+    learn: { en: 'The learner builds vocabulary, world awareness and respect for living things and people.', te: 'పదజాలం, ప్రపంచ అవగాహన, జీవులు మరియు వ్యక్తుల పట్ల గౌరవం పెరుగుతాయి.' },
+    prompt: { en: 'How do different community helpers make daily life better?', te: 'వేర్వేరు సమాజ సహాయకులు రోజువారీ జీవితాన్ని ఎలా మెరుగుపరుస్తారు?' },
+    answer: { en: 'They provide useful services such as education, health, food and clean surroundings.', te: 'వారు విద్య, ఆరోగ్యం, ఆహారం, పరిశుభ్రమైన పరిసరాలు వంటి సేవలు అందిస్తారు.' },
+    quiz: { en: 'How many continents are commonly taught in the seven-continent model?', te: 'ఏడు ఖండాల నమూనాలో సాధారణంగా ఎన్ని ఖండాలు బోధిస్తారు?' },
+    options: [{ en: 'Seven', te: 'ఏడు' }, { en: 'Three', te: 'మూడు' }, { en: 'Five', te: 'ఐదు' }, { en: 'Ten', te: 'పది' }], correct: 0,
+  },
+};
+
 function montPending(id: string, title: string, titleTe: string, difficulty: 'Beginner' | 'Intermediate' = 'Beginner'): Topic {
+  const spec = montLessonSpecs[id];
+  if (!spec) {
+    return {
+      id, title, titleTe, durationMinutes: 15, contentStatus: 'syllabus',
+      syllabusSource: 'Core Curriculum', difficulty, printableType: 'montessori_card',
+      summary: {
+        en: 'Topic is listed in the Montessori roadmap; a reviewed full activity lesson is still to be authored.',
+        te: 'ఈ అంశం మాంటెస్సోరి ప్రణాళికలో ఉంది; సమీక్షించిన పూర్తి కార్యాచరణ పాఠం ఇంకా తయారు చేయాలి.',
+      },
+    };
+  }
   return {
-    id,
-    title,
-    titleTe,
-    durationMinutes: 15,
-    contentStatus: 'syllabus',
-    syllabusSource: 'Core Curriculum',
-    difficulty,
-    printableType: 'montessori_card',
-    summary: {
-      en: 'Montessori activity card scheduled in the full syllabus. Ask the AI Teacher for a step-by-step parent presentation guide in Telugu and English.',
-      te: 'మాంటెస్సోరి యాక్టివిటీ కార్డ్ సిలబస్‌లో చేర్చబడింది. తల్లిదండ్రుల కోసం మార్గదర్శనం కోసం AI టీచర్‌ను అడగండి.',
+    id, title, titleTe, durationMinutes: 15, contentStatus: 'complete',
+    syllabusSource: 'Core Curriculum', difficulty, printableType: 'montessori_card',
+    summary: { en: 'Bilingual Montessori activity with a guided sequence, examples and review.', te: 'మార్గదర్శక దశలు, ఉదాహరణలు, పునశ్చరణతో కూడిన ద్విభాషా మాంటెస్సోరి కార్యాచరణ.' },
+    lesson: {
+      objectives: [{ en: 'Practise observation, language and independent thinking.', te: 'పరిశీలన, భాష, స్వతంత్ర ఆలోచనను అభ్యసించడం.' }],
+      introduction: spec.intro,
+      visual: { kind: 'image-montessori', caption: { en: 'Observe, match, sort and explain using simple learning cards.', te: 'సరళమైన అభ్యాస కార్డులతో గమనించండి, జతపరచండి, వర్గీకరించండి, వివరించండి.' }, labels: ['Observe', 'Match', 'Sort', 'Explain'] },
+      steps: spec.steps,
+      realLifeExamples: [spec.example],
+      activity: { title: { en: 'Guided Montessori card activity', te: 'మార్గదర్శక మాంటెస్సోరి కార్డు కార్యాచరణ' }, adultSupervisionRequired: true, supervisionLabel: 'Parent or teacher guidance', materials: ['Printed picture cards', 'Paper', 'Pencil'], howToIntroduce: { en: 'Present a small set of cards slowly and demonstrate one example.', te: 'కొన్ని కార్డులను నెమ్మదిగా చూపించి ఒక ఉదాహరణ చేయండి.' }, childParticipation: spec.activity, whatChildLearns: spec.learn, parentGuidance: { en: 'Follow the child’s pace, invite explanation and stop when the learner becomes tired.', te: 'పిల్లల వేగానికి అనుగుణంగా సాగి, వివరించమని ప్రోత్సహించి, అలసినప్పుడు ఆపండి.' } },
+      thinkPrompt: spec.prompt,
+      fillBlanks: [{ id: id + '-f1', sentence: { en: 'Learning begins with careful ______.', te: 'శ్రద్ధగా ______ చేయడంతో అభ్యాసం మొదలవుతుంది.' }, answer: 'observation' }],
+      matchPairs: [{ id: id + '-m1', left: 'Observe', right: 'Look carefully' }, { id: id + '-m2', left: 'Sort', right: 'Group by a rule' }],
+      writtenQuestions: [{ id: id + '-w1', type: 'short', question: spec.prompt, sampleAnswer: spec.answer }],
+      quiz: [{ id: id + '-q1', question: spec.quiz, options: spec.options, correctIndex: spec.correct, explanation: spec.answer }],
+      revisionNotes: [spec.learn, spec.answer],
+      safetyNote: { en: 'Use clean, age-appropriate cards and materials. Small objects must be kept away from very young children; supervise all activities.', te: 'శుభ్రమైన, వయస్సుకు తగిన కార్డులు, వస్తువులనే వాడండి. చిన్న వస్తువులను చిన్న పిల్లలకు దూరంగా ఉంచి అన్ని కార్యక్రమాలను పర్యవేక్షించండి.' },
     },
   };
 }

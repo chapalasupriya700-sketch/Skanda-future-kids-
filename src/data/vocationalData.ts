@@ -1,5 +1,51 @@
 import type { AcademyLevel, SubjectOrCourse, Topic } from './types.ts';
 
+
+const makeFoodLesson = (p: {
+  id: string; title: string; titleTe: string; intro: string; introTe: string;
+  point1: string; point1Te: string; point2: string; point2Te: string;
+  point3: string; point3Te: string; example: string; exampleTe: string;
+  question: string; questionTe: string; answer: string; answerTe: string;
+  quiz: string; quizTe: string; correct: string; correctTe: string;
+  explanation: string; explanationTe: string; fill: string; fillTe: string;
+  fillAnswer: string; safety: string; safetyTe: string;
+}): NonNullable<Topic['lesson']> => ({
+  objectives: [
+    { en: p.title, te: p.titleTe },
+    { en: 'Explain one safe, practical way to apply this knowledge.', te: 'ఈ జ్ఞానాన్ని సురక్షితంగా ఉపయోగించే ఒక మార్గాన్ని వివరించడం.' },
+  ],
+  introduction: { en: p.intro, te: p.introTe },
+  visual: { kind: 'image-nutrition', caption: { en: p.title, te: p.titleTe }, labels: ['Identify', 'Understand', 'Choose safely'] },
+  steps: [
+    { heading: { en: '1. Key idea', te: '1. ముఖ్య భావన' }, body: { en: p.point1, te: p.point1Te } },
+    { heading: { en: '2. Everyday use', te: '2. రోజువారీ ఉపయోగం' }, body: { en: p.point2, te: p.point2Te } },
+    { heading: { en: '3. Safe choices', te: '3. సురక్షిత ఎంపికలు' }, body: { en: p.point3, te: p.point3Te } },
+  ],
+  realLifeExamples: [{ en: p.example, te: p.exampleTe }],
+  activity: {
+    title: { en: 'Picture sorting and explanation', te: 'చిత్రాల వర్గీకరణ మరియు వివరణ' },
+    adultSupervisionRequired: false, supervisionLabel: 'Picture-only activity',
+    materials: ['Printed picture cards', 'Paper', 'Pencil'],
+    howToIntroduce: { en: 'Prepare labelled pictures related to this lesson.', te: 'ఈ పాఠానికి సంబంధించిన పేర్లు ఉన్న చిత్రాలను సిద్ధం చేయండి.' },
+    childParticipation: { en: 'Sort the pictures, explain one key fact and discuss a safe choice. Do not handle food, appliances or sharp tools.', te: 'చిత్రాలను వర్గీకరించి ఒక ముఖ్య విషయాన్ని వివరించి సురక్షిత ఎంపిక గురించి చర్చించండి. ఆహారం, పరికరాలు లేదా పదునైన పనిముట్లను తాకకండి.' },
+    whatChildLearns: { en: 'Classification, vocabulary and safe decision-making.', te: 'వర్గీకరణ, పదజాలం, సురక్షిత నిర్ణయం తీసుకోవడం.' },
+    parentGuidance: { en: 'Use pictures only; an adult is responsible for all real food preparation.', te: 'చిత్రాలనే వాడండి; నిజమైన ఆహార తయారీ అంతా పెద్దల బాధ్యత.' },
+  },
+  thinkPrompt: { en: p.question, te: p.questionTe },
+  fillBlanks: [{ id: p.id + '-f1', sentence: { en: p.fill, te: p.fillTe }, answer: p.fillAnswer }],
+  matchPairs: [
+    { id: p.id + '-m1', left: 'Learn', right: 'Identify the concept' },
+    { id: p.id + '-m2', left: 'Apply', right: 'Choose a safe example' },
+  ],
+  writtenQuestions: [{ id: p.id + '-w1', type: 'short', question: { en: p.question, te: p.questionTe }, sampleAnswer: { en: p.answer, te: p.answerTe } }],
+  quiz: [{ id: p.id + '-q1', question: { en: p.quiz, te: p.quizTe }, options: [
+    { en: p.correct, te: p.correctTe }, { en: 'An unsafe or unrelated choice', te: 'అసురక్షిత లేదా సంబంధం లేని ఎంపిక' },
+    { en: 'Skipping all checks', te: 'తనిఖీలన్నీ వదిలేయడం' }, { en: 'Guessing without information', te: 'సమాచారం లేకుండా ఊహించడం' },
+  ], correctIndex: 0, explanation: { en: p.explanation, te: p.explanationTe } }],
+  revisionNotes: [{ en: p.title + ' — ' + p.example, te: p.titleTe + ' — ' + p.exampleTe }],
+  safetyNote: { en: p.safety, te: p.safetyTe },
+});
+
 const vocLessonContent: Record<string, NonNullable<Topic['lesson']>> = {
   'tail-s2': {
     objectives: [{ en: 'Recognise common tailoring terms used in a garment pattern.', te: 'దుస్తుల ప్యాటర్న్‌లో వాడే సాధారణ టైలరింగ్ పదాలను గుర్తించడం.' }, { en: 'Distinguish stitching line, cutting line, seam, hem and grainline.', te: 'కుట్టు గీత, కటింగ్ గీత, సీమ్, హేమ్, గ్రెయిన్‌లైన్ మధ్య తేడా తెలుసుకోవడం.' }],
@@ -135,6 +181,84 @@ const vocLessonContent: Record<string, NonNullable<Topic['lesson']>> = {
     revisionNotes: [{ en: 'Learn kitchen tools by their purpose; knives, heat and powered appliances are adult-only.', te: 'వంటగది పరికరాలను ఉపయోగం ద్వారా నేర్చుకోండి; కత్తులు, వేడి, విద్యుత్ పరికరాలు పెద్దలకే.' }],
     safetyNote: { en: 'This is a picture-identification lesson. Children must not handle knives, peelers, hot appliances, glassware or electrical kitchen tools.', te: 'ఇది చిత్రాల ద్వారా గుర్తించే పాఠం. పిల్లలు కత్తులు, పీలర్లు, వేడి పరికరాలు, గాజు పాత్రలు లేదా విద్యుత్ వంట పరికరాలను తాకకూడదు.' },
   },
+
+  'ck-s3': makeFoodLesson({
+    id: 'ck-s3', title: 'Identify ingredients and spices', titleTe: 'ఆహార పదార్థాలు, సుగంధ ద్రవ్యాలను గుర్తించండి',
+    intro: 'Recipes combine ingredients for nutrition, flavour and texture. Check labels for allergens, expiry dates and storage instructions.',
+    introTe: 'రెసిపీల్లో పోషకాలు, రుచి, ఆకృతి కోసం పదార్థాలను కలుపుతారు. అలర్జీలు, గడువు తేదీ, నిల్వ సూచనల కోసం లేబుళ్లు చూడాలి.',
+    point1: 'Grains provide energy; pulses provide plant protein; vegetables and fruits add fibre and micronutrients.',
+    point1Te: 'ధాన్యాలు శక్తిని, పప్పులు వృక్ష ప్రోటీన్‌ను, కూరగాయలు మరియు పండ్లు పీచు, సూక్ష్మ పోషకాలను అందిస్తాయి.',
+    point2: 'Coriander, cumin, turmeric and pepper add aroma and flavour; they do not replace a varied diet.',
+    point2Te: 'కొత్తిమీర, జీలకర్ర, పసుపు, మిరియాలు వాసన, రుచిని ఇస్తాయి; ఇవి వైవిధ్యమైన ఆహారానికి ప్రత్యామ్నాయం కావు.',
+    point3: 'Read ingredient labels and respect allergies. Use clean, correctly stored ingredients and safe water.',
+    point3Te: 'పదార్థాల లేబుళ్లు చదివి అలర్జీలను గౌరవించాలి. శుభ్రమైన, సరిగ్గా నిల్వ చేసిన పదార్థాలు, సురక్షిత నీరు వాడాలి.',
+    example: 'A vegetable rice recipe can combine rice, vegetables, pulses and a small amount of seasoning.',
+    exampleTe: 'కూరగాయల అన్నంలో బియ్యం, కూరగాయలు, పప్పులు, కొద్దిగా మసాలా కలపవచ్చు.',
+    question: 'Why should ingredient labels be checked before cooking for guests?', questionTe: 'అతిథుల కోసం వంటకు ముందు పదార్థాల లేబుళ్లు ఎందుకు చూడాలి?',
+    answer: 'To identify allergens, expiry dates and storage directions.', answerTe: 'అలర్జీలు, గడువు తేదీలు, నిల్వ సూచనలు తెలుసుకోవడానికి.',
+    quiz: 'Which group includes lentils?', quizTe: 'కందిపప్పు ఏ సమూహానికి చెందుతుంది?',
+    correct: 'Pulses', correctTe: 'పప్పులు', explanation: 'Lentils are pulses and provide plant protein and fibre.', explanationTe: 'కందిపప్పు పప్పు ధాన్యం; ఇది వృక్ష ప్రోటీన్, పీచును అందిస్తుంది.',
+    fill: 'Lentils belong to the ______ group.', fillTe: 'కందిపప్పు ______ సమూహానికి చెందుతుంది.', fillAnswer: 'pulses',
+    safety: 'Picture-based learning only. Children must not taste unknown foods or handle knives, heat or appliances.', safetyTe: 'చిత్రాల ద్వారా మాత్రమే నేర్చుకోండి. పిల్లలు తెలియని ఆహారాన్ని రుచి చూడకూడదు; కత్తులు, వేడి లేదా పరికరాలను తాకకూడదు.',
+  }),
+  'ck-s4': makeFoodLesson({
+    id: 'ck-s4', title: 'Food groups and balanced meals', titleTe: 'ఆహార సమూహాలు, సమతుల భోజనం',
+    intro: 'No single food provides every nutrient. A varied meal may include grains, vegetables, fruits, pulses or other protein foods, and suitable dairy or alternatives.',
+    introTe: 'అన్ని పోషకాలు ఒక్క ఆహారంలో ఉండవు. వైవిధ్యమైన భోజనంలో ధాన్యాలు, కూరగాయలు, పండ్లు, పప్పులు లేదా ఇతర ప్రోటీన్ ఆహారాలు, తగిన పాల పదార్థాలు ఉండవచ్చు.',
+    point1: 'Grains such as rice, wheat and millets are important energy sources; whole grains can provide fibre.',
+    point1Te: 'బియ్యం, గోధుమలు, చిరుధాన్యాలు శక్తి వనరులు; సంపూర్ణ ధాన్యాలు పీచును కూడా అందిస్తాయి.',
+    point2: 'Vegetables and fruits provide vitamins, minerals and fibre. Pulses, beans, eggs and other suitable foods provide protein.',
+    point2Te: 'కూరగాయలు, పండ్లు విటమిన్లు, ఖనిజాలు, పీచును అందిస్తాయి. పప్పులు, బీన్స్, గుడ్లు వంటి ఆహారాలు ప్రోటీన్‌ను అందిస్తాయి.',
+    point3: 'Food needs differ by person. Respect allergies, culture, health needs and local food availability.',
+    point3Te: 'ప్రతి వ్యక్తి ఆహార అవసరాలు వేరు. అలర్జీలు, సంస్కృతి, ఆరోగ్య అవసరాలు, స్థానిక ఆహార లభ్యతను గౌరవించాలి.',
+    example: 'A meal might include rice, dal, a vegetable curry, fruit and safe drinking water.',
+    exampleTe: 'ఒక భోజనంలో అన్నం, పప్పు, కూర, పండు, సురక్షిత తాగునీరు ఉండవచ్చు.',
+    question: 'Why is variety useful in meals?', questionTe: 'భోజనంలో వైవిధ్యం ఎందుకు ఉపయోగకరం?',
+    answer: 'Different food groups provide different nutrients.', answerTe: 'వేర్వేరు ఆహార సమూహాలు వేర్వేరు పోషకాలను అందిస్తాయి.',
+    quiz: 'Which group commonly provides dietary fibre?', quizTe: 'ఆహార పీచును సాధారణంగా ఏ సమూహం అందిస్తుంది?',
+    correct: 'Vegetables and fruits', correctTe: 'కూరగాయలు, పండ్లు', explanation: 'Many vegetables and fruits provide fibre, vitamins and minerals.', explanationTe: 'చాలా కూరగాయలు, పండ్లు పీచు, విటమిన్లు, ఖనిజాలను అందిస్తాయి.',
+    fill: 'Pulses are a source of plant ______.', fillTe: 'పప్పులు వృక్ష ______ వనరు.', fillAnswer: 'protein',
+    safety: 'This is general education, not a personalised diet plan. Respect allergies and medical guidance.', safetyTe: 'ఇది సాధారణ విద్య మాత్రమే; వ్యక్తిగత ఆహార ప్రణాళిక కాదు. అలర్జీలు, వైద్య సూచనలను గౌరవించాలి.',
+  }),
+  'ck-s5': makeFoodLesson({
+    id: 'ck-s5', title: 'Nutrition and the roles of nutrients', titleTe: 'పోషకాహారం, పోషకాల పనులు',
+    intro: 'Nutrients support energy, growth, repair and normal body functions. Foods contain different combinations, so variety matters.',
+    introTe: 'పోషకాలు శక్తి, పెరుగుదల, మరమ్మతు, సాధారణ శరీర విధులకు తోడ్పడతాయి. ఆహారాల్లో పోషకాల కలయికలు వేర్వేరుగా ఉంటాయి కాబట్టి వైవిధ్యం ముఖ్యం.',
+    point1: 'Carbohydrates and fats provide energy. Protein supplies building blocks for growth and tissue repair.',
+    point1Te: 'కార్బోహైడ్రేట్లు, కొవ్వులు శక్తిని ఇస్తాయి. ప్రోటీన్ పెరుగుదల, కణజాల మరమ్మతుకు అవసరమైన నిర్మాణ పదార్థాలను అందిస్తుంది.',
+    point2: 'Vitamins and minerals support many body processes; different vegetables, fruits, pulses and grains contribute different micronutrients.',
+    point2Te: 'విటమిన్లు, ఖనిజాలు శరీరంలోని అనేక ప్రక్రియలకు సహాయపడతాయి; కూరగాయలు, పండ్లు, పప్పులు, ధాన్యాలు వేర్వేరు సూక్ష్మ పోషకాలను అందిస్తాయి.',
+    point3: 'Water helps transport substances and regulate body temperature. Drink safe water regularly.',
+    point3Te: 'పదార్థాల రవాణా, శరీర ఉష్ణోగ్రత నియంత్రణకు నీరు సహాయపడుతుంది. సురక్షిత నీటిని క్రమం తప్పకుండా తాగాలి.',
+    example: 'A meal with grains, pulses, vegetables and fruit can provide a range of nutrients.',
+    exampleTe: 'ధాన్యాలు, పప్పులు, కూరగాయలు, పండ్లు ఉన్న భోజనం వివిధ పోషకాలను అందించగలదు.',
+    question: 'Name two functions of water in the body.', questionTe: 'శరీరంలో నీటి రెండు పనులు చెప్పండి.',
+    answer: 'Water helps transport substances and regulate body temperature.', answerTe: 'నీరు పదార్థాల రవాణాకు, శరీర ఉష్ణోగ్రత నియంత్రణకు సహాయపడుతుంది.',
+    quiz: 'Which nutrient is important for growth and tissue repair?', quizTe: 'పెరుగుదల, కణజాల మరమ్మతుకు ముఖ్యమైన పోషకం ఏది?',
+    correct: 'Protein', correctTe: 'ప్రోటీన్', explanation: 'Protein provides amino acids used to build and repair body tissues.', explanationTe: 'శరీర కణజాలాల నిర్మాణం, మరమ్మతుకు అవసరమైన అమినో ఆమ్లాలను ప్రోటీన్ అందిస్తుంది.',
+    fill: 'The nutrient that helps build and repair tissues is ______.', fillTe: 'కణజాలాల నిర్మాణం, మరమ్మతుకు సహాయపడే పోషకం ______.', fillAnswer: 'protein',
+    safety: 'This is general education, not a supplement or personalised nutrition recommendation.', safetyTe: 'ఇది సాధారణ విద్య మాత్రమే; సప్లిమెంట్ లేదా వ్యక్తిగత పోషకాహార సూచన కాదు.',
+  }),
+  'ck-s7': makeFoodLesson({
+    id: 'ck-s7', title: 'Identify fruits and vegetables safely', titleTe: 'పండ్లు, కూరగాయలను సురక్షితంగా గుర్తించడం',
+    intro: 'Fruits and vegetables vary by colour, shape and season. They provide fibre, vitamins and minerals; safe handling prevents contamination.',
+    introTe: 'పండ్లు, కూరగాయలు రంగు, ఆకారం, కాలాన్ని బట్టి మారుతాయి. ఇవి పీచు, విటమిన్లు, ఖనిజాలను అందిస్తాయి; సురక్షిత నిర్వహణ కలుషితాన్ని నివారిస్తుంది.',
+    point1: 'Spinach and amaranth are leafy vegetables; carrot and beetroot are roots; mango, banana and guava are fruits.',
+    point1Te: 'పాలకూర, తోటకూర ఆకుకూరలు; క్యారెట్, బీట్‌రూట్ వేరు కూరలు; మామిడి, అరటి, జామ పండ్లు.',
+    point2: 'Wash produce with safe running water and keep unwashed items separate from ready-to-eat foods.',
+    point2Te: 'పండ్లు, కూరగాయలను సురక్షిత ప్రవహించే నీటితో కడిగి, కడగని వాటిని వెంటనే తినే ఆహారం నుంచి వేరుగా ఉంచాలి.',
+    point3: 'Remove spoiled items and keep cut produce chilled according to food-safety guidance.',
+    point3Te: 'పాడైన వాటిని తొలగించి, ఆహార భద్రత సూచనల ప్రకారం కోసిన పండ్లు, కూరగాయలను చల్లగా ఉంచాలి.',
+    example: 'A market basket may include leafy greens, a root vegetable and seasonal fruit.',
+    exampleTe: 'మార్కెట్ బుట్టలో ఆకుకూరలు, ఒక వేరు కూర, కాలానుగుణ పండ్లు ఉండవచ్చు.',
+    question: 'Give one way to prevent contamination when preparing vegetables.', questionTe: 'కూరగాయలు సిద్ధం చేసేటప్పుడు కలుషితం కాకుండా ఉండేందుకు ఒక మార్గం చెప్పండి.',
+    answer: 'Wash with safe water and use clean utensils and surfaces.', answerTe: 'సురక్షిత నీటితో కడిగి శుభ్రమైన పాత్రలు, ఉపరితలాలు వాడాలి.',
+    quiz: 'Which is a root vegetable?', quizTe: 'వేరు కూర ఏది?',
+    correct: 'Carrot', correctTe: 'క్యారెట్', explanation: 'Carrot is an edible root.', explanationTe: 'క్యారెట్ తినదగిన వేరు కూర.',
+    fill: 'Wash produce with ______ water.', fillTe: 'పండ్లు, కూరగాయలను ______ నీటితో కడగాలి.', fillAnswer: 'safe',
+    safety: 'Children use pictures only. Adults handle washing, cutting, refrigeration and food preparation.', safetyTe: 'పిల్లలు చిత్రాలనే వాడాలి. కడగడం, కోయడం, ఫ్రిజ్‌లో ఉంచడం, ఆహార తయారీ అన్నీ పెద్దలే చేయాలి.',
+  }),
+
 
 };
 

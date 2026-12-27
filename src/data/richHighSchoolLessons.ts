@@ -155,7 +155,262 @@ export const RICH_HS_LESSONS: Record<string, { subjectId: string; unitTitle: str
         },
       },
     },
-  ],
+  ],,
+    {
+      "subjectId": "c6-mat",
+      "unitTitle": "Knowing Our Numbers & Integers",
+      "unitTitleTe": "సంఖ్యల పరిచయం మరియు పూర్ణ సంఖ్యలు",
+      "topic": {
+        "id": "c6-mat-numberline",
+        "title": "Place Value, Comparing Numbers & Number Line",
+        "titleTe": "స్థాన విలువ, సంఖ్యల పోలిక మరియు సంఖ్యారేఖ",
+        "durationMinutes": 35,
+        "contentStatus": "complete",
+        "syllabusSource": "Core Curriculum",
+        "difficulty": "Intermediate",
+        "printableType": "lesson",
+        "lesson": {
+          "objectives": [
+            {
+              "en": "Read and write whole numbers using place value.",
+              "te": "స్థాన విలువ ఆధారంగా పూర్ణ సంఖ్యలను చదవడం, రాయడం."
+            },
+            {
+              "en": "Compare whole numbers and locate positive and negative integers on a number line.",
+              "te": "పూర్ణ సంఖ్యలను పోల్చి, ధన మరియు ఋణ పూర్ణ సంఖ్యలను సంఖ్యారేఖపై గుర్తించడం."
+            }
+          ],
+          "introduction": {
+            "en": "Place value tells us what each digit means. In 4,582, the digits represent 4,000, 500, 80 and 2. A number line helps compare numbers and understand integers.",
+            "te": "ప్రతి అంకె విలువ అది ఉన్న స్థానంపై ఆధారపడి ఉంటుంది. 4,582లో అంకెల విలువలు 4,000, 500, 80, 2. సంఖ్యారేఖ సంఖ్యలను పోల్చడానికి, పూర్ణ సంఖ్యలను అర్థం చేసుకోవడానికి సహాయపడుతుంది."
+          },
+          "visual": {
+            "kind": "image-math",
+            "caption": {
+              "en": "Place-value chart and number line with negative numbers, zero and positive numbers.",
+              "te": "స్థాన విలువ పట్టిక, ఋణ సంఖ్యలు, సున్నా, ధన సంఖ్యల సంఖ్యారేఖ."
+            },
+            "labels": [
+              "Thousands",
+              "Hundreds",
+              "Tens",
+              "Ones",
+              "Negative",
+              "Zero",
+              "Positive"
+            ]
+          },
+          "steps": [
+            {
+              "heading": {
+                "en": "1. Place value",
+                "te": "1. స్థాన విలువ"
+              },
+              "body": {
+                "en": "In 4,582: 4 means 4,000; 5 means 500; 8 means 80; 2 means 2. Expanded form is 4,000 + 500 + 80 + 2.",
+                "te": "4,582లో 4 విలువ 4,000; 5 విలువ 500; 8 విలువ 80; 2 విలువ 2. విస్తరించిన రూపం 4,000 + 500 + 80 + 2."
+              }
+            },
+            {
+              "heading": {
+                "en": "2. Compare whole numbers",
+                "te": "2. పూర్ణ సంఖ్యలను పోల్చడం"
+              },
+              "body": {
+                "en": "Compare digit counts first. If they match, compare from the leftmost place. 3,406 is greater than 3,289 because 4 hundreds is greater than 2 hundreds.",
+                "te": "ముందుగా అంకెల సంఖ్యను చూడండి. సమానమైతే ఎడమవైపు నుంచి పోల్చండి. 3,406 అనేది 3,289 కంటే పెద్దది; 4 వందలు, 2 వందల కంటే ఎక్కువ."
+              }
+            },
+            {
+              "heading": {
+                "en": "3. Integers on a number line",
+                "te": "3. సంఖ్యారేఖపై పూర్ణ సంఖ్యలు"
+              },
+              "body": {
+                "en": "Zero is the reference point. Positive integers are to the right; negative integers are to the left. Numbers increase from left to right.",
+                "te": "సున్నా ఆధార బిందువు. ధన పూర్ణ సంఖ్యలు కుడివైపు, ఋణ పూర్ణ సంఖ్యలు ఎడమవైపు ఉంటాయి. ఎడమ నుంచి కుడికి సంఖ్యల విలువ పెరుగుతుంది."
+              }
+            }
+          ],
+          "realLifeExamples": [
+            {
+              "en": "A temperature of −2°C is lower than 3°C because −2 lies to the left of 3.",
+              "te": "−2°C అనేది 3°C కంటే తక్కువ; సంఖ్యారేఖపై −2, 3కు ఎడమవైపు ఉంటుంది."
+            }
+          ],
+          "activity": {
+            "title": {
+              "en": "Build a paper number line",
+              "te": "కాగితంపై సంఖ్యారేఖ తయారు చేయండి"
+            },
+            "adultSupervisionRequired": false,
+            "supervisionLabel": "Notebook activity",
+            "materials": [
+              "Notebook",
+              "Pencil",
+              "Ruler"
+            ],
+            "howToIntroduce": {
+              "en": "Draw a line and mark equal steps from −5 to +5, with zero in the centre.",
+              "te": "ఒక గీత గీసి మధ్యలో సున్నా ఉంచి −5 నుంచి +5 వరకు సమాన దూరాల్లో గుర్తులు పెట్టండి."
+            },
+            "childParticipation": {
+              "en": "Place −3, 0, +2 and +5. Circle the greatest and underline the least.",
+              "te": "−3, 0, +2, +5లను గుర్తించి పెద్ద సంఖ్యకు వృత్తం, చిన్న సంఖ్యకు గీత వేయండి."
+            },
+            "whatChildLearns": {
+              "en": "Ordering integers and reading a number line.",
+              "te": "పూర్ణ సంఖ్యల క్రమం, సంఖ్యారేఖ చదవడం."
+            },
+            "parentGuidance": {
+              "en": "Ask the learner to explain why a number to the right is greater.",
+              "te": "కుడివైపు ఉన్న సంఖ్య ఎందుకు పెద్దదో వివరించమని అడగండి."
+            }
+          },
+          "thinkPrompt": {
+            "en": "Why is −1 greater than −4 even though 4 is greater than 1?",
+            "te": "4 అనేది 1 కంటే పెద్దదైనా −1 అనేది −4 కంటే ఎందుకు పెద్దది?"
+          },
+          "fillBlanks": [
+            {
+              "id": "c6mn-f1",
+              "sentence": {
+                "en": "The value of 7 in 3,742 is ___.",
+                "te": "3,742లో 7 యొక్క స్థాన విలువ ___."
+              },
+              "answer": "700"
+            },
+            {
+              "id": "c6mn-f2",
+              "sentence": {
+                "en": "Negative integers are shown to the ___ of zero.",
+                "te": "ఋణ పూర్ణ సంఖ్యలు సున్నాకు ___ వైపు ఉంటాయి."
+              },
+              "answer": "left"
+            }
+          ],
+          "matchPairs": [
+            {
+              "id": "c6mn-m1",
+              "left": "Thousands place",
+              "right": "4 in 4,582 = 4,000"
+            },
+            {
+              "id": "c6mn-m2",
+              "left": "Zero",
+              "right": "Reference point"
+            },
+            {
+              "id": "c6mn-m3",
+              "left": "Negative integer",
+              "right": "Left of zero"
+            }
+          ],
+          "writtenQuestions": [
+            {
+              "id": "c6mn-w1",
+              "type": "short",
+              "question": {
+                "en": "Write 5,306 in expanded form.",
+                "te": "5,306ను విస్తరించిన రూపంలో రాయండి."
+              },
+              "sampleAnswer": {
+                "en": "5,000 + 300 + 6.",
+                "te": "5,000 + 300 + 6."
+              }
+            },
+            {
+              "id": "c6mn-w2",
+              "type": "short",
+              "question": {
+                "en": "Which is greater: −2 or −6? Explain using a number line.",
+                "te": "−2, −6లలో ఏది పెద్దది? సంఖ్యారేఖతో వివరించండి."
+              },
+              "sampleAnswer": {
+                "en": "−2 is greater because it is to the right of −6.",
+                "te": "−2 పెద్దది; ఎందుకంటే అది −6కు కుడివైపు ఉంటుంది."
+              }
+            }
+          ],
+          "quiz": [
+            {
+              "id": "c6mn-q1",
+              "question": {
+                "en": "What is the value of 6 in 6,241?",
+                "te": "6,241లో 6 విలువ ఎంత?"
+              },
+              "options": [
+                {
+                  "en": "6",
+                  "te": "6"
+                },
+                {
+                  "en": "60",
+                  "te": "60"
+                },
+                {
+                  "en": "600",
+                  "te": "600"
+                },
+                {
+                  "en": "6,000",
+                  "te": "6,000"
+                }
+              ],
+              "correctIndex": 3,
+              "explanation": {
+                "en": "The 6 is in the thousands place, so its value is 6,000.",
+                "te": "6 వేల స్థానంలో ఉంది; అందువల్ల దాని విలువ 6,000."
+              }
+            },
+            {
+              "id": "c6mn-q2",
+              "question": {
+                "en": "Which integer is greatest?",
+                "te": "వీటిలో పెద్ద పూర్ణ సంఖ్య ఏది?"
+              },
+              "options": [
+                {
+                  "en": "−5",
+                  "te": "−5"
+                },
+                {
+                  "en": "−1",
+                  "te": "−1"
+                },
+                {
+                  "en": "−3",
+                  "te": "−3"
+                },
+                {
+                  "en": "−8",
+                  "te": "−8"
+                }
+              ],
+              "correctIndex": 1,
+              "explanation": {
+                "en": "−1 is closest to zero on the right, so it is greatest.",
+                "te": "−1 సున్నాకు కుడివైపు దగ్గరగా ఉంటుంది; కాబట్టి అదే పెద్దది."
+              }
+            }
+          ],
+          "revisionNotes": [
+            {
+              "en": "Expanded form shows the value contributed by each digit.",
+              "te": "విస్తరించిన రూపం ప్రతి అంకె ఇచ్చే విలువను చూపుతుంది."
+            },
+            {
+              "en": "Numbers increase from left to right on a number line.",
+              "te": "సంఖ్యారేఖపై ఎడమ నుంచి కుడికి సంఖ్యల విలువ పెరుగుతుంది."
+            },
+            {
+              "en": "Zero is neither positive nor negative.",
+              "te": "సున్నా ధన సంఖ్య కాదు, ఋణ సంఖ్య కాదు."
+            }
+          ]
+        }
+      }
+    }
   c8: [
     {
       subjectId: 'c8-bio',

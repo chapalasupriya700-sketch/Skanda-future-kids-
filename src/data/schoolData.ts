@@ -2,6 +2,72 @@ import type { AcademyLevel, SubjectOrCourse, Topic } from './types.ts';
 import { highSchoolLevels } from './highSchoolData.ts';
 import { EXTRA_REAL_WORLD_LEVEL } from './extraSubjectsCatalog.ts';
 
+function starterLessonTopic(
+  id: string,
+  title: string,
+  titleTe: string,
+  focusEn: string,
+  focusTe: string,
+  examples: { en: string; te: string }[],
+  practiceEn: string,
+  practiceTe: string,
+): Topic {
+  return {
+    id, title, titleTe, durationMinutes: 25,
+    contentStatus: 'complete',
+    syllabusSource: 'Core Curriculum',
+    difficulty: 'Beginner',
+    printableType: 'lesson',
+    summary: { en: focusEn, te: focusTe },
+    lesson: {
+      objectives: [
+        { en: focusEn, te: focusTe },
+        { en: 'Read the examples aloud and use them in a simple activity.', te: 'ఉదాహరణలను గట్టిగా చదివి, సరళమైన అభ్యాసంలో ఉపయోగించడం.' },
+      ],
+      introduction: { en: focusEn, te: focusTe },
+      visual: {
+        kind: 'image-school',
+        caption: { en: 'Picture-supported word and sound practice.', te: 'బొమ్మల సహాయంతో పదాలు మరియు ధ్వనుల అభ్యాసం.' },
+        labels: examples.map((item) => item.en),
+      },
+      steps: [
+        { heading: { en: 'Step 1: Look and listen', te: 'మెట్టు 1: చూడండి, వినండి' }, body: { en: 'Look carefully at each example. Say it slowly, listen to its beginning sound, and repeat it clearly.', te: 'ప్రతి ఉదాహరణను జాగ్రత్తగా చూడండి. నెమ్మదిగా పలికి, మొదటి ధ్వనిని విని, స్పష్టంగా మళ్లీ పలకండి.' }, bullets: examples.slice(0, 3).map((item) => ({ en: item.en, te: item.te })) },
+        { heading: { en: 'Step 2: Read and connect', te: 'మెట్టు 2: చదివి జత చేయండి' }, body: { en: 'Point to the written word while saying it. Connect the sound or word with its meaning or picture.', te: 'పదాన్ని పలుకుతూ దానిపై వేలు చూపండి. ధ్వని లేదా పదాన్ని దాని అర్థం లేదా బొమ్మతో జత చేయండి.' }, bullets: examples.slice(3).map((item) => ({ en: item.en, te: item.te })) },
+        { heading: { en: 'Step 3: Try it yourself', te: 'మెట్టు 3: మీరే ప్రయత్నించండి' }, body: { en: practiceEn, te: practiceTe } },
+      ],
+      realLifeExamples: examples,
+      activity: {
+        title: { en: 'Read, point and draw', te: 'చదవండి, చూపండి, బొమ్మ వేయండి' },
+        adultSupervisionRequired: false,
+        supervisionLabel: 'Independent or parent-guided',
+        materials: ['Paper', 'Pencil or crayons', 'Picture cards or a storybook'],
+        howToIntroduce: { en: 'Write or show the examples one at a time and read each one together.', te: 'ఉదాహరణలను ఒక్కొక్కటిగా రాసి లేదా చూపించి కలిసి చదవండి.' },
+        childParticipation: { en: 'The child reads each example, points to its first sound or key word, and draws one example.', te: 'పిల్లలు ప్రతి ఉదాహరణను చదివి, మొదటి ధ్వని లేదా ముఖ్య పదాన్ని చూపించి, ఒక బొమ్మ వేస్తారు.' },
+        whatChildLearns: { en: 'Sound recognition, vocabulary, careful observation and early writing.', te: 'ధ్వనుల గుర్తింపు, పదజాలం, పరిశీలన మరియు ప్రాథమిక రచనా నైపుణ్యం.' },
+        parentGuidance: { en: 'Keep practice short and encouraging. Let the child try before giving the answer.', te: 'అభ్యాసాన్ని చిన్నదిగా, ప్రోత్సాహకరంగా ఉంచండి. సమాధానం చెప్పే ముందు పిల్లలను ప్రయత్నించనివ్వండి.' },
+      },
+      thinkPrompt: { en: practiceEn, te: practiceTe },
+      fillBlanks: [
+        { id: id + '-fb1', sentence: { en: 'Say and write one example from this lesson: ___.', te: 'ఈ పాఠంలోని ఒక ఉదాహరణను చెప్పి రాయండి: ___.' }, answer: examples[0]?.en ?? '' },
+        { id: id + '-fb2', sentence: { en: 'The lesson helps me learn ___.', te: 'ఈ పాఠం ద్వారా నేను ___ నేర్చుకుంటాను.' }, answer: title },
+      ],
+      matchPairs: examples.slice(0, 4).map((item, index) => ({ id: id + '-m' + index, left: item.en, right: item.te })),
+      writtenQuestions: [
+        { id: id + '-w1', type: 'short', question: { en: 'Write any two examples from this lesson.', te: 'ఈ పాఠం నుండి ఏవైనా రెండు ఉదాహరణలు రాయండి.' }, sampleAnswer: { en: examples.slice(0, 2).map((item) => item.en).join(', '), te: examples.slice(0, 2).map((item) => item.te).join(', ') } },
+      ],
+      quiz: [
+        { id: id + '-q1', question: { en: 'Which of these is an example from the lesson?', te: 'వీటిలో ఈ పాఠానికి చెందిన ఉదాహరణ ఏది?' }, options: [{ en: examples[0]?.en ?? 'Example', te: examples[0]?.te ?? 'ఉదాహరణ' }, { en: 'Not in this lesson', te: 'ఈ పాఠంలో లేదు' }, { en: 'Not in this lesson', te: 'ఈ పాఠంలో లేదు' }, { en: 'Not in this lesson', te: 'ఈ పాఠంలో లేదు' }], correctIndex: 0, explanation: { en: examples[0]?.en ?? 'This is an example.', te: examples[0]?.te ?? 'ఇది ఒక ఉదాహరణ.' } },
+        { id: id + '-q2', question: { en: 'What should you do when practising?', te: 'అభ్యాసం చేసేటప్పుడు ఏమి చేయాలి?' }, options: [{ en: 'Rush', te: 'తొందరపడాలి' }, { en: 'Look, listen and practise carefully', te: 'జాగ్రత్తగా చూసి, విని అభ్యసించాలి' }, { en: 'Skip every example', te: 'అన్ని ఉదాహరణలు వదిలేయాలి' }, { en: 'Guess without reading', te: 'చదవకుండా ఊహించాలి' }], correctIndex: 1, explanation: { en: 'Careful reading and practice help learning.', te: 'శ్రద్ధగా చదివి అభ్యసించడం వల్ల నేర్చుకోవడం సులభం.' } },
+      ],
+      revisionNotes: [
+        { en: focusEn, te: focusTe },
+        ...examples.slice(0, 4).map((item) => ({ en: item.en, te: item.te })),
+        { en: 'Read slowly, repeat clearly and practise a little every day.', te: 'నెమ్మదిగా చదవండి, స్పష్టంగా పలకండి, ప్రతిరోజూ కొద్దిసేపు అభ్యసించండి.' },
+      ],
+    },
+  };
+}
+
 function pendingTopic(
   id: string,
   title: string,
@@ -332,8 +398,8 @@ const class1Subjects: SubjectOrCourse[] = [
         title: 'Consonants & Simple Words',
         titleTe: 'హల్లులు మరియు సరళమైన పదాలు',
         topics: [
-          pendingTopic('c1-tel-u2-t1', 'First Consonants (క–ఞ)', 'క నుండి ఞ వరకు హల్లులు'),
-          pendingTopic('c1-tel-u2-t2', 'Two-Letter Joyful Words', 'రెండు అక్షరాల సరళ పదాలు'),
+          starterLessonTopic('c1-tel-u2-t1', 'First Telugu Consonants (క–ఞ)', 'మొదటి తెలుగు హల్లులు (క–ఞ)', 'Learn the first Telugu consonants క, ఖ, గ, ఘ and ఙ. Notice the consonant sound at the beginning of each example word.', 'క, ఖ, గ, ఘ, ఙ మొదటి తెలుగు హల్లులను నేర్చుకోండి. ప్రతి ఉదాహరణ పదం మొదట వచ్చే హల్లు ధ్వనిని గమనించండి.', [{en:'క — కలం (pen)',te:'క — కలం'}, {en:'ఖ — ఖడ్గం (sword; recognition word)',te:'ఖ — ఖడ్గం (గుర్తింపు కోసం ఉదాహరణ)'}, {en:'గ — గది (room)',te:'గ — గది'}, {en:'ఘ — ఘంట (bell; traditional word)',te:'ఘ — ఘంట'}, {en:'ఙ — a nasal consonant used in written letter groups',te:'ఙ — అక్షర సమూహాల్లో కనిపించే నాసిక్య హల్లు'}], 'Point to క, ఖ, గ, ఘ and ఙ. Say each sound and find a familiar word or letter group containing it.', 'క, ఖ, గ, ఘ, ఙ అక్షరాలను చూపుతూ పలకండి. ప్రతి అక్షరంతో వచ్చే పరిచయమైన పదం లేదా అక్షర సమూహాన్ని గుర్తించండి.'),
+          starterLessonTopic('c1-tel-u2-t2', 'Simple Telugu Words', 'సరళమైన తెలుగు పదాలు', 'Read short familiar Telugu words by joining their sounds. Start with clear two-syllable words and understand their meanings.', 'ధ్వనులను కలిపి చిన్న తెలుగు పదాలను చదవండి. సులభమైన పదాలతో మొదలుపెట్టి వాటి అర్థాలను తెలుసుకోండి.', [{en:'అమ్మ — mother',te:'అమ్మ — తల్లి'}, {en:'అక్క — elder sister',te:'అక్క — అక్క'}, {en:'ఇల్లు — house',te:'ఇల్లు — నివాసం'}, {en:'కల — dream',te:'కల — స్వప్నం'}, {en:'పలక — slate',te:'పలక — రాయడానికి ఉపయోగించే పలక'}], 'Read each word aloud, clap its spoken parts, and use one word in a short sentence.', 'ప్రతి పదాన్ని గట్టిగా చదివి, పలికే భాగాలకు చప్పట్లు కొట్టి, ఒక పదంతో చిన్న వాక్యం చెప్పండి.'),
         ],
       },
     ],
@@ -352,8 +418,8 @@ const class1Subjects: SubjectOrCourse[] = [
         title: 'Alphabet Sounds & Naming Words',
         titleTe: 'అక్షర ధ్వనులు మరియు పేర్లు',
         topics: [
-          pendingTopic('c1-eng-u1-t1', 'Short Vowel Sounds (a, e, i, o, u)', 'చిన్న అచ్చు ధ్వనులు (a, e, i, o, u)'),
-          pendingTopic('c1-eng-u1-t2', 'Polite Words & Everyday Greetings', 'మర్యాద పదాలు మరియు పలకరింపులు'),
+          starterLessonTopic('c1-eng-u1-t1', 'English Short Vowel Sounds', 'ఇంగ్లీష్ చిన్న అచ్చు ధ్వనులు', 'Recognize the five short vowel sounds in simple English words: a, e, i, o and u.', 'సులభమైన ఇంగ్లీష్ పదాల్లో a, e, i, o, u అనే ఐదు చిన్న అచ్చు ధ్వనులను గుర్తించండి.', [{en:'a — apple',te:'a — ఆపిల్'}, {en:'e — egg',te:'e — గుడ్డు'}, {en:'i — ink',te:'i — సిరా'}, {en:'o — orange',te:'o — నారింజ'}, {en:'u — umbrella',te:'u — గొడుగు'}], 'Say the vowel sound, read its example word, and circle the vowel letter in each word.', 'అచ్చు ధ్వనిని పలికి, ఉదాహరణ పదాన్ని చదివి, ప్రతి పదంలోని అచ్చు అక్షరానికి వృత్తం వేయండి.'),
+          starterLessonTopic('c1-eng-u1-t2', 'Polite Words and Greetings', 'మర్యాద పదాలు మరియు పలకరింపులు', 'Use friendly everyday English greetings and polite words when speaking with family, teachers and friends.', 'కుటుంబ సభ్యులు, ఉపాధ్యాయులు, స్నేహితులతో మాట్లాడేటప్పుడు మర్యాదపూర్వకమైన ఇంగ్లీష్ పలకరింపులు మరియు పదాలను ఉపయోగించండి.', [{en:'Hello — నమస్కారం',te:'Hello — నమస్కారం'}, {en:'Please — దయచేసి',te:'Please — దయచేసి'}, {en:'Thank you — ధన్యవాదాలు',te:'Thank you — ధన్యవాదాలు'}, {en:'Sorry — క్షమించండి',te:'Sorry — క్షమించండి'}, {en:'Good morning — శుభోదయం',te:'Good morning — శుభోదయం'}], 'Choose a greeting for the morning and use please or thank you in a short role-play with a family member.', 'ఉదయం చెప్పే పలకరింపును ఎంచుకుని, కుటుంబ సభ్యునితో చిన్న సంభాషణలో please లేదా thank you ఉపయోగించండి.'),
         ],
       },
     ],
